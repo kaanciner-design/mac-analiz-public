@@ -1,591 +1,7 @@
 {
-  "guncelleme_utc": "2027-01-02T19:30:46Z",
-  "mac_sayisi": 28,
+  "guncelleme_utc": "2027-01-02T20:30:42Z",
+  "mac_sayisi": 27,
   "maclar": [
-    {
-      "mac_id": "4cddfa3b3839f300f517c709458743d5",
-      "lig": "soccer_saudi_arabia_pro_league",
-      "ev_sahibi": "Al-Qadsiah",
-      "deplasman": "Al-Khaleej",
-      "baslama_utc": "2027-01-02T16:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.7472,
-        "X": 0.1471,
-        "2": 0.1057
-      },
-      "tahmin": "1",
-      "guven": 0.6001,
-      "alt_ust": null,
-      "ai_metin": "Al-Qadsiah'ın evinde Al-Khaleej'e karşı belirgin favori olduğu görülüyor; ev sahibinin kazanma olasılığı %75, beraberlik %15 ve deplasmanın galibiyeti %11. Kaynaklar arasındaki görüş farkının normalden yüksek olması nedeniyle bu maç güçlü tahmin listesine alındı; yine de sonucun büyük ölçüde favorinin lehine olduğunu söylemek mümkün.",
-      "ai_metinler": {
-        "en": "Al-Qadsiah is seen as the clear favorite at home against Al-Khaleej, with a probability of 75% for a home win, 15% for a draw, and 11% for an away victory. This match has been included in the strong prediction list due to a higher than normal divergence of opinion among sources; however, it is possible to say that the outcome is largely in favor of the favorite.",
-        "es": "Al-Qadsiah parece ser el claro favorito en casa contra Al-Khaleej; la probabilidad de que el equipo local gane es del 75%, el empate del 15% y la victoria del visitante del 11%. Este partido se ha incluido en la lista de predicciones fuertes debido a una mayor divergencia de opiniones entre las fuentes de lo normal; aun así, es posible decir que el resultado se inclina en gran medida a favor del favorito.",
-        "de": "Al-Qadsiah scheint der klare Favorit im Heimspiel gegen Al-Khaleej zu sein; die Wahrscheinlichkeit eines Heimsiegs liegt bei 75%, ein Unentschieden bei 15% und ein Auswärtssieg bei 11%. Dieses Spiel wurde aufgrund einer überdurchschnittlich hohen Meinungsverschiedenheit zwischen den Quellen in die Liste der starken Prognosen aufgenommen; dennoch ist es möglich zu sagen, dass das Ergebnis weitgehend zugunsten des Favoriten ausfällt.",
-        "fr": "Al-Qadsiah est clairement favori à domicile contre Al-Khaleej ; la probabilité de victoire de l'équipe à domicile est de 75 %, le match nul de 15 % et la victoire de l'équipe visiteuse de 11 %. Ce match a été inclus dans la liste des prévisions fortes en raison d'un écart d'opinion plus élevé que la normale entre les sources ; néanmoins, il est possible de dire que le résultat est largement en faveur du favori.",
-        "it": "Al-Qadsiah è chiaramente favorito in casa contro Al-Khaleej; la probabilità di vittoria della squadra di casa è del 75%, il pareggio è del 15% e la vittoria in trasferta è dell'11%. Questa partita è stata inserita nella lista delle previsioni forti a causa di una divergenza di opinioni superiore alla norma tra le fonti; tuttavia, è possibile affermare che il risultato pende in gran parte a favore del favorito.",
-        "pt": "Al-Qadsiah parece ser o favorito claro em casa contra o Al-Khaleej; a probabilidade de vitória do anfitrião é de 75%, o empate é de 15% e a vitória do visitante é de 11%. Este jogo foi incluído na lista de previsões fortes devido à diferença de opinião acima do normal entre as fontes; no entanto, é possível dizer que o resultado está amplamente a favor do favorito.",
-        "ar": "يُعتبر القادسية المرشح الأوفر حظًا على أرضه ضد الخليج؛ حيث تبلغ احتمالية فوز الفريق المضيف 75%، واحتمالية التعادل 15%، واحتمالية فوز الفريق الضيف 11%. تم إدراج هذه المباراة ضمن قائمة التوقعات القوية نظرًا لارتفاع نسبة الاختلاف في الآراء بين المصادر عن المعتاد؛ ومع ذلك، يمكن القول بأن النتيجة تميل بشكل كبير لصالح المرشح الأوفر حظًا."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-15",
-              "lig": "soccer_saudi_arabia_pro_league",
-              "rakip": "Al-Hazem",
-              "ic_saha": false,
-              "atilan": 6,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 6,
-            "yenilen": 1,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 0,
-            "yenilen": 0,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 6,
-            "yenilen": 1,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-18",
-              "lig": "soccer_saudi_arabia_pro_league",
-              "rakip": "Diriyah Club",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 5,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 1,
-            "yenilen": 5,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 1,
-            "atilan": 1,
-            "yenilen": 5,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 0,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 0,
-            "yenilen": 0,
-            "ust25": 0
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-30T05:37:28Z",
-        "son_utc": "2027-01-02T05:37:26Z",
-        "ilk": {
-          "1": 0.7441,
-          "X": 0.1457,
-          "2": 0.1102
-        },
-        "son": {
-          "1": 0.73,
-          "X": 0.1542,
-          "2": 0.1158
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "abc1f8407d11fdad443f46c5e26ae3ed",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Bournemouth",
-      "deplasman": "Aston Villa",
-      "baslama_utc": "2027-01-02T17:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.414,
-        "X": 0.2634,
-        "2": 0.3226
-      },
-      "tahmin": "1",
-      "guven": 0.0914,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.59,
-          "alt": 0.41
-        },
-        "tahmin": "ust",
-        "guven": 0.18,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Bu maçta ev sahibi Bournemouth hafif önde olsa da tablo oldukça dengeli; Aston Villa'nın %32'lik deplasman olasılığı, Bournemouth'un %41'lik ev sahibi olasılığına yakın. İki takımın da ligde 8. ve 10. sırada olması ve lidere uzak olmaları, maçın önemli bir puan mücadelesi olduğunu gösteriyor. Puan durumu ve son form göz önüne alındığında Villa'nın deplasmandaki üretkenliği dikkat çekici, ancak bu maç güçlü tahmin listesine alınmadı çünkü favorinin rakibine karşı olasılık farkı yeterince büyük değil.",
-      "ai_metinler": {
-        "en": "While Bournemouth has a slight edge at home, the situation is quite balanced; Aston Villa's 32% away probability is close to Bournemouth's 41% home probability. The fact that both teams are in 8th and 10th place in the league and far from the leader indicates that this match is an important points battle. Considering the league standings and recent form, Villa's productivity away from home is noteworthy, but this match was not included in the strong prediction list because the probability difference against the favorite's opponent is not large enough.",
-        "es": "En este partido, aunque el Bournemouth, el equipo local, tiene una ligera ventaja, la situación está bastante equilibrada; la probabilidad de que el Aston Villa gane fuera de casa es del 32%, cercana a la probabilidad del Bournemouth de ganar en casa, que es del 41%. El hecho de que ambos equipos ocupen el 8º y 10º puesto en la liga y estén lejos del líder indica que el partido es una lucha importante por los puntos. Teniendo en cuenta la clasificación y la forma reciente, la productividad del Villa fuera de casa es notable, pero este partido no se ha incluido en la lista de predicciones fuertes porque la diferencia de probabilidad del favorito contra su rival no es lo suficientemente grande.",
-        "de": "In diesem Spiel hat der Heimverein Bournemouth einen leichten Vorteil, aber die Situation ist sehr ausgeglichen; die Auswärtsprognose für Aston Villa von 32% liegt nahe an der Heimprognose für Bournemouth von 41%. Die Tatsache, dass beide Teams auf den Plätzen 8 und 10 in der Liga liegen und weit vom Tabellenführer entfernt sind, deutet darauf hin, dass dieses Spiel ein wichtiger Kampf um Punkte ist. Angesichts der Tabellensituation und der aktuellen Form ist die Auswärtsstärke von Villa bemerkenswert, aber dieses Spiel wurde nicht auf die Favoritenliste gesetzt, da der Prognoseunterschied des Favoriten gegenüber seinem Gegner nicht groß genug ist.",
-        "fr": "Dans ce match, bien que Bournemouth, l'équipe à domicile, ait un léger avantage, le tableau est assez équilibré ; la probabilité de 32 % pour Aston Villa à l'extérieur est proche de la probabilité de 41 % pour Bournemouth à domicile. Le fait que les deux équipes soient respectivement 8ème et 10ème au classement et loin du leader montre que ce match est une lutte importante pour les points. Compte tenu du classement et de la forme actuelle, la productivité de Villa à l'extérieur est remarquable, mais ce match n'a pas été inclus dans la liste des prévisions solides car la différence de probabilité du favori face à son adversaire n'est pas suffisamment importante.",
-        "it": "In this match, although the home team Bournemouth has a slight advantage, the situation is quite balanced; Aston Villa's 32% probability away is close to Bournemouth's 41% probability at home. The fact that both teams are in 8th and 10th place in the league and far from the leader shows that this match is an important fight for points. Considering the league standings and recent form, Villa's productivity away is noteworthy, but this match was not included in the strong predictions list because the probability difference against the opponent is not large enough for a favorite.",
-        "pt": "Nesta partida, embora o Bournemouth, time da casa, tenha uma leve vantagem, o cenário está bastante equilibrado; a probabilidade de Aston Villa vencer fora de casa é de 32%, próxima à probabilidade de Bournemouth vencer em casa, que é de 41%. O fato de ambas as equipes estarem em 8º e 10º lugar na liga e distantes do líder indica que a partida é uma disputa importante por pontos. Considerando a classificação e a forma recente, a produtividade do Villa fora de casa é notável, mas esta partida não foi incluída na lista de prognósticos fortes porque a diferença de probabilidade do favorito contra o adversário não é suficientemente grande.",
-        "ar": "في هذه المباراة، على الرغم من أن بورنموث صاحب الأرض لديه أفضلية طفيفة، إلا أن الوضع متوازن إلى حد كبير؛ احتمالية أستون فيلا خارج أرضه بنسبة 32% قريبة من احتمالية بورنموث على أرضه بنسبة 41%. حقيقة أن كلا الفريقين يحتلان المركزين الثامن والعاشر في الدوري وبعيدان عن المتصدر تشير إلى أن المباراة تمثل صراعًا مهمًا على النقاط. بالنظر إلى ترتيب الدوري والنتائج الأخيرة، فإن إنتاجية فيلا خارج أرضه ملحوظة، ولكن هذه المباراة لم تُدرج في قائمة التوقعات القوية لأن فارق الاحتمالية بين المرشح والفريق المنافس ليس كبيرًا بما يكفي."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-30",
-              "lig": "soccer_epl",
-              "rakip": "Crystal Palace",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-26",
-              "lig": "soccer_epl",
-              "rakip": "Tottenham Hotspur",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_epl",
-              "rakip": "Coventry City",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_england_efl_cup",
-              "rakip": "Liverpool",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_epl",
-              "rakip": "Arsenal",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 4,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 6,
-            "yenilen": 10,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 5,
-            "yenilen": 6,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 3,
-            "atilan": 7,
-            "yenilen": 10,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-30",
-              "lig": "soccer_epl",
-              "rakip": "Liverpool",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 5,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-26",
-              "lig": "soccer_epl",
-              "rakip": "Leeds United",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-21",
-              "lig": "soccer_epl",
-              "rakip": "Chelsea",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_epl",
-              "rakip": "Coventry City",
-              "ic_saha": false,
-              "atilan": 6,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Paris Saint Germain",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 13,
-            "yenilen": 6,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 10,
-            "yenilen": 10,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 14,
-            "yenilen": 7,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-28T05:37:25Z",
-        "son_utc": "2027-01-02T05:37:24Z",
-        "ilk": {
-          "1": 0.4282,
-          "X": 0.2626,
-          "2": 0.3092
-        },
-        "son": {
-          "1": 0.4315,
-          "X": 0.2634,
-          "2": 0.3051
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 10,
-          "puan": 27,
-          "kalan_mac": 19,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 8,
-          "puan": 29,
-          "kalan_mac": 19,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "34def6f4750119856258d02831d6c9ea",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Real Sociedad",
-      "deplasman": "CA Osasuna",
-      "baslama_utc": "2027-01-02T17:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.5939,
-        "X": 0.2254,
-        "2": 0.1807
-      },
-      "tahmin": "1",
-      "guven": 0.3685,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5828,
-          "alt": 0.4172
-        },
-        "tahmin": "ust",
-        "guven": 0.1656,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Real Sociedad, ev sahibi olarak belirgin biçimde önde: kazanma olasılığı %59, deplasmandaki Osasuna'nın %18'i karşısında. Ev sahibinin son beş maçta iç sahada üç galibiyeti var, ancak ligde 8. sırada olması ve lidere 26 puan uzaklığı, bu maçın bir şampiyonluk yarışı değil, sıralamayı koruma maçı olduğunu gösteriyor. Osasuna ise 14. sırada, deplasmanda son beş maçta tek puan almadı ve 12 gol yedi; bu tablo, favoriyi güçlendiren en net etken. Maç, güçlü tahmin listesine favorinin olasılığının rakibinden belirgin yüksek olması nedeniyle alındı.",
-      "ai_metinler": {
-        "en": "Real Sociedad is the clear favorite at home with a 59% probability of winning, compared to 18% for away team Osasuna. The home team has secured three wins in their last five home games, but their 8th place in the league and being 26 points behind the leader indicate this is a match to maintain their position rather than a title race. Osasuna sits in 14th place, having earned only one point in their last five away games and conceding 12 goals; this statistic strongly favors the home team. The match has been included in the strong prediction list due to the home team's significantly higher probability of winning compared to their opponent.",
-        "es": "Real Sociedad, como local, es el claro favorito con una probabilidad de ganar del 59%, frente al 18% de Osasuna como visitante. El equipo local ha ganado tres de sus últimos cinco partidos en casa, pero su octavo puesto en la liga y estar a 26 puntos del líder indican que este partido es más una lucha por mantener la posición que por el campeonato. Osasuna, por su parte, se encuentra en el puesto 14, no ha sumado puntos en sus últimos cinco partidos fuera de casa y ha encajado 12 goles; esta estadística es el factor más claro que refuerza al favorito. El partido se incluye en la lista de predicciones fuertes debido a que la probabilidad del favorito es significativamente mayor que la de su rival.",
-        "de": "Real Sociedad ist als Heimmannschaft klar im Vorteil: Die Gewinnwahrscheinlichkeit liegt bei 59 %, verglichen mit 18 % für den Auswärtsgast Osasuna. Die Heimmannschaft hat in den letzten fünf Heimspielen drei Siege errungen, aber der 8. Tabellenplatz und 26 Punkte Rückstand auf den Tabellenführer deuten darauf hin, dass es sich hierbei eher um ein Spiel zur Sicherung der Platzierung als um ein Meisterschaftsrennen handelt. Osasuna liegt auf Platz 14, hat in den letzten fünf Auswärtsspielen keinen einzigen Punkt geholt und 12 Gegentore kassiert; diese Bilanz ist der deutlichste Faktor, der den Favoriten stärkt. Das Spiel wurde in die Liste der starken Prognosen aufgenommen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für seinen Gegner.",
-        "fr": "Real Sociedad est clairement favori à domicile avec une probabilité de victoire de 59 %, contre 18 % pour Osasuna à l'extérieur. L'équipe à domicile a remporté trois de ses cinq derniers matchs à domicile, mais sa 8ème place au classement et ses 26 points de retard sur le leader indiquent qu'il s'agit d'un match pour maintenir sa position plutôt que d'une course au titre. Osasuna, quant à lui, est 14ème, n'a pris qu'un seul point lors de ses cinq derniers matchs à l'extérieur et a encaissé 12 buts ; ce bilan est le facteur le plus clair qui renforce la position du favori. Le match a été inclus dans la liste des prévisions solides car la probabilité du favori est nettement plus élevée que celle de son adversaire.",
-        "it": "Real Sociedad nettamente favorita in casa: probabilità di vittoria del 59% contro il 18% di Osasuna in trasferta. La squadra di casa ha ottenuto tre vittorie nelle ultime cinque partite casalinghe, ma l'ottavo posto in classifica e i 26 punti di distacco dalla capolista indicano che questa non è una partita per la corsa al titolo, ma per mantenere la posizione. Osasuna, invece, si trova al 14° posto, non ha ottenuto punti nelle ultime cinque partite in trasferta e ha subito 12 gol; questo quadro è il fattore più evidente che rafforza il pronostico a favore della squadra di casa. La partita è stata inserita nella lista delle previsioni più probabili a causa della probabilità nettamente superiore della favorita rispetto all'avversaria.",
-        "pt": "Real Sociedad tem uma vantagem clara como mandante: probabilidade de vitória de 59%, contra 18% do Osasuna, que joga fora. A equipe da casa tem três vitórias nos últimos cinco jogos em casa, mas sua oitava posição na liga e 26 pontos de distância para o líder indicam que esta partida é mais sobre manter a posição do que uma disputa pelo título. O Osasuna, por sua vez, está em 14º lugar, não conquistou nenhum ponto nos últimos cinco jogos fora de casa e sofreu 12 gols; este cenário é o fator mais claro que fortalece o favorito. A partida foi incluída na lista de previsões fortes devido à probabilidade significativamente maior do favorito em comparação com seu oponente.",
-        "ar": "ريال سوسيداد هو المرشح الأوفر حظاً كفريق مستضيف، باحتمالية فوز تبلغ 59% مقابل 18% لأوساسونا الضيف. يمتلك الفريق المضيف ثلاث انتصارات في آخر خمس مباريات على أرضه، لكن احتلاله للمركز الثامن في الدوري وابتعاده بفارق 26 نقطة عن المتصدر يشير إلى أن هذه المباراة ليست سباقاً على اللقب بل مباراة للحفاظ على المراكز. أما أوساسونا فيحتل المركز الرابع عشر، ولم يحصل على أي نقاط في آخر خمس مباريات خارج أرضه واستقبل 12 هدفاً؛ هذا الوضع هو العامل الأكثر وضوحاً الذي يعزز كفة المرشح. تم اختيار المباراة لقائمة التوقعات القوية نظراً لأن احتمالية فوز المرشح أعلى بكثير من احتمالية فوز منافسه."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Barcelona",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_spain_copa_del_rey",
-              "rakip": "Reus FC Reddis",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Getafe",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "Torreense",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Villarreal",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 9,
-            "ust25": 4
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 10,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 4,
-            "atilan": 6,
-            "yenilen": 12,
-            "ust25": 5
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Villarreal",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_spain_copa_del_rey",
-              "rakip": "Rayo Majadahonda",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Madrid",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 5,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Elche CF",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Valencia",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 5,
-            "yenilen": 11,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 7,
-            "yenilen": 4,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 4,
-            "atilan": 3,
-            "yenilen": 12,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2027-01-01T05:37:23Z",
-        "son_utc": "2027-01-02T05:37:25Z",
-        "ilk": {
-          "1": 0.5939,
-          "X": 0.2254,
-          "2": 0.1807
-        },
-        "son": {
-          "1": 0.5909,
-          "X": 0.226,
-          "2": 0.1831
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 8,
-          "puan": 26,
-          "kalan_mac": 19,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 13,
-          "puan": 20,
-          "kalan_mac": 20,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "c56867f3f674ea9250a42bfb53903091",
       "lig": "soccer_italy_serie_a",
@@ -5961,6 +5377,322 @@
         "surpriz_ihtimali": null
       },
       "ucretsiz": false
+    },
+    {
+      "mac_id": "efabfbb5bd7d70d3ca419c19f0080f97",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Real Betis",
+      "deplasman": "Alavés",
+      "baslama_utc": "2027-01-04T20:00:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-21",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Athletic Bilbao",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-15",
+              "lig": "soccer_spain_copa_del_rey",
+              "rakip": "Zamora CF",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Real Racing Club de Santander",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-09",
+              "lig": "soccer_uefa_champs_league",
+              "rakip": "Como",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 0,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-06",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Atlético Madrid",
+              "ic_saha": false,
+              "atilan": 6,
+              "yenilen": 5,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 11,
+            "yenilen": 8,
+            "ust25": 3
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 4,
+            "yenilen": 3,
+            "ust25": 1
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 13,
+            "yenilen": 8,
+            "ust25": 3
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Elche CF",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-16",
+              "lig": "soccer_spain_copa_del_rey",
+              "rakip": "Girona",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 0,
+              "sonuc": "G"
+            },
+            {
+              "tarih": "2026-12-12",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Levante",
+              "ic_saha": false,
+              "atilan": 3,
+              "yenilen": 3,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-04",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Espanyol",
+              "ic_saha": true,
+              "atilan": 2,
+              "yenilen": 2,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-11-28",
+              "lig": "soccer_spain_la_liga",
+              "rakip": "Real Madrid",
+              "ic_saha": false,
+              "atilan": 2,
+              "yenilen": 1,
+              "sonuc": "G"
+            }
+          ],
+          "son": {
+            "mac": 5,
+            "galibiyet": 3,
+            "beraberlik": 2,
+            "maglubiyet": 0,
+            "atilan": 12,
+            "yenilen": 6,
+            "ust25": 4
+          },
+          "ic_saha": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 6,
+            "ust25": 3
+          },
+          "deplasman": {
+            "mac": 5,
+            "galibiyet": 2,
+            "beraberlik": 2,
+            "maglubiyet": 1,
+            "atilan": 9,
+            "yenilen": 10,
+            "ust25": 4
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2027-01-01T05:37:23Z",
+        "son_utc": "2027-01-02T05:37:25Z",
+        "ilk": {
+          "1": 0.575,
+          "X": 0.2314,
+          "2": 0.1936
+        },
+        "son": {
+          "1": 0.575,
+          "X": 0.2306,
+          "2": 0.1943
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "1e5a48df19c412bcd327bda5d6309054",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Estoril",
+      "deplasman": "CS Maritimo",
+      "baslama_utc": "2027-01-04T20:15:00Z",
+      "durum": "yetersiz_veri",
+      "olasiliklar": null,
+      "tahmin": null,
+      "guven": null,
+      "alt_ust": null,
+      "ai_metin": null,
+      "ai_metinler": null,
+      "form": {
+        "ev_sahibi": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-30",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Alverca",
+              "ic_saha": true,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            },
+            {
+              "tarih": "2026-12-22",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Sporting Lisbon",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 3,
+              "sonuc": "M"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 2,
+            "yenilen": 4,
+            "ust25": 1
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 1
+          }
+        },
+        "deplasman": {
+          "son_maclar": [
+            {
+              "tarih": "2026-12-28",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "Braga",
+              "ic_saha": true,
+              "atilan": 0,
+              "yenilen": 2,
+              "sonuc": "M"
+            },
+            {
+              "tarih": "2026-12-20",
+              "lig": "soccer_portugal_primeira_liga",
+              "rakip": "CF Estrela",
+              "ic_saha": false,
+              "atilan": 1,
+              "yenilen": 1,
+              "sonuc": "B"
+            }
+          ],
+          "son": {
+            "mac": 2,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 1,
+            "atilan": 1,
+            "yenilen": 3,
+            "ust25": 0
+          },
+          "ic_saha": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 0,
+            "maglubiyet": 1,
+            "atilan": 0,
+            "yenilen": 2,
+            "ust25": 0
+          },
+          "deplasman": {
+            "mac": 1,
+            "galibiyet": 0,
+            "beraberlik": 1,
+            "maglubiyet": 0,
+            "atilan": 1,
+            "yenilen": 1,
+            "ust25": 0
+          }
+        }
+      },
+      "hareket": {
+        "ilk_utc": "2026-12-29T05:37:29Z",
+        "son_utc": "2027-01-02T05:37:25Z",
+        "ilk": {
+          "1": 0.4579,
+          "X": 0.2816,
+          "2": 0.2605
+        },
+        "son": {
+          "1": 0.439,
+          "X": 0.2773,
+          "2": 0.2837
+        }
+      },
+      "baglam": null,
+      "secim": null,
+      "ucretsiz": false
     }
   ],
   "en_guclu_3": {
@@ -6425,8 +6157,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da en az 1 gol atar",
                 "olasilik": 0.6804,
-                "skor": null,
-                "tuttu": null
+                "skor": "1-1",
+                "tuttu": true
               },
               {
                 "mac_id": "4702c08839779282168d2aa43c5574e3",
@@ -6442,7 +6174,7 @@
               }
             ],
             "tuttu": null,
-            "tutan": 2
+            "tutan": 3
           },
           "cesur": {
             "ad": "Cesur",

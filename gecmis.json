@@ -1,7 +1,278 @@
 {
-  "guncelleme_utc": "2027-01-02T19:30:46Z",
-  "mac_sayisi": 915,
+  "guncelleme_utc": "2027-01-02T20:30:42Z",
+  "mac_sayisi": 922,
   "maclar": [
+    {
+      "mac_id": "d66b00c3bac71ea081458cfe0c9213c8",
+      "lig": "soccer_portugal_primeira_liga",
+      "ev_sahibi": "Sporting Lisbon",
+      "deplasman": "Santa Clara",
+      "baslama_utc": "2027-01-02T20:30:00Z",
+      "olasiliklar": {
+        "1": 0.7191,
+        "X": 0.181,
+        "2": 0.0999
+      },
+      "tahmin": "1",
+      "guven": 0.5381,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5757,
+          "alt": 0.4243
+        },
+        "tahmin": "ust",
+        "guven": 0.1514,
+        "kaynak_sayisi": 9
+      },
+      "ai_metin": "Sporting Lisbon, evinde Santa Clara karşısında belirgin biçimde önde görünüyor; olasılıklar ev sahibinin kazanma ihtimalini %72 olarak gösteriyor. Ancak son 5 maçta 2 beraberlik ve 1 mağlubiyet alan Sporting'in iç sahadaki form grafiği de tam istikrarlı değil, bu yüzden maçın beklenen seyri dengeli bir üstünlük olarak okunmalı. Maç, güçlü tahmin listesinde yer alıyor çünkü favorinin olasılığı rakibinden belirgin şekilde yüksek.",
+      "ai_metinler": {
+        "en": "Sporting Lisbon appears to have a clear advantage at home against Santa Clara, with the probability of a home win estimated at 72%. However, Sporting's home form has not been entirely consistent, with 2 draws and 1 loss in their last 5 matches, suggesting the game should be viewed as a balanced dominance. The match is on the strong prediction list because the probability for the favorite is significantly higher than for their opponent.",
+        "es": "Sporting Lisbon parece claramente favorito en casa contra Santa Clara; las probabilidades indican un 72% de probabilidad de victoria para el equipo local. Sin embargo, la forma de Sporting en casa no es completamente estable, con 2 empates y 1 derrota en sus últimos 5 partidos, por lo que el desarrollo esperado del partido debe leerse como una superioridad equilibrada. El partido se encuentra en la lista de predicciones fuertes porque la probabilidad del favorito es significativamente mayor que la de su oponente.",
+        "de": "Sporting Lissabon scheint zu Hause gegen Santa Clara klar favorisiert zu sein; die Wahrscheinlichkeiten deuten auf eine Gewinnchance von 72% für die Heimmannschaft hin. Allerdings ist die Heimform von Sporting, das in den letzten 5 Spielen 2 Unentschieden und 1 Niederlage hinnehmen musste, nicht ganz konstant, daher sollte der erwartete Spielverlauf als eine ausgeglichene Überlegenheit interpretiert werden. Das Spiel steht auf der Liste der starken Prognosen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für den Gegner.",
+        "fr": "Sporting Lisbon semble nettement favori à domicile contre Santa Clara ; les probabilités indiquent une chance de victoire de 72 % pour l'équipe locale. Cependant, la forme de Sporting à domicile n'est pas totalement constante, avec 2 nuls et 1 défaite lors des 5 derniers matchs, donc le déroulement attendu du match doit être interprété comme une domination équilibrée. Le match figure dans la liste des prévisions solides car la probabilité du favori est nettement plus élevée que celle de son adversaire.",
+        "it": "Sporting Lisbon appare nettamente favorito in casa contro il Santa Clara; le probabilità indicano una probabilità di vittoria del padrone di casa del 72%. Tuttavia, la forma casalinga dello Sporting, che ha ottenuto 2 pareggi e 1 sconfitta nelle ultime 5 partite, non è del tutto stabile, quindi il corso atteso della partita dovrebbe essere letto come un vantaggio equilibrato. La partita è inclusa nella lista delle previsioni forti perché la probabilità del favorito è significativamente più alta di quella dell'avversario.",
+        "pt": "Sporting Lisbon parece claramente favorito em casa contra o Santa Clara; as probabilidades indicam uma probabilidade de vitória de 72% para a equipe da casa. No entanto, o Sporting não tem um histórico de vitórias totalmente consistente em casa, com 2 empates e 1 derrota nos últimos 5 jogos, então o curso esperado da partida deve ser lido como uma superioridade equilibrada. A partida está em destaque na lista de previsões fortes porque a probabilidade do favorito é significativamente maior que a do adversário.",
+        "ar": "سبورتينغ لشبونة يبدو متفوقًا بشكل واضح على أرضه ضد سانتا كلارا؛ الاحتمالات تشير إلى أن فرصة فوز الفريق المضيف تبلغ 72%. ومع ذلك، فإن أداء سبورتينغ على أرضه ليس مستقرًا تمامًا، حيث حقق تعادلين وهزيمة في آخر 5 مباريات، لذلك يجب قراءة المسار المتوقع للمباراة على أنه تفوق متوازن. المباراة مدرجة في قائمة التوقعات القوية لأن احتمالية الفريق المفضل أعلى بكثير من منافسه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "4702c08839779282168d2aa43c5574e3",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Espanyol",
+      "deplasman": "Barcelona",
+      "baslama_utc": "2027-01-02T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.057,
+        "X": 0.1072,
+        "2": 0.8358
+      },
+      "tahmin": "2",
+      "guven": 0.7286,
+      "alt_ust": null,
+      "ai_metin": "Barcelona, ligin lideri olarak 51 puanla ve son beş maçta 5 galibiyetle deplasmanda belirgin favori; Espanyol ise 10. sırada, lidere 30 puan uzakta ve son beş maçında gol bulmakta zorlanıyor. Espanyol'un iç sahada son dört maçta galibiyeti olmaması ve sadece 1 gol atması, ev sahibinin zor bir tabloyla karşı karşıya olduğunu gösteriyor. Bu maç güçlü tahmin listesinde, çünkü favorinin olasılığı (%84) rakibinden çok daha yüksek.",
+      "ai_metinler": {
+        "en": "Barcelona, as league leaders with 51 points and 5 wins in their last five matches, are the clear favorites away from home. Espanyol, on the other hand, are in 10th place, 30 points behind the leaders, and have struggled to score in their last five matches. Espanyol's lack of wins in their last four home games and scoring only 1 goal indicates a difficult situation for the home team. This match is on the strong prediction list because the favorite's probability (84%) is much higher than their opponent's.",
+        "es": "Barcelona, como líder de la liga con 51 puntos y 5 victorias en sus últimos cinco partidos, es el claro favorito fuera de casa; mientras que el Espanyol se encuentra en el décimo puesto, a 30 puntos del líder y con dificultades para marcar en sus últimos cinco partidos. La falta de victorias del Espanyol en sus últimos cuatro partidos en casa y solo 1 gol anotado, indica que el equipo local se enfrenta a un panorama difícil. Este partido se encuentra en la lista de predicciones fuertes, ya que la probabilidad del favorito (%84) es mucho mayor que la de su rival.",
+        "de": "Barcelona ist als Tabellenführer mit 51 Punkten und 5 Siegen in den letzten fünf Spielen der klare Favorit in der Fremde. Espanyol liegt auf dem 10. Platz, 30 Punkte hinter dem Tabellenführer und hat in den letzten fünf Spielen Schwierigkeiten, Tore zu erzielen. Espanyols fehlende Siege in den letzten vier Heimspielen und nur 1 erzieltes Tor zeigen, dass die Heimmannschaft vor einer schwierigen Situation steht. Dieses Spiel steht auf der Liste der starken Prognosen, da die Wahrscheinlichkeit für den Favoriten (84%) deutlich höher ist als für den Gegner.",
+        "fr": "Barcelone, leader du championnat avec 51 points et 5 victoires lors de ses cinq derniers matchs, est le favori évident à l'extérieur ; Espanyol est 10ème, à 30 points du leader, et a du mal à marquer lors de ses cinq derniers matchs. L'absence de victoire d'Espanyol lors de ses quatre derniers matchs à domicile et un seul but marqué montrent que l'équipe locale fait face à une situation difficile. Ce match figure dans la liste des prévisions solides, car la probabilité du favori (84 %) est beaucoup plus élevée que celle de son adversaire.",
+        "it": "Barcellona, capolista con 51 punti e 5 vittorie nelle ultime cinque partite, è il netto favorito in trasferta; l'Espanyol è invece al 10° posto, a 30 punti dalla capolista e fatica a trovare la via del gol nelle ultime cinque partite. L'assenza di vittorie casalinghe nelle ultime quattro partite e il solo gol segnato dall'Espanyol in casa indicano che la squadra di casa si trova di fronte a un quadro difficile. Questa partita è nella lista delle previsioni forti, poiché la probabilità del favorito (84%) è molto più alta di quella dell'avversario.",
+        "pt": "O Barcelona, líder do campeonato com 51 pontos e 5 vitórias nos últimos cinco jogos, é o claro favorito fora de casa; o Espanyol está em 10º lugar, 30 pontos atrás do líder e com dificuldades para marcar gols em seus últimos cinco jogos. A falta de vitórias do Espanyol em seus últimos quatro jogos em casa e o fato de ter marcado apenas 1 gol indicam que a equipe da casa enfrenta um cenário difícil. Esta partida está na lista de previsões fortes, pois a probabilidade do favorito (84%) é muito maior que a de seu oponente.",
+        "ar": "برشلونة، متصدر الدوري برصيد 51 نقطة وبخمسة انتصارات في آخر خمس مباريات، هو المرشح الواضح خارج أرضه؛ بينما يحتل إسبانيول المركز العاشر، بفارق 30 نقطة عن المتصدر، ويعاني في تسجيل الأهداف في آخر خمس مباريات له. عدم فوز إسبانيول في آخر أربع مباريات على أرضه وتسجيله هدفًا واحدًا فقط، يشير إلى أن الفريق المضيف يواجه وضعًا صعبًا. هذه المباراة مدرجة في قائمة التوقعات القوية، لأن احتمالية فوز المرشح (%84) أعلى بكثير من احتمالية فوز منافسه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "21f498137d04d93d35bf418f2a99467a",
+      "lig": "soccer_france_ligue_one",
+      "ev_sahibi": "AS Monaco",
+      "deplasman": "Nice",
+      "baslama_utc": "2027-01-02T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.4944,
+        "X": 0.258,
+        "2": 0.2476
+      },
+      "tahmin": "1",
+      "guven": 0.2364,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5734,
+          "alt": 0.4266
+        },
+        "tahmin": "ust",
+        "guven": 0.1468,
+        "kaynak_sayisi": 10
+      },
+      "ai_metin": "Monaco, ev sahibi olarak %49 kazanma olasılığıyla belirgin biçimde önde, ancak ev sahibi avantajının Ligue 1 ortalamasının üzerinde olmadığı bir tablo bu. Monaco'nun son beş maçta 18 gol atıp 7 gol yemesi ve iç sahada yenilmemesi hücum gücünü öne çıkarıyor; Nice'in deplasmanda da gol yiyen bir seyir izlemesi, maçın açık geçebileceğini düşündürüyor. Bu maç, favorinin rakibine karşı olasılık farkı yeterince büyük olmadığı için güçlü tahmin listesine alınmadı.",
+      "ai_metinler": {
+        "en": "Monaco is the clear favorite with a 49% probability of winning at home, though the home advantage isn't above the Ligue 1 average. Monaco's strong offense is highlighted by scoring 18 goals and conceding 7 in their last five matches, remaining undefeated at home. Nice's tendency to concede goals away suggests the match could be open. This match was not included in the strong prediction list as the probability difference between the favorite and their opponent is not significant enough.",
+        "es": "Monaco es el claro favorito con una probabilidad de ganar del 49% como local, aunque la ventaja de jugar en casa no supera la media de la Ligue 1. El hecho de que el Monaco haya marcado 18 goles y recibido 7 en sus últimos cinco partidos, y que no haya perdido en casa, resalta su poder ofensivo. El Nice, que también encaja goles fuera de casa, sugiere que el partido podría ser abierto. Este partido no se incluyó en la lista de predicciones fuertes porque la diferencia de probabilidad entre el favorito y su oponente no es lo suficientemente grande. Se espera que haya 3 o más goles en total.",
+        "de": "Monaco ist mit einer Gewinnwahrscheinlichkeit von 49% als Heimmannschaft klarer Favorit, obwohl der Heimvorteil in dieser Partie nicht über dem Ligue 1-Durchschnitt liegt. Monaco hat in den letzten fünf Spielen 18 Tore erzielt und 7 Gegentore kassiert und ist zu Hause ungeschlagen, was ihre Offensivstärke unterstreicht. Da Nice auch auswärts Gegentore kassiert, deutet dies auf ein offenes Spiel hin. Dieses Spiel wurde nicht auf die Favoritenliste gesetzt, da der Wahrscheinlichkeitsunterschied zwischen dem Favoriten und seinem Gegner nicht groß genug ist.",
+        "fr": "Monaco est clairement favori avec une probabilité de victoire de 49 % en tant qu'équipe à domicile, bien que l'avantage du terrain ne soit pas supérieur à la moyenne de la Ligue 1. Les 18 buts marqués et 7 encaissés par Monaco lors de leurs cinq derniers matchs, ainsi que leur invincibilité à domicile, soulignent leur puissance offensive. Le fait que Nice encaisse également des buts à l'extérieur suggère que le match pourrait être ouvert. Ce match n'a pas été inclus dans la liste des pronostics forts car la différence de probabilité entre le favori et son adversaire n'est pas suffisamment importante.",
+        "it": "Monaco è nettamente favorito con una probabilità di vittoria del 49% in casa, ma il vantaggio casalingo non è superiore alla media della Ligue 1. Il fatto che il Monaco abbia segnato 18 gol e ne abbia subiti 7 nelle ultime cinque partite, rimanendo imbattuto in casa, evidenzia la sua forza offensiva; il Nice che subisce gol anche in trasferta suggerisce che la partita potrebbe essere aperta. Questa partita non è stata inclusa nella lista delle previsioni più probabili poiché la differenza di probabilità tra il favorito e l'avversario non è sufficientemente ampia.",
+        "pt": "Monaco está claramente à frente com uma probabilidade de vitória de 49% como mandante, mas o fator casa não está acima da média da Ligue 1. O Monaco marcou 18 gols e sofreu 7 nos últimos cinco jogos, e sua invencibilidade em casa destaca seu poder de ataque; o Nice também tem sofrido gols fora de casa, o que sugere que a partida pode ser aberta. Esta partida não foi incluída na lista de prognósticos fortes, pois a diferença de probabilidade entre o favorito e o adversário não é suficientemente grande.",
+        "ar": "موناكو هو المرشح الواضح للفوز بنسبة احتمال 49% كفريق مضيف، ولكن هذا لا يتجاوز متوسط ​​ميزة اللعب على أرضه في دوري الدرجة الأولى. سجل موناكو 18 هدفًا واستقبل 7 أهداف في آخر خمس مباريات، ولم يخسر على أرضه، مما يسلط الضوء على قوته الهجومية؛ بينما يظهر نيس أيضًا أنه يستقبل أهدافًا خارج أرضه، مما يشير إلى أن المباراة قد تكون مفتوحة. لم يتم إدراج هذه المباراة في قائمة التوقعات القوية نظرًا لأن فارق الاحتمالات بين المرشح والمنافس ليس كبيرًا بما يكفي."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "4090dc4cb10ca182aaeceebaf1ec4eea",
+      "lig": "soccer_france_ligue_one",
+      "ev_sahibi": "Toulouse",
+      "deplasman": "Angers",
+      "baslama_utc": "2027-01-02T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.6485,
+        "X": 0.2074,
+        "2": 0.1441
+      },
+      "tahmin": "1",
+      "guven": 0.4411,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5915,
+          "alt": 0.4085
+        },
+        "tahmin": "ust",
+        "guven": 0.183,
+        "kaynak_sayisi": 10
+      },
+      "ai_metin": "Toulouse, Angers karşısında belirgin biçimde önde: ev sahibi %65 kazanma olasılığıyla maça giriyor ve Ligue 1 ortalamasının (%43) çok üzerinde. Angers'ın küme düşme hattına yakın olması ve deplasmanda son 4 maçta tek puan alamaması, ev sahibinin üstünlüğünü daha da belirgin kılıyor. Bu maç, favorinin olasılığının rakibinden belirgin yüksek olması nedeniyle güçlü tahmin listesinde yer alıyor.",
+      "ai_metinler": {
+        "en": "Toulouse is clearly favored against Angers: the home team enters the match with a 65% probability of winning, significantly above the Ligue 1 average of 43%. Angers' proximity to the relegation zone and their failure to secure a single point in their last 4 away matches further emphasize the home team's advantage. This match is on the strong prediction list due to the favorite's significantly higher probability compared to their opponent.",
+        "es": "Toulouse, Angers se destaca claramente: el equipo local entra al partido con una probabilidad de ganar del 65%, muy por encima de la media de la Ligue 1 (43%). El hecho de que Angers esté cerca de la zona de descenso y no haya conseguido ningún punto en sus últimos 4 partidos fuera de casa, acentúa aún más la superioridad del equipo local. Este partido se encuentra en la lista de predicciones sólidas debido a la probabilidad significativamente mayor del favorito en comparación con su rival.",
+        "de": "Toulouse ist klarer Favorit gegen Angers: Die Heimmannschaft geht mit einer Gewinnwahrscheinlichkeit von 65% in die Partie, was deutlich über dem Durchschnitt der Ligue 1 (43%) liegt. Dass Angers nahe der Abstiegszone steht und auswärts die letzten 4 Spiele ohne Punkt blieb, unterstreicht die Überlegenheit der Heimmannschaft. Dieses Spiel steht auf der Liste der starken Prognosen, da die Wahrscheinlichkeit des Favoriten deutlich höher ist als die des Gegners.",
+        "fr": "Toulouse est nettement favori face à Angers : l'équipe à domicile aborde le match avec une probabilité de victoire de 65 %, bien au-dessus de la moyenne de la Ligue 1 (43 %). Le fait qu'Angers soit proche de la zone de relégation et n'ait pas obtenu le moindre point lors de ses 4 derniers matchs à l'extérieur renforce encore la domination de l'équipe à domicile. Ce match figure dans la liste des prévisions solides en raison de la probabilité nettement plus élevée du favori par rapport à son adversaire.",
+        "it": "Toulouse nettamente favorito contro l'Angers: la squadra di casa entra nella partita con una probabilità di vittoria del 65%, ben al di sopra della media della Ligue 1 (43%). La vicinanza dell'Angers alla zona retrocessione e il fatto che non abbia ottenuto nemmeno un punto nelle ultime 4 partite in trasferta rendono ancora più evidente il vantaggio dei padroni di casa. Questa partita figura nella lista delle previsioni più solide, dato che la probabilità del favorito è nettamente superiore a quella dell'avversario.",
+        "pt": "Toulouse está claramente à frente contra o Angers: a equipe da casa entra na partida com uma probabilidade de vitória de 65%, bem acima da média da Ligue 1 (43%). O fato de o Angers estar perto da zona de rebaixamento e não ter conquistado nenhum ponto nos últimos 4 jogos fora de casa acentua ainda mais a superioridade do time da casa. Esta partida está na lista de prognósticos fortes devido à probabilidade significativamente maior do favorito em relação ao seu adversário.",
+        "ar": "تولوز يتفوق بوضوح على أنجيه: يدخل الفريق المضيف المباراة باحتمالية فوز تبلغ 65%، وهو أعلى بكثير من متوسط الدوري الفرنسي (43%). اقتراب أنجيه من منطقة الهبوط وعدم حصوله على أي نقطة في آخر 4 مباريات خارج أرضه يعزز تفوق الفريق المضيف. هذه المباراة مدرجة في قائمة التوقعات القوية نظرًا لارتفاع احتمالية فوز الفريق المفضل بشكل ملحوظ مقارنة بمنافسه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "8f6ffa84b862696e58ac925c172d29dc",
+      "lig": "soccer_france_ligue_one",
+      "ev_sahibi": "Lorient",
+      "deplasman": "Auxerre",
+      "baslama_utc": "2027-01-02T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.5665,
+        "X": 0.2561,
+        "2": 0.1773
+      },
+      "tahmin": "1",
+      "guven": 0.3104,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4663,
+          "alt": 0.5337
+        },
+        "tahmin": "alt",
+        "guven": 0.0674,
+        "kaynak_sayisi": 14
+      },
+      "ai_metin": "Lorient'in ev sahibi olarak belirgin favori olduğu bir maç bekleniyor; olasılıklar %57 galibiyet ve %18 deplasman galibiyeti yönünde. Lorient'in ligde 8. sırada, Auxerre'in ise 16. sırada ve küme düşme hattına çok yakın olması, motivasyon farkını ayrıca öne çıkarıyor. Maç, favorinin olasılığının rakibinden belirgin yüksek olması nedeniyle güçlü tahmin listesinde yer alıyor.",
+      "ai_metinler": {
+        "en": "A match where Lorient is the clear favorite at home is expected, with probabilities of 57% for a home win and 18% for an away win. Lorient's 8th place in the league, compared to Auxerre's 16th place and being very close to the relegation zone, further highlights the difference in motivation. The match is on the strong prediction list due to the favorite's significantly higher probability compared to their opponent.",
+        "es": "Se espera un partido en el que Lorient sea el claro favorito jugando en casa; la probabilidad de victoria para ellos es del 57% y la de victoria visitante del 18%. La posición de Lorient en la liga, 8º, frente a la de Auxerre, 16º y muy cerca de la zona de descenso, resalta además la diferencia de motivación. El partido se encuentra en la lista de predicciones fuertes debido a que la probabilidad del favorito es significativamente mayor que la de su rival.",
+        "de": "Ein Spiel wird erwartet, in dem Lorient als Gastgeber klarer Favorit ist; die Wahrscheinlichkeiten liegen bei 57% für einen Heimsieg und 18% für einen Auswärtssieg. Die Tatsache, dass Lorient auf dem 8. Tabellenplatz liegt, während Auxerre auf dem 16. Platz und sehr nah an der Abstiegszone ist, unterstreicht den Motivationsunterschied zusätzlich. Das Spiel steht auf der Liste der starken Prognosen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für den Gegner.",
+        "fr": "Un match où Lorient est le favori net à domicile est attendu ; les probabilités sont de 57 % pour une victoire de Lorient et 18 % pour une victoire à l'extérieur. Le classement de Lorient à la 8ème place et celui d'Auxerre à la 16ème place, très proche de la zone de relégation, soulignent également la différence de motivation. Le match figure dans la liste des prévisions fortes en raison de la probabilité nettement plus élevée du favori par rapport à son adversaire.",
+        "it": "Si prevede una partita in cui il Lorient è il netto favorito in casa; le probabilità sono del 57% per una vittoria casalinga e del 18% per una vittoria esterna. La posizione dell'8° posto del Lorient in campionato, rispetto al 16° posto dell'Auxerre e alla sua vicinanza alla zona retrocessione, evidenzia ulteriormente la differenza di motivazione. La partita è considerata una forte candidata grazie alla probabilità nettamente superiore del favorito rispetto all'avversario.",
+        "pt": "Espera-se uma partida onde o Lorient é o claro favorito jogando em casa, com probabilidades de 57% para a vitória do mandante e 18% para a vitória do visitante. A diferença de motivação é ainda mais destacada pelo fato de o Lorient estar em 8º lugar na liga, enquanto o Auxerre está em 16º e muito perto da zona de rebaixamento. A partida está na lista de prognósticos fortes devido à probabilidade significativamente maior do favorito em relação ao seu adversário.",
+        "ar": "تُتوقع مباراة يكون فيها لوريان هو المرشح الواضح على أرضه، حيث تبلغ احتمالات فوزه 57% واحتمالات فوز الفريق الضيف 18%. يحتل لوريان المركز الثامن في الدوري، بينما يحتل أوكسير المركز السادس عشر وقريب جدًا من منطقة الهبوط، مما يبرز فرق الدافعية. المباراة مدرجة في قائمة التوقعات القوية نظرًا لأن احتمالات المرشح أعلى بكثير من احتمالات خصمه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "906346f7b6b9a79b8e1995cdcbfc8120",
+      "lig": "soccer_france_ligue_one",
+      "ev_sahibi": "Troyes",
+      "deplasman": "Rennes",
+      "baslama_utc": "2027-01-02T20:00:00Z",
+      "olasiliklar": {
+        "1": 0.2612,
+        "X": 0.2544,
+        "2": 0.4844
+      },
+      "tahmin": "2",
+      "guven": 0.2232,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5876,
+          "alt": 0.4124
+        },
+        "tahmin": "ust",
+        "guven": 0.1752,
+        "kaynak_sayisi": 9
+      },
+      "ai_metin": "Rennes, deplasmanda form sıkıntısına rağmen olasılıklarda belirgin biçimde önde; ancak Troyes'in son 5 maçta 6 gol atıp 8 gol yemesi ve Rennes'in dış sahada 13 gol yemiş olması, maçın açık ve gollü geçebileceğine işaret ediyor. Troyes'in 14. sırada olması ve lidere uzak kalışı ev sahibinin ciddi bir motivasyon farkı yaratmadığını gösteriyor. Bu maç güçlü tahmin listesinde değil, çünkü Rennes'in galibiyet olasılığı rakibine karşı yeterince büyük bir fark oluşturmuyor.",
+      "ai_metinler": {
+        "en": "Rennes is clearly favored in the probabilities despite their recent poor form away from home. However, Troyes' record of scoring 6 and conceding 8 goals in their last 5 matches, combined with Rennes conceding 13 goals on the road, suggests the match could be open and high-scoring. Troyes' 14th place position and distance from the leader indicates the home team isn't creating a significant motivational advantage. This match is not on our strong prediction list because Rennes' probability of winning doesn't create a large enough difference against their opponent.",
+        "es": "Rennes es claramente favorito en las probabilidades a pesar de su mala racha como visitante; sin embargo, el hecho de que Troyes haya marcado 6 goles y recibido 8 en sus últimos 5 partidos, junto con los 13 goles que Rennes ha encajado fuera de casa, sugiere que el partido podría ser abierto y con muchos goles. La 14ª posición de Troyes y su distancia con el líder indican que el equipo local no genera una diferencia de motivación significativa. Este partido no se encuentra en la lista de predicciones fuertes, ya que la probabilidad de victoria de Rennes no marca una diferencia lo suficientemente grande contra su rival.",
+        "de": "Rennes ist trotz seiner Auswärtsschwäche klarer Favorit. Allerdings deuten die 6 erzielten und 8 kassierten Tore von Troyes in den letzten 5 Spielen sowie die 13 Gegentore von Rennes auswärts auf ein offenes und torereiches Spiel hin. Troyes' 14. Tabellenplatz und der Abstand zum Tabellenführer deuten darauf hin, dass die Heimmannschaft keinen großen Motivationsvorteil hat. Dieses Spiel gehört nicht zu den Top-Prognosen, da die Wahrscheinlichkeit eines Sieges für Rennes keinen ausreichend großen Unterschied zu seinem Gegner ausmacht.",
+        "fr": "Malgré des difficultés en déplacement, Rennes est clairement favori dans les probabilités. Cependant, le fait que Troyes ait marqué 6 buts et encaissé 8 lors de ses 5 derniers matchs, combiné aux 13 buts encaissés par Rennes à l'extérieur, suggère que le match pourrait être ouvert et riche en buts. La 14ème place de Troyes et son éloignement du leader indiquent que l'équipe à domicile ne crée pas une différence de motivation significative. Ce match ne figure pas dans la liste des pronostics solides, car la probabilité de victoire de Rennes n'est pas suffisamment importante par rapport à son adversaire.",
+        "it": "Nonostante le difficoltà in trasferta, Rennes è nettamente favorito nelle probabilità. Tuttavia, il fatto che il Troyes abbia segnato 6 gol e ne abbia subiti 8 nelle ultime 5 partite, unito ai 13 gol subiti dal Rennes in trasferta, suggerisce che la partita potrebbe essere aperta e ricca di gol. Il 14° posto del Troyes e la distanza dalla vetta indicano che la squadra di casa non ha un vantaggio motivazionale significativo. Questa partita non è tra quelle con le maggiori probabilità di successo, poiché la probabilità di vittoria del Rennes non è sufficientemente elevata rispetto all'avversario.",
+        "pt": "Rennes é o favorito claro, apesar de estar em má fase fora de casa. No entanto, o Troyes marcou 6 gols e sofreu 8 nos últimos 5 jogos, e o Rennes sofreu 13 gols fora de casa, o que indica que a partida pode ser aberta e com muitos gols. A 14ª posição do Troyes e a distância para o líder mostram que o time da casa não tem uma grande diferença de motivação. Esta partida não está na lista de prognósticos fortes, pois a probabilidade de vitória do Rennes não é significativamente maior que a do seu adversário.",
+        "ar": "رين يتصدر الاحتمالات بشكل واضح على الرغم من معاناته خارج أرضه، ولكن تسجيل تروا لـ 6 أهداف واستقباله 8 أهداف في آخر 5 مباريات، بالإضافة إلى استقبال رين لـ 13 هدفًا خارج أرضه، يشير إلى أن المباراة قد تكون مفتوحة ومليئة بالأهداف. احتلال تروا للمركز 14 وابتعاده عن الصدارة يظهر أن أصحاب الأرض لا يخلقون فارقًا كبيرًا في الدافعية. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن احتمالية فوز رين لا تشكل فارقًا كبيرًا مقارنة بمنافسه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "c56867f3f674ea9250a42bfb53903091",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Monza",
+      "deplasman": "AC Milan",
+      "baslama_utc": "2027-01-02T19:45:00Z",
+      "olasiliklar": {
+        "1": 0.2045,
+        "X": 0.2508,
+        "2": 0.5448
+      },
+      "tahmin": "2",
+      "guven": 0.294,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.54,
+          "alt": 0.46
+        },
+        "tahmin": "ust",
+        "guven": 0.08,
+        "kaynak_sayisi": 15
+      },
+      "ai_metin": "AC Milan, %54 olasılıkla Monza'nın önünde ama bu fark, maçı güçlü tahminlerde öne çıkaracak kadar belirgin değil. Milan liderlikten 7 puan geride ve son beş deplasman maçında yenilmedi; Monza ise iç sahada son beş maçta 2 mağlubiyet aldı. Toplam golde 3 veya daha fazla gol olasılığı %54, en fazla 2 gol ise %46.",
+      "ai_metinler": {
+        "en": "AC Milan has a 54% probability of being ahead of Monza, but this difference is not significant enough to make the match stand out in strong predictions. Milan is 7 points behind the lead and has not lost in their last five away matches, while Monza has suffered 2 losses in their last five home games. The probability of 3 or more goals in total is 54%, and at most 2 goals is 46%.",
+        "es": "AC Milan tiene una probabilidad del 54% de estar por delante de Monza, pero esta diferencia no es lo suficientemente significativa como para destacar el partido en las predicciones fuertes. Milan está a 7 puntos del liderato y no ha perdido en sus últimos cinco partidos fuera de casa; Monza, por su parte, ha sufrido 2 derrotas en sus últimos cinco partidos en casa. La probabilidad de 3 o más goles en total es del 54%, mientras que la de como máximo 2 goles es del 46%.",
+        "de": "AC Milan hat mit 54% eine höhere Wahrscheinlichkeit als Monza, aber dieser Unterschied ist nicht groß genug, um das Spiel in starken Vorhersagen hervorzuheben. Milan liegt 7 Punkte hinter der Tabellenspitze und ist in den letzten fünf Auswärtsspielen ungeschlagen; Monza hat die letzten fünf Heimspiele mit 2 Niederlagen verloren. Die Wahrscheinlichkeit für 3 oder mehr Tore liegt bei 54%, die Wahrscheinlichkeit für höchstens 2 Tore bei 46%.",
+        "fr": "AC Milan a une probabilité de 54 % de devancer Monza, mais cette différence n'est pas assez marquée pour que le match se démarque dans les prévisions fortes. Milan est à 7 points du leader et n'a pas perdu lors de ses cinq derniers matchs à l'extérieur ; Monza, quant à lui, a subi 2 défaites lors de ses cinq derniers matchs à domicile. La probabilité de 3 buts ou plus est de 54 %, et celle d'au plus 2 buts est de 46 %.",
+        "it": "AC Milan ha una probabilità del 54% di essere davanti a Monza, ma questa differenza non è abbastanza marcata da rendere la partita un pronostico forte. Il Milan è a 7 punti dalla vetta e non ha perso nelle ultime cinque trasferte; il Monza, invece, ha subito 2 sconfitte nelle ultime cinque partite casalinghe. La probabilità di 3 o più gol è del 54%, mentre quella di al massimo 2 gol è del 46%.",
+        "pt": "O AC Milan tem 54% de probabilidade de estar à frente do Monza, mas essa diferença não é significativa o suficiente para destacar o jogo em previsões fortes. O Milan está 7 pontos atrás da liderança e não perdeu em seus últimos cinco jogos fora de casa; o Monza, por outro lado, sofreu 2 derrotas em seus últimos cinco jogos em casa. A probabilidade de 3 ou mais gols no total é de 54%, e a probabilidade de no máximo 2 gols é de 46%.",
+        "ar": "احتمالية فوز إيه سي ميلان على مونزا هي 54%، لكن هذا الفارق ليس كبيراً بما يكفي لجعله التوقع الأقوى للمباراة. ميلان يتخلف بـ 7 نقاط عن الصدارة ولم يخسر في آخر خمس مباريات خارج أرضه؛ بينما خسر مونزا مباراتين في آخر خمس مباريات على أرضه. احتمالية تسجيل 3 أهداف أو أكثر هي 54%، واحتمالية تسجيل هدفين أو أقل هي 46%."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
     {
       "mac_id": "abc1f8407d11fdad443f46c5e26ae3ed",
       "lig": "soccer_epl",
@@ -35,11 +306,11 @@
         "pt": "Nesta partida, embora o Bournemouth, time da casa, tenha uma leve vantagem, o cenário está bastante equilibrado; a probabilidade de Aston Villa vencer fora de casa é de 32%, próxima à probabilidade de Bournemouth vencer em casa, que é de 41%. O fato de ambas as equipes estarem em 8º e 10º lugar na liga e distantes do líder indica que a partida é uma disputa importante por pontos. Considerando a classificação e a forma recente, a produtividade do Villa fora de casa é notável, mas esta partida não foi incluída na lista de prognósticos fortes porque a diferença de probabilidade do favorito contra o adversário não é suficientemente grande.",
         "ar": "في هذه المباراة، على الرغم من أن بورنموث صاحب الأرض لديه أفضلية طفيفة، إلا أن الوضع متوازن إلى حد كبير؛ احتمالية أستون فيلا خارج أرضه بنسبة 32% قريبة من احتمالية بورنموث على أرضه بنسبة 41%. حقيقة أن كلا الفريقين يحتلان المركزين الثامن والعاشر في الدوري وبعيدان عن المتصدر تشير إلى أن المباراة تمثل صراعًا مهمًا على النقاط. بالنظر إلى ترتيب الدوري والنتائج الأخيرة، فإن إنتاجية فيلا خارج أرضه ملحوظة، ولكن هذه المباراة لم تُدرج في قائمة التوقعات القوية لأن فارق الاحتمالية بين المرشح والفريق المنافس ليس كبيرًا بما يكفي."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "X",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tuttu": false,
+      "alt_ust_tuttu": false,
       "ucretsiz": false
     },
     {
@@ -75,11 +346,11 @@
         "pt": "Real Sociedad tem uma vantagem clara como mandante: probabilidade de vitória de 59%, contra 18% do Osasuna, que joga fora. A equipe da casa tem três vitórias nos últimos cinco jogos em casa, mas sua oitava posição na liga e 26 pontos de distância para o líder indicam que esta partida é mais sobre manter a posição do que uma disputa pelo título. O Osasuna, por sua vez, está em 14º lugar, não conquistou nenhum ponto nos últimos cinco jogos fora de casa e sofreu 12 gols; este cenário é o fator mais claro que fortalece o favorito. A partida foi incluída na lista de previsões fortes devido à probabilidade significativamente maior do favorito em comparação com seu oponente.",
         "ar": "ريال سوسيداد هو المرشح الأوفر حظاً كفريق مستضيف، باحتمالية فوز تبلغ 59% مقابل 18% لأوساسونا الضيف. يمتلك الفريق المضيف ثلاث انتصارات في آخر خمس مباريات على أرضه، لكن احتلاله للمركز الثامن في الدوري وابتعاده بفارق 26 نقطة عن المتصدر يشير إلى أن هذه المباراة ليست سباقاً على اللقب بل مباراة للحفاظ على المراكز. أما أوساسونا فيحتل المركز الرابع عشر، ولم يحصل على أي نقاط في آخر خمس مباريات خارج أرضه واستقبل 12 هدفاً؛ هذا الوضع هو العامل الأكثر وضوحاً الذي يعزز كفة المرشح. تم اختيار المباراة لقائمة التوقعات القوية نظراً لأن احتمالية فوز المرشح أعلى بكثير من احتمالية فوز منافسه."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "X",
+      "skor": "1-1",
+      "toplam_gol": 2,
+      "tuttu": false,
+      "alt_ust_tuttu": false,
       "ucretsiz": false
     },
     {
@@ -10486,225 +10757,6 @@
       "gercek_sonuc": "2",
       "skor": "1-2",
       "toplam_gol": 3,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": true
-    },
-    {
-      "mac_id": "8742d72bd33f03a724809542a766f7d4",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "Real Betis",
-      "deplasman": "Como",
-      "baslama_utc": "2026-12-09T17:45:00Z",
-      "olasiliklar": {
-        "1": 0.3613,
-        "X": 0.2535,
-        "2": 0.3852
-      },
-      "tahmin": "2",
-      "guven": 0.0239,
-      "alt_ust": null,
-      "ai_metin": "Maç, olasılıklara göre dengeli seyrediyor ve deplasmandaki Como %39 ile çok hafif önde; Real Betis %36, beraberlik ise %25. Her iki takımın son beş maçta üçer galibiyeti var, ancak Como'nun deplasmandaki performansı (15 gol atıp 7 gol yemesi) dikkat çekiyor. Bu maç, güçlü tahmin listesine alınmak için yeterli netlik taşımadığından, sonucu büyük ölçüde açık bırakan bir karşılaşma olarak değerlendirilmeli.",
-      "ai_metinler": {
-        "en": "The match is evenly balanced on probabilities, with away side Como slightly ahead at 39%; Real Betis stand at 36%, and a draw at 25%. Both teams have three wins in their last five matches, but Como's away form (15 goals scored and 7 conceded) stands out. Since this match does not have enough clarity to be included in the strong-picks list, it should be regarded as a contest that leaves the outcome largely open.",
-        "es": "El partido se presenta equilibrado según las probabilidades, y el Como, que juega como visitante, tiene una ligera ventaja con un 39%; el Real Betis tiene un 36% y el empate un 25%. Ambos equipos cuentan con tres victorias en sus últimos cinco partidos, pero el rendimiento del Como fuera de casa (15 goles anotados y 7 recibidos) llama la atención. Como este encuentro no ofrece suficiente claridad para incluirlo en la lista de pronósticos destacados, debe considerarse un enfrentamiento de resultado muy abierto.",
-        "de": "Das Spiel verläuft laut den Wahrscheinlichkeiten ausgeglichen, wobei der auswärts spielende Como mit 39% leicht vorne liegt; Real Betis kommt auf 36%, ein Unentschieden auf 25%. Beide Teams haben in ihren letzten fünf Spielen jeweils drei Siege, allerdings fällt die Auswärtsleistung von Como auf (15 erzielte und 7 erhaltene Tore). Da diese Begegnung nicht genug Klarheit bietet, um in die Liste der starken Vorhersagen aufgenommen zu werden, sollte sie als ein Spiel betrachtet werden, dessen Ausgang weitgehend offen bleibt.",
-        "fr": "Le match est équilibré selon les probabilités, et Como, à l'extérieur, est très légèrement en tête avec 39 %. Le Real Betis affiche 36 %, tandis que le match nul ressort à 25 %. Les deux équipes ont remporté trois victoires lors de leurs cinq derniers matchs, mais la performance de Como à l'extérieur (15 buts marqués et 7 encaissés) attire l'attention. Cette rencontre n'offre pas assez de netteté pour figurer dans la liste des pronostics forts ; elle doit donc être considérée comme un affrontement dont l'issue reste largement ouverte.",
-        "it": "La partita si presenta equilibrata secondo le probabilità, con il Como in trasferta leggermente avanti al 39%; il Real Betis si attesta al 36%, mentre il pareggio ha una probabilità del 25%. Entrambe le squadre hanno vinto tre delle ultime cinque partite, ma il rendimento del Como in trasferta (15 gol segnati e 7 subiti) merita attenzione. Poiché questo incontro non presenta una chiarezza sufficiente per essere inserito nell'elenco dei pronostici più solidi, va considerato una sfida con un esito in gran parte aperto.",
-        "pt": "O jogo está equilibrado segundo as probabilidades, e o Como, como visitante, está ligeiramente à frente com 39%; o Real Betis tem 36%, enquanto o empate tem 25%. Ambas as equipes venceram três das últimas cinco partidas, mas o desempenho do Como fora de casa (15 gols marcados e 7 sofridos) chama a atenção. Como este confronto não apresenta clareza suficiente para ser incluído na lista de destaques, deve ser avaliado como um encontro em que o resultado permanece em grande parte em aberto."
-      },
-      "gercek_sonuc": "X",
-      "skor": "0-0",
-      "toplam_gol": 0,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "ŠK Slovan Bratislava",
-      "deplasman": "Shakhtar Donetsk",
-      "baslama_utc": "2026-12-09T17:45:00Z",
-      "olasiliklar": {
-        "1": 0.18,
-        "X": 0.2283,
-        "2": 0.5917
-      },
-      "tahmin": "2",
-      "guven": 0.3634,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5909,
-          "alt": 0.4091
-        },
-        "tahmin": "ust",
-        "guven": 0.1818,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Shakhtar Donetsk, ŠK Slovan Bratislava'ya karşı %59 ile belirgin biçimde önde görünüyor; ev sahibinin %18 olan galibiyet olasılığı bu farkın büyüklüğünü gösteriyor. Slovan'ın son dört maçta gol atamayıp 13 gol yemesi, Shakhtar'ın ise son dört maçta yalnızca bir galibiyet alabilmesine rağmen rakibinden belirgin biçimde daha dengeli bir tabloya sahip olması bu öngörüyü destekliyor. Maçın güçlü tahmin listesinde yer almasının nedeni, olasılığın seçim aralığında olması ve eleme koşullarının hiçbirine takılmaması.",
-      "ai_metinler": {
-        "en": "Shakhtar Donetsk is clearly ahead of ŠK Slovan Bratislava with a 59% probability, and the home side's 18% win probability reflects how large that gap is. Slovan's failure to score in its last four matches while conceding 13 goals, together with Shakhtar's more balanced record despite winning only one of its last four matches, supports this assessment. The match appears on the strong-prediction list because its probability falls within the selection range and it meets none of the exclusion criteria.",
-        "es": "Shakhtar Donetsk aparece claramente por delante de ŠK Slovan Bratislava con un 59%; la probabilidad de victoria del local, de un 18%, refleja la magnitud de esta diferencia. En sus últimos cuatro partidos, Slovan no ha logrado marcar y ha recibido 13 goles, mientras que Shakhtar, aunque solo ha conseguido una victoria en ese mismo período, presenta un panorama mucho más equilibrado que su rival, lo que respalda esta previsión. El partido figura en la lista de pronósticos destacados porque la probabilidad se encuentra dentro del rango seleccionado y no cumple ninguna de las condiciones de exclusión.",
-        "de": "Shakhtar Donetsk liegt gegenüber ŠK Slovan Bratislava mit 59% deutlich vorn; die Siegwahrscheinlichkeit des Gastgebers von 18% zeigt, wie groß dieser Unterschied ist. Dass Slovan in den letzten vier Spielen kein Tor erzielen konnte und 13 Gegentore kassierte, während Shakhtar trotz nur eines Sieges in den letzten vier Spielen ein deutlich ausgeglicheneres Bild als der Gegner abgibt, stützt diese Einschätzung. Die Partie steht auf der Liste der starken Prognosen, weil die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen greift.",
-        "fr": "Shakhtar Donetsk apparaît nettement favori face au ŠK Slovan Bratislava avec une probabilité de 59 %, et la probabilité de victoire de l'équipe à domicile, à 18 %, illustre bien l'ampleur de cet écart. Le fait que Slovan n'ait pas marqué lors de ses quatre derniers matchs et ait encaissé 13 buts sur cette période, alors que Shakhtar, malgré une seule victoire lors de ses quatre derniers matchs, présente un bilan nettement plus équilibré que son adversaire, soutient cette prévision. Si la rencontre figure dans la liste des pronostics forts, c'est parce que la probabilité se situe dans la plage de sélection et qu'elle ne remplit aucune des conditions d'exclusion.",
-        "it": "Lo Shakhtar Donetsk appare nettamente favorito contro lo ŠK Slovan Bratislava, con una probabilità del 59%; la probabilità di vittoria della squadra di casa, pari al 18%, mostra quanto sia ampia questa differenza. Il fatto che lo Slovan non segni da quattro partite e ne abbia subiti 13, mentre lo Shakhtar, pur avendo vinto una sola volta nelle ultime quattro gare, presenti un quadro molto più equilibrato rispetto all'avversario, sostiene questa previsione. La partita compare nell'elenco delle previsioni più solide perché la probabilità rientra nell'intervallo selezionato e non soddisfa nessuna delle condizioni di esclusione.",
-        "pt": "Shakhtar Donetsk aparece claramente à frente do ŠK Slovan Bratislava com 59%, e a probabilidade de vitória do mandante, de 18%, mostra o tamanho dessa diferença. O fato de o Slovan não ter marcado nenhum gol nos últimos quatro jogos e ter sofrido 13 gols, enquanto o Shakhtar, apesar de ter vencido apenas uma vez nos últimos quatro jogos, apresenta um quadro bem mais equilibrado que o adversário, reforça essa projeção. A partida está na lista de destaques porque a probabilidade está dentro da faixa selecionada e não se enquadra em nenhuma das condições de exclusão."
-      },
-      "gercek_sonuc": "2",
-      "skor": "0-3",
-      "toplam_gol": 3,
-      "tuttu": true,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "9aeb221243f84003c1857479e76c7c09",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "AEK Athens",
-      "deplasman": "Galatasaray",
-      "baslama_utc": "2026-12-08T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.3672,
-        "X": 0.2623,
-        "2": 0.3705
-      },
-      "tahmin": "2",
-      "guven": 0.0033,
-      "alt_ust": null,
-      "ai_metin": "AEK Athens ile Galatasaray dengeli bir maça çıkıyor; olasılıklar her iki takım için %37 olarak eşit, beraberlik ise %26. Asıl hikâye formda: Galatasaray son 5 maçında 4 galibiyet alıp deplasmanda da 3 galibiyetle güçlü bir görünüm sergilerken, AEK son 4 maçında puan alamadı ve 12 gol yedi. Bu tablo, deplasman takımının avantajını sayılardan daha anlamlı kılıyor. Maçın güçlü tahmin listesine alınmamasının nedeni ise geçmiş tahminlerdeki isabetin bu güven düzeyi için yeterince yüksek olmaması ve maçın belirgin bir favori taşımamasıdır.",
-      "ai_metinler": {
-        "en": "AEK Athens faces Galatasaray in a balanced match; the probabilities are equal for both teams at 37%, while the probability of a draw is 26%. The real story lies in form: Galatasaray has won 4 of its last 5 matches and, with 3 away wins, shows a strong picture on the road, while AEK has failed to earn any points in its last 4 matches and has conceded 12 goals. This picture makes the away side's advantage more meaningful than the numbers alone suggest. The reason this match is not included in the strong prediction list is that the accuracy of past predictions is not high enough for this level of confidence, and the match does not have a clear favorite.",
-        "es": "AEK Atenas contra Galatasaray es un partido equilibrado; las probabilidades son iguales para ambos equipos, con un 37%, mientras que el empate tiene un 26%. La verdadera historia está en la forma: el Galatasaray ganó 4 de sus últimos 5 partidos y también muestra un buen rendimiento fuera de casa, con 3 victorias, mientras que el AEK no ha sumado puntos en sus últimos 4 encuentros y ha encajado 12 goles. Este panorama hace que la ventaja del visitante sea más significativa que lo que indican los números. La razón por la que este partido no aparece en la lista de pronósticos destacados es que el acierto de los pronósticos anteriores no es lo bastante alto para este nivel de confianza, y el encuentro no tiene un favorito claro.",
-        "de": "AEK Athen gegen Galatasaray ist eine ausgeglichene Partie; die Wahrscheinlichkeiten sind für beide Mannschaften mit jeweils 37% gleich, während das Unentschieden bei 26% liegt. Die eigentliche Geschichte liegt in der Form: Galatasaray hat in den letzten 5 Spielen 4 Siege geholt und zeigt mit 3 Auswärtssiegen ein starkes Bild, während AEK in den letzten 4 Spielen keine Punkte holen konnte und 12 Gegentore kassierte. Diese Lage macht den Vorteil der Gastmannschaft aussagekräftiger als die bloßen Zahlen. Dass die Partie nicht in die Liste der starken Vorhersagen aufgenommen wurde, liegt daran, dass die Trefferquote früherer Vorhersagen für dieses Vertrauensniveau nicht hoch genug ist und die Begegnung keinen klaren Favoriten hat.",
-        "fr": "Le match AEK Athènes – Galatasaray s'annonce équilibré ; les probabilités sont égales pour les deux équipes à 37 %, tandis que le match nul ressort à 26 %. L'histoire réside avant tout dans la forme : Galatasaray a remporté 4 de ses 5 derniers matchs et affiche une belle dynamique en déplacement avec 3 victoires à l'extérieur, alors que AEK n'a pris aucun point lors de ses 4 dernières rencontres et a encaissé 12 buts. Ce constat rend l'avantage de l'équipe visiteuse plus parlant que les seuls chiffres. Si la rencontre n'a pas été retenue dans la liste des pronostics forts, c'est que la précision des pronostics passés n'est pas suffisamment élevée pour ce niveau de confiance, et que le match ne comporte pas de favori clairement identifié.",
-        "it": "AEK Atene e Galatasaray si affrontano in una partita equilibrata; le probabilità per entrambe le squadre sono uguali al 37%, mentre il pareggio si attesta al 26%. La vera storia è nella forma: il Galatasaray ha ottenuto 4 vittorie nelle ultime 5 partite e, con 3 vittorie in trasferta, mostra un rendimento solido, mentre l'AEK non ha conquistato punti nelle ultime 4 gare e ha subito 12 gol. Questo quadro rende il vantaggio della squadra ospite più significativo dei soli numeri. La partita non è stata inserita nell'elenco dei pronostici forti perché la precisione delle previsioni passate non è abbastanza alta per questo livello di fiducia e il match non presenta un favorito netto.",
-        "pt": "A AEK Atenas enfrenta o Galatasaray em um confronto equilibrado; as probabilidades são iguais para as duas equipes, com 37% cada, enquanto o empate tem 26%. A verdadeira história está na forma: o Galatasaray venceu 4 de seus últimos 5 jogos e, fora de casa, também mostra um desempenho forte com 3 vitórias, enquanto a AEK não somou pontos em seus últimos 4 jogos e sofreu 12 gols. Esse cenário torna a vantagem do time visitante mais significativa do que os números sozinhos indicam. O jogo não foi incluído na lista de palpites fortes porque o acerto em palpites anteriores não é alto o suficiente para esse nível de confiança, e a partida não tem um favorito claro."
-      },
-      "gercek_sonuc": "X",
-      "skor": "3-3",
-      "toplam_gol": 6,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "c9c3058395e023c35505d79c505f7c23",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "AS Roma",
-      "deplasman": "Sporting Lisbon",
-      "baslama_utc": "2026-12-08T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.656,
-        "X": 0.1968,
-        "2": 0.1471
-      },
-      "tahmin": "1",
-      "guven": 0.4592,
-      "alt_ust": null,
-      "ai_metin": "AS Roma, %66 olasılıkla belirgin favori; son 5 iç saha maçında 5 galibiyet alıp 17 gol atması bu üstünlüğü destekliyor. Roma'nın son 5 maçta 14 gol atıp bu maçların dördünde 3 veya daha fazla gol görmesi ve Sporting'in son 4 maçta 5 gol yemesi, maçın gollü geçebileceğine işaret ediyor. Bu maç, yüksek olasılık seviyesi nedeniyle güçlü tahmin listesine alındı.",
-      "ai_metinler": {
-        "en": "AS Roma is the clear favorite with a 66% probability; their 5 wins and 17 goals in their last 5 home matches support this edge. Roma's 14 goals in their last 5 matches, with 3 or more goals in four of those matches, and Sporting's 5 goals conceded in their last 4 matches, suggest the match could be high-scoring. Due to the high probability level, this match has been included in the strong prediction list.",
-        "es": "AS Roma, con una probabilidad del 66%, es el claro favorito; sus 5 victorias en los últimos 5 partidos como local y los 17 goles marcados respaldan esta superioridad. Que Roma haya marcado 14 goles en sus últimos 5 partidos, que en cuatro de esos encuentros se hayan visto 3 goles o más, y que Sporting haya encajado 5 goles en sus últimos 4 partidos, apunta a que el encuentro podría ser goleador. Este partido ha sido incluido en la lista de pronósticos destacados debido a su alta probabilidad.",
-        "de": "AS Roma ist mit einer Wahrscheinlichkeit von 66% klarer Favorit; die letzten 5 Heimspiele mit 5 Siegen und 17 erzielten Toren untermauern diese Überlegenheit. Dass Roma in den letzten 5 Spielen 14 Tore erzielt hat und in vier dieser Spiele 3 oder mehr Tore fielen, sowie dass Sporting in den letzten 4 Spielen 5 Gegentore kassiert hat, deutet darauf hin, dass die Partie torreich verlaufen könnte. Aufgrund der hohen Wahrscheinlichkeit wurde dieses Spiel in die Liste der starken Vorhersagen aufgenommen.",
-        "fr": "AS Roma, avec une probabilité de 66 %, est nettement favori ; leurs 5 victoires lors des 5 derniers matchs à domicile, avec 17 buts marqués, renforcent cette supériorité. Le fait que Rome ait marqué 14 buts lors de ses 5 derniers matchs, avec 3 buts ou plus dans quatre de ces rencontres, et que Sporting ait encaissé 5 buts lors de ses 4 derniers matchs, laisse penser que la rencontre pourrait être riche en buts. Ce match a été retenu dans la liste des pronostics solides en raison de son niveau de probabilité élevé.",
-        "it": "AS Roma, 66% di probabilità, è nettamente favorita; le 5 vittorie nelle ultime 5 partite casalinghe e i 17 gol segnati sostengono questa superiorità. Il fatto che la Roma abbia segnato 14 gol nelle ultime 5 partite, con 3 o più gol in quattro di queste gare, e che lo Sporting abbia subito 5 gol nelle ultime 4 partite, indica che la sfida potrebbe essere ricca di reti. Questa partita è stata inserita nell'elenco dei pronostici forti grazie all'elevato livello di probabilità.",
-        "pt": "AS Roma tem probabilidade de 66%, sendo claramente o favorito; suas 5 vitórias nos últimos 5 jogos em casa e os 17 gols marcados sustentam essa superioridade. A Roma marcou 14 gols nos últimos 5 jogos, e em quatro desses jogos houve 3 ou mais gols, enquanto o Sporting sofreu 5 gols nos últimos 4 jogos, o que indica que a partida pode ter muitos gols. Por causa da alta probabilidade, este jogo foi incluído na lista de destaques mais fortes."
-      },
-      "gercek_sonuc": "X",
-      "skor": "0-0",
-      "toplam_gol": 0,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "c37eddcccf96c6e365db48d92361243e",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "Aston Villa",
-      "deplasman": "Paris Saint Germain",
-      "baslama_utc": "2026-12-08T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.2467,
-        "X": 0.2335,
-        "2": 0.5198
-      },
-      "tahmin": "2",
-      "guven": 0.2731,
-      "alt_ust": null,
-      "ai_metin": "Paris Saint Germain deplasmanda son 5 maçını kazanmış ve yalnızca 4 gol yemiş; bu yüzden maçın net favorisi konumunda. Aston Villa'nın iç sahadaki 3 beraberliği ve son maçlardaki savunma açıkları ise ev sahibinin direncinin tam olarak kırılıp kırılmayacağını belirsiz kılıyor. Maç, PSG'nin %52 olasılıkla kazanmasıyla güçlü tahmin listesine alınmış durumda; çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
-      "ai_metinler": {
-        "en": "Paris Saint Germain has won its last 5 away matches and conceded only 4 goals, which makes it the clear favorite for this game. However, Aston Villa's 3 draws at home and the defensive weaknesses in its recent matches leave it uncertain whether the host's resistance will be fully broken. The match has been placed on the strong prediction list with PSG's probability of winning at 52%, since the probability falls within the selection range and none of the exclusion conditions apply.",
-        "es": "París Saint-Germain ha ganado sus últimos 5 partidos como visitante y solo ha recibido 4 goles; por eso es el claro favorito del encuentro. Sin embargo, los 3 empates de Aston Villa en casa y sus fallos defensivos en los últimos partidos hacen incierto si la resistencia del anfitrión se romperá por completo. El partido ha sido incluido en la lista de pronósticos destacados porque la probabilidad de que PSG gane es del 52%, situada dentro del rango de selección, y ninguna de las condiciones de exclusión se cumple.",
-        "de": "Paris Saint Germain hat in der Auswärtsfremde seine letzten 5 Spiele gewonnen und dabei nur 4 Gegentore kassiert; deshalb gilt es klar als Favorit der Partie. Die 3 Unentschieden von Aston Villa auf eigenem Platz und die Abwehrschwächen in den jüngsten Spielen lassen jedoch offen, ob der Heimvorteil die Widerstandskraft des Gastgebers tatsächlich vollständig brechen wird. Die Partie ist mit einer Wahrscheinlichkeit von 52% für einen Sieg von PSG in die Liste der aussichtsreichsten Prognosen aufgenommen, da die Wahrscheinlichkeit im Auswahlbereich liegt und keine der Ausschlussbedingungen zutrifft.",
-        "fr": "Paris Saint-Germain a remporté ses 5 derniers matchs à l'extérieur et n'a encaissé que 4 buts ; il fait donc figure de favori net pour cette rencontre. Les 3 matchs nuls d'Aston Villa à domicile et ses lacunes défensives lors des dernières rencontres laissent toutefois planer un doute sur la question de savoir si la résistance du club local sera réellement brisée. La probabilité que PSG l'emporte est de 52 %, ce qui place la rencontre parmi les pronostics les plus solides, car cette probabilité se situe dans la fourchette retenue et aucune des conditions d'exclusion n'est remplie.",
-        "it": "Paris Saint Germain deplasmanda son 5 maçını kazanmış ve yalnızca 4 gol yemiş; bu yüzden maçın net favorisi konumunda. Aston Villa'nın iç sahadaki 3 beraberliği ve son maçlardaki savunma açıkları ise ev sahibinin direncinin tam olarak kırılıp kırılmayacağını belirsiz kılıyor. Maç, PSG'nin 52% olasılıkla kazanmasıyla güçlü tahmin listesine alınmış durumda; çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.",
-        "pt": "Paris Saint Germain deplasmanda son 5 maçını kazanmış ve yalnızca 4 gol yemiş; bu yüzden maçın net favorisi konumunda. Aston Villa'nın iç sahadaki 3 beraberliği ve son maçlardaki savunma açıkları ise ev sahibinin direncinin tam olarak kırılıp kırılmayacağını belirsiz kılıyor. Maç, PSG'nin %52 olasılıkla kazanmasıyla güçlü tahmin listesine alınmış durumda; çünkü olasılık seçim aralığında ve eleme koşullarının hiçbiri geçerli değil.\n\nNote: the source text contains \"tahmin listesi\" (prediction list), which I've rendered as \"lista de palpites\" below. Here's the translation:\n\nParis Saint Germain venceu seus últimos 5 jogos fora de casa e sofreu apenas 4 gols; por isso, aparece como o claro favorito do confronto. Os 3 empates do Aston Villa em casa e as falhas defensivas nas últimas partidas, porém, deixam incerto se a resistência do anfitrião será totalmente quebrada. Com probabilidade de 52% de vitória do PSG, o jogo entrou na lista de destaques, já que essa probabilidade está dentro da faixa de seleção e nenhuma das condições de exclusão se aplica."
-      },
-      "gercek_sonuc": "X",
-      "skor": "1-1",
-      "toplam_gol": 2,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "2f13c5da1a2d2a94e4ceb59feca66992",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "Barcelona",
-      "deplasman": "Manchester City",
-      "baslama_utc": "2026-12-08T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.4878,
-        "X": 0.2163,
-        "2": 0.2959
-      },
-      "tahmin": "1",
-      "guven": 0.1919,
-      "alt_ust": null,
-      "ai_metin": "Barcelona, ev sahibi olarak %49 kazanma olasılığıyla belirgin biçimde önde; son beş maçını kazanmış ve iç sahada tam bir form yakalamış durumda. Manchester City'nin son beş maçta yalnızca bir galibiyeti ve deplasmanda iki mağlubiyeti var; bu tablo ev sahibi üstünlüğünü destekliyor. Yine de bu tahmin, bağlamda güçlü tahmin listesine alındığına dair bir ifade bulunmadığı için ekstra bir güven notu taşımıyor.",
-      "ai_metinler": {
-        "en": "Barcelona, home advantage, has a clear lead with a 49% probability of winning; they have won their last five matches and are in excellent form at home. Manchester City has won only one of its last five matches and lost two away games; this record supports the home side's advantage. Even so, this prediction carries no additional confidence note, since there is no statement in the context that it has been placed on the strong predictions list.",
-        "es": "Barcelona, ev sahibi olarak %49 kazanma olasılığıyla belirgin biçimde önde; son beş maçını kazanmış ve iç sahada tam bir form yakalamış durumda. Manchester City'nin son beş maçta yalnızca bir galibiyeti ve deplasmanda iki mağlubiyeti var; bu tablo ev sahibi üstünlüğünü destekliyor. Yine de bu tahmin, bağlamda güçlü tahmin listesine alındığına dair bir ifade bulunmadığı için ekstra bir güven notu taşımıyor.",
-        "de": "Barcelona ist als Heimmannschaft mit einer Siegwahrscheinlichkeit von 49% deutlich im Vorteil; das Team hat die letzten fünf Spiele gewonnen und ist zu Hause in hervorragender Form. Manchester City hat in den letzten fünf Spielen nur einen Sieg erzielt und zwei Auswärtsniederlagen kassiert; diese Bilanz unterstützt den Heimvorteil. Dennoch besitzt diese Einschätzung keine zusätzliche Vertrauensangabe, da im Kontext kein Hinweis darauf vorliegt, dass sie in die Liste der starken Einschätzungen aufgenommen wurde.",
-        "fr": "Barcelone, à domicile, est nettement favori avec une probabilité de 49 % de l'emporter ; l'équipe a remporté ses cinq derniers matchs et affiche une forme parfaite à domicile. Manchester City n'a gagné qu'un seul de ses cinq derniers matchs et a perdu deux déplacements, un tableau qui renforce l'avantage du côté local. Cette prévision ne comporte toutefois aucune note de confiance supplémentaire, car le contexte ne mentionne pas qu'elle figure parmi les pronostics forts.",
-        "it": "Barcellona, squadra di casa, è nettamente favorita con una probabilità di vittoria del 49%; ha vinto le ultime cinque partite e sta attraversando un momento di forma perfetta davanti al proprio pubblico. Il Manchester City ha ottenuto una sola vittoria nelle ultime cinque partite e ha subito due sconfitte in trasferta; questo quadro sostiene la superiorità del Barcellona in casa. Tuttavia, questa previsione non presenta alcuna nota di affidabilità aggiuntiva, poiché nel contesto non c'è alcuna indicazione che sia stata inserita nell'elenco delle previsioni più solide.",
-        "pt": "Barcelona, ev sahibi olarak %49 kazanma probabilidade significativamente à frente; venceu seus últimos cinco jogos e está em plena forma em casa. O Manchester City tem apenas uma vitória nos últimos cinco jogos e duas derrotas fora de casa; esse cenário reforça a vantagem do time da casa. No entanto, essa previsão não carrega nenhuma nota de confiança adicional, pois não há nenhuma indicação no contexto de que ela tenha sido incluída na lista de previsões fortes."
-      },
-      "gercek_sonuc": "1",
-      "skor": "2-1",
-      "toplam_gol": 3,
-      "tuttu": true,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "87632464088d5ba058a6778feb2dc1a7",
-      "lig": "soccer_uefa_champs_league",
-      "ev_sahibi": "Bayern Munich",
-      "deplasman": "Slavia Praha",
-      "baslama_utc": "2026-12-08T20:00:00Z",
-      "olasiliklar": {
-        "1": 0.8488,
-        "X": 0.0993,
-        "2": 0.0518
-      },
-      "tahmin": "1",
-      "guven": 0.7495,
-      "alt_ust": null,
-      "ai_metin": "Bayern Münih, iç sahada son 5 maçta 2 galibiyet ve 3 beraberlik alarak yenilmedi; Slavia Prağa ise son 4 maçında galibiyet alamadı ve 7 gol yedi. Ev sahibi %85 kazanma olasılığıyla belirgin favori, ancak Bayern'in son maçlarında 4 gol yemesi ve maçların yarısından fazlasında üç gol görülmüş olması, sonucun tek taraflı olmayabileceğine işaret ediyor. Bu maçın güçlü tahmin listesine alınmamasının nedeni, kaynaklar arasında belirgin görüş farkı bulunması ve belirsizliğin normalin üzerinde olması.",
-      "ai_metinler": {
-        "en": "Bayern Munich has not lost in its last 5 home matches, winning 2 and drawing 3; Slavia Prague, meanwhile, has failed to win any of its last 4 matches and has conceded 7 goals. The home side is the clear favourite with an 85% probability of winning, yet Bayern conceding 4 goals in its recent matches and three or more goals being scored in more than half of the matches suggest the result may not be one-sided. The reason this match was not included in the strong picks list is the noticeable difference of opinion among sources and the uncertainty being above the norm.",
-        "es": "El Bayern Múnich no ha perdido en sus últimos 5 partidos en casa, con 2 victorias y 3 empates; el Slavia de Praga, por su parte, no ha logrado ninguna victoria en sus últimos 4 partidos y ha recibido 7 goles. El local es el favorito claro con una probabilidad de victoria del 85%, pero que el Bayern haya encajado 4 goles en sus últimos partidos y que en más de la mitad de los encuentros se hayan visto 3 o más goles indica que el resultado podría no ser unilateral. La razón por la que este partido no se ha incluido en la lista de pronósticos sólidos es que las fuentes presentan diferencias de opinión notables y la incertidumbre es superior a la normal.",
-        "de": "Bayern München ist im eigenen Stadion in den letzten 5 Spielen ungeschlagen geblieben, mit 2 Siegen und 3 Unentschieden. Slavia Prag hingegen konnte in den letzten 4 Spielen keinen Sieg einfahren und kassierte dabei 7 Gegentore. Der Gastgeber gilt mit einer Siegwahrscheinlichkeit von 85% als klarer Favorit. Allerdings hat Bayern in den letzten Spielen 4 Gegentore hinnehmen müssen, und in mehr als der Hälfte der Spiele fielen 3 oder mehr Tore. Das deutet darauf hin, dass das Ergebnis möglicherweise nicht einseitig ausfallen wird. Dass diese Partie nicht in die Liste der starken Vorhersagen aufgenommen wurde, liegt an deutlichen Meinungsunterschieden zwischen den Quellen sowie an einer Unsicherheit, die über dem Normalniveau liegt.",
-        "fr": "Le Bayern Munich n'a pas perdu à domicile lors de ses 5 derniers matchs, avec 2 victoires et 3 matchs nuls ; le Slavia Prague, lui, n'a pas gagné lors de ses 4 derniers matchs et a encaissé 7 buts. L'équipe à domicile est nettement favorite avec une probabilité de victoire de 85 %, mais le fait que le Bayern ait concédé 4 buts lors de ses derniers matchs et que plus de la moitié de ses rencontres aient vu 3 buts ou plus indique que le résultat pourrait ne pas être à sens unique. La raison pour laquelle ce match n'a pas été retenu dans la liste des pronostics forts est qu'il existe une divergence d'opinions marquée entre les sources et que l'incertitude y est supérieure à la normale.",
-        "it": "Il Bayern Monaco è rimasto imbattuto in casa nelle ultime 5 partite, con 2 vittorie e 3 pareggi; lo Slavia Praga, invece, non vince da 4 partite e ha subito 7 gol. La squadra di casa ha una probabilità dell'85% di vincere ed è nettamente favorita, tuttavia il fatto che il Bayern abbia subito 4 gol nelle sue ultime partite e che in più della metà delle partite si siano visti 3 o più gol indica che l'esito potrebbe non essere del tutto unilaterale. Questa partita non è stata inserita nell'elenco delle previsioni forti perché le fonti mostrano differenze di opinione significative e l'incertezza è superiore alla norma.",
-        "pt": "Bayern Munique, em casa, não perde há 5 partidas, com 2 vitórias e 3 empates; já o Slavia Praga não venceu nenhuma das últimas 4 partidas e sofreu 7 gols. O mandante tem uma probabilidade de 85% de vencer e é claramente o favorito, mas o fato de o Bayern ter sofrido 4 gols em seus últimos jogos e de mais da metade das partidas ter tido 3 ou more gols... \n\nCorrection: the sentence should read \"e de mais da metade das partidas ter tido 3 ou mais gols\", indicating that the result may not be one-sided. Esta partida não foi incluída na lista de destaques de alta confiança porque há diferença significativa de opinião entre as fontes e a incerteza está acima do normal."
-      },
-      "gercek_sonuc": "2",
-      "skor": "3-5",
-      "toplam_gol": 8,
       "tuttu": false,
       "alt_ust_tuttu": null,
       "ucretsiz": true
