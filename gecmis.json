@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2027-01-02T17:30:58Z",
+  "guncelleme_utc": "2027-01-02T19:30:46Z",
   "mac_sayisi": 915,
   "maclar": [
     {
@@ -106,10 +106,10 @@
         "pt": "AS Roma é a favorita com 68% de probabilidade, jogando em casa; há uma diferença de 6 pontos entre a Roma, que está em 4º lugar na liga, e o Frosinone, em 7º, mas a Roma conquistou apenas 1 vitória nos últimos 5 jogos, enquanto o desempenho do Frosinone fora de casa (8 gols marcados e 15 sofridos) é fraco. O motivo para a partida estar na lista de previsões fortes é que a probabilidade do favorito é significativamente maior que a do adversário. A tendência de gols da Roma, com 3 ou mais gols em 3 dos últimos 5 jogos, e do Frosinone, que atingiu esse limite em 5 de suas partidas, sugere que a partida pode ter muitos gols; a probabilidade de 3 ou mais gols na Serie A é de 55%.",
         "ar": "AS Roma هو المرشح بنسبة احتمال 68% مع أفضلية اللعب على أرضه؛ هناك فارق 6 نقاط بين روما، الذي يحتل المركز الرابع في الدوري، وفروزينوني، الذي يحتل المركز السابع، لكن روما حقق فوزًا واحدًا فقط في آخر 5 مباريات، وأداء فروزينوني خارج أرضه ضعيف (سجل 8 واستقبل 15). سبب وجود المباراة في قائمة التوقعات القوية هو أن احتمال فوز المرشح أعلى بكثير من منافسه. ميل روما للتسجيل، حيث شهدت 3 من آخر 5 مباريات 3 أهداف أو أكثر، وميل فروزينوني، حيث شهدت 5 مباريات الوصول إلى هذا الحد، يشير أيضًا إلى أن المباراة قد تشهد أهدافًا؛ احتمال 3 أهداف أو أكثر في الدوري الإيطالي هو 55%."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "2-1",
+      "toplam_gol": 3,
+      "tuttu": true,
       "alt_ust_tuttu": null,
       "ucretsiz": false
     },
@@ -177,11 +177,11 @@
         "pt": "O Marseille entra em campo com uma leve vantagem, impulsionado por uma sequência de cinco vitórias consecutivas fora de casa e estando 8 pontos atrás do líder. No entanto, o retrospecto inconsistente do Brest em seus últimos quatro jogos em casa e sua nona posição com 21 pontos indicam que o resultado não é garantido. O motivo pelo qual a partida não está na lista de previsões fortes é que a probabilidade de vitória do Marseille, 38%, não se destaca significativamente da probabilidade do Brest, 35%. Além disso, a capacidade de ataque do Marseille também sugere a probabilidade de 3 ou mais gols.",
         "ar": "يبدأ مارسيليا المباراة بفضل نتائجه الأخيرة، حيث حقق خمسة انتصارات متتالية خارج أرضه، ويتقدم بفارق 8 نقاط عن المتصدر. ومع ذلك، فإن سجل بريست غير المتوازن في آخر أربع مباريات على أرضه، ومركزه التاسع برصيد 21 نقطة، يشير إلى أن النتيجة ليست محسومة. السبب وراء عدم إدراج المباراة في قائمة التوقعات القوية هو أن احتمالية فوز مارسيليا البالغة 38% لا تختلف بشكل كبير عن احتمالية فوز بريست البالغة 35%. بالإضافة إلى ذلك، فإن قدرة مارسيليا على تسجيل الأهداف تزيد من احتمالية تسجيل 3 أهداف أو أكثر."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "1",
+      "skor": "2-1",
+      "toplam_gol": 3,
+      "tuttu": false,
+      "alt_ust_tuttu": true,
       "ucretsiz": false
     },
     {
@@ -217,11 +217,11 @@
         "pt": "Espera-se uma partida muito equilibrada entre Levante e Valencia; o anfitrião Levante tem uma ligeira vantagem (36% contra 35%). Com o Levante perto da zona de rebaixamento e o Valencia parecendo mais estável na liga, ambos os times estão em posições inferiores e não podem se dar ao luxo de perder pontos. É notável que o Valencia não perdeu nos últimos 5 jogos fora de casa, mas esta partida não foi incluída na lista de previsões fortes devido à probabilidade não ser suficientemente grande.",
         "ar": "تُتوقع مباراة متوازنة للغاية بين ليفانتي وفالنسيا؛ حيث يمتلك الفريق المضيف ليفانتي أفضلية طفيفة بنسبة 36% مقابل 35%. مع اقتراب ليفانتي من منطقة الهبوط، وفالنسيا الذي يبدو أكثر استقرارًا في الدوري، يشير ذلك إلى أن كلا الفريقين في المراكز المتأخرة ولا يتحملان خسارة النقاط. من اللافت للنظر أن فالنسيا لم يخسر في آخر 5 مباريات خارج أرضه، ولكن هذه المباراة لم تُدرج في قائمة التوقعات القوية نظرًا لعدم وجود فرق كبير في الاحتمالات."
       },
-      "gercek_sonuc": null,
-      "skor": null,
-      "toplam_gol": null,
-      "tuttu": null,
-      "alt_ust_tuttu": null,
+      "gercek_sonuc": "X",
+      "skor": "0-0",
+      "toplam_gol": 0,
+      "tuttu": false,
+      "alt_ust_tuttu": true,
       "ucretsiz": false
     },
     {

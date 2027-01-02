@@ -1,600 +1,7 @@
 {
-  "guncelleme_utc": "2027-01-02T17:30:58Z",
-  "mac_sayisi": 32,
+  "guncelleme_utc": "2027-01-02T19:30:46Z",
+  "mac_sayisi": 28,
   "maclar": [
-    {
-      "mac_id": "408cbea68dc2fc25f207b54758597a8c",
-      "lig": "soccer_saudi_arabia_pro_league",
-      "ev_sahibi": "Diriyah Club",
-      "deplasman": "Al-Shabab",
-      "baslama_utc": "2027-01-02T14:55:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.2777,
-        "X": 0.2514,
-        "2": 0.471
-      },
-      "tahmin": "2",
-      "guven": 0.1933,
-      "alt_ust": null,
-      "ai_metin": "Al-Shabab, %47 olasılıkla Diriyah Club'ın önünde; ev sahibinin kazanma ihtimali %28, beraberlik ise %25. Favorinin üstünlüğü belirgin olsa da rakibiyle olasılık farkı yeterince büyük olmadığından bu maç güçlü tahmin listesine alınmadı.",
-      "ai_metinler": {
-        "en": "Al-Shabab has a 47% probability of finishing ahead of Diriyah Club. The home team has a 28% probability of winning, and a 25% probability of a draw. While the favorite's advantage is clear, the probability difference with their opponent is not large enough, so this match was not included in the strong predictions list.",
-        "es": "Al-Shabab tiene una probabilidad del 47% de estar por delante de Diriyah Club; la probabilidad de que el equipo local gane es del 28%, y el empate es del 25%. Aunque la superioridad del favorito es clara, la diferencia de probabilidad con su rival no es lo suficientemente grande, por lo que este partido no se incluyó en la lista de predicciones fuertes.",
-        "de": "Al-Shabab hat mit 47% eine höhere Wahrscheinlichkeit als Diriyah Club. Die Gewinnwahrscheinlichkeit für den Gastgeber liegt bei 28%, ein Unentschieden bei 25%. Obwohl der Favorit klar überlegen ist, wurde dieses Spiel nicht in die Liste der starken Prognosen aufgenommen, da der Wahrscheinlichkeitsunterschied zum Gegner nicht groß genug ist.",
-        "fr": "Al-Shabab a 47 % de probabilité de devancer Diriyah Club ; la probabilité de victoire de l'équipe à domicile est de 28 %, et celle d'un match nul est de 25 %. Bien que la supériorité du favori soit évidente, la différence de probabilité avec son adversaire n'est pas suffisamment importante pour que ce match soit inclus dans la liste des pronostics solides.",
-        "it": "Al-Shabab ha una probabilità del 47% di essere davanti a Diriyah Club; la probabilità di vittoria della squadra di casa è del 28%, mentre il pareggio è del 25%. Sebbene il vantaggio del favorito sia evidente, questa partita non è stata inclusa nella lista delle previsioni più affidabili poiché la differenza di probabilità con l'avversario non è sufficientemente ampia.",
-        "pt": "Al-Shabab tem 47% de probabilidade de ficar à frente do Diriyah Club; a probabilidade de vitória do time da casa é de 28%, e de empate é de 25%. Embora a superioridade do favorito seja clara, a diferença de probabilidade em relação ao adversário não é grande o suficiente para que esta partida seja incluída na lista de prognósticos fortes.",
-        "ar": "الشباب، باحتمالية 47% أمام نادي الدرعية؛ احتمالية فوز الفريق المضيف 28%، والتعادل 25%. على الرغم من تفوق المرشح الواضح، لم يتم إدراج هذه المباراة في قائمة التوقعات القوية لأن فارق الاحتمالية مع خصمه ليس كبيراً بما يكفي."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-18",
-              "lig": "soccer_saudi_arabia_pro_league",
-              "rakip": "Al-Khaleej",
-              "ic_saha": false,
-              "atilan": 5,
-              "yenilen": 1,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 5,
-            "yenilen": 1,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 0,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 0,
-            "yenilen": 0,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 5,
-            "yenilen": 1,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-21",
-              "lig": "soccer_saudi_arabia_pro_league",
-              "rakip": "Al-Ittihad",
-              "ic_saha": false,
-              "atilan": 4,
-              "yenilen": 4,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_saudi_arabia_pro_league",
-              "rakip": "Neom",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 2,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 2,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 8,
-            "yenilen": 6,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 1,
-            "galibiyet": 1,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 4,
-            "yenilen": 2,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 1,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 4,
-            "yenilen": 4,
-            "ust25": 1
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2026-12-30T05:37:28Z",
-        "son_utc": "2027-01-02T05:37:26Z",
-        "ilk": {
-          "1": 0.2832,
-          "X": 0.2541,
-          "2": 0.4627
-        },
-        "son": {
-          "1": 0.2774,
-          "X": 0.2505,
-          "2": 0.4722
-        }
-      },
-      "baglam": null,
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Levante",
-      "deplasman": "Valencia",
-      "baslama_utc": "2027-01-02T15:15:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3607,
-        "X": 0.2935,
-        "2": 0.3458
-      },
-      "tahmin": "1",
-      "guven": 0.0149,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.4825,
-          "alt": 0.5175
-        },
-        "tahmin": "alt",
-        "guven": 0.035,
-        "kaynak_sayisi": 14
-      },
-      "ai_metin": "Levante ile Valencia arasında çok dengeli bir maç bekleniyor; ev sahibi Levante yalnızca hafif önde (%36'ya %35). Küme düşme hattına yakın Levante ile ligde daha istikrarlı görünen Valencia, iki takımın da alt sıralarda olduğunu ve puan kaybetmeye tahammülleri olmadığını gösteriyor. Valencia'nın deplasmanda son 5 maçta yenilmemesi dikkat çekici, ancak bu maç güçlü tahmin listesine, olasılık farkının yeterince büyük olmaması nedeniyle alınmadı.",
-      "ai_metinler": {
-        "en": "A very balanced match is expected between Levante and Valencia; the home team Levante is only slightly favored (36% to 35%). With Levante close to the relegation zone and Valencia appearing more stable in the league, it shows both teams are in the lower standings and cannot afford to drop points. Valencia's unbeaten streak in their last 5 away matches is noteworthy, but this match was not included in the strong prediction list due to the probability difference not being large enough.",
-        "es": "Se espera un partido muy equilibrado entre Levante y Valencia; el equipo local, Levante, tiene una ligera ventaja (36% frente a 35%). Con Levante cerca de la zona de descenso y Valencia mostrando más consistencia en la liga, ambos equipos se encuentran en la parte baja de la tabla y no pueden permitirse perder puntos. Es notable que Valencia no haya perdido en sus últimos 5 partidos fuera de casa, sin embargo, este partido no se incluyó en la lista de predicciones fuertes debido a que la diferencia de probabilidad no es lo suficientemente grande.",
-        "de": "Ein sehr ausgeglichenes Spiel wird zwischen Levante und Valencia erwartet; der Heimvorteil liegt nur leicht bei Levante (36% zu 35%). Sowohl Levante, das sich nahe der Abstiegszone befindet, als auch Valencia, das in der Liga konstanter erscheint, zeigen, dass beide Teams im unteren Tabellenbereich stehen und sich keine Punktverluste leisten können. Bemerkenswert ist, dass Valencia in den letzten 5 Auswärtsspielen ungeschlagen ist, aber dieses Spiel wurde nicht in die Top-Vorhersagen aufgenommen, da der Wahrscheinlichkeitsunterschied nicht groß genug ist.",
-        "fr": "Un match très équilibré est attendu entre Levante et Valencia ; Levante, l'équipe à domicile, est légèrement favori (36 % contre 35 %). Levante, proche de la zone de relégation, et Valencia, qui semble plus stable en championnat, montrent que les deux équipes sont mal classées et ne peuvent pas se permettre de perdre des points. Il est à noter que Valencia est invaincu lors de ses 5 derniers matchs à l'extérieur, mais ce match n'a pas été inclus dans la liste des prédictions fortes car la différence de probabilité n'est pas suffisamment importante.",
-        "it": "Si prevede una partita molto equilibrata tra Levante e Valencia; il Levante, squadra di casa, è leggermente favorito (36% contro 35%). Il Levante, vicino alla zona retrocessione, e il Valencia, che appare più stabile in campionato, dimostrano che entrambe le squadre si trovano nelle posizioni basse della classifica e non possono permettersi di perdere punti. È degno di nota il fatto che il Valencia non abbia subito sconfitte nelle ultime 5 partite in trasferta, tuttavia questa partita non è stata inclusa nella lista dei pronostici più forti a causa della differenza di probabilità non sufficientemente ampia.",
-        "pt": "Espera-se uma partida muito equilibrada entre Levante e Valencia; o anfitrião Levante tem uma ligeira vantagem (36% contra 35%). Com o Levante perto da zona de rebaixamento e o Valencia parecendo mais estável na liga, ambos os times estão em posições inferiores e não podem se dar ao luxo de perder pontos. É notável que o Valencia não perdeu nos últimos 5 jogos fora de casa, mas esta partida não foi incluída na lista de previsões fortes devido à probabilidade não ser suficientemente grande.",
-        "ar": "تُتوقع مباراة متوازنة للغاية بين ليفانتي وفالنسيا؛ حيث يمتلك الفريق المضيف ليفانتي أفضلية طفيفة بنسبة 36% مقابل 35%. مع اقتراب ليفانتي من منطقة الهبوط، وفالنسيا الذي يبدو أكثر استقرارًا في الدوري، يشير ذلك إلى أن كلا الفريقين في المراكز المتأخرة ولا يتحملان خسارة النقاط. من اللافت للنظر أن فالنسيا لم يخسر في آخر 5 مباريات خارج أرضه، ولكن هذه المباراة لم تُدرج في قائمة التوقعات القوية نظرًا لعدم وجود فرق كبير في الاحتمالات."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Getafe",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Alavés",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 3,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Rayo Vallecano",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Real Racing Club de Santander",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-23",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Elche CF",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 6,
-            "yenilen": 10,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 8,
-            "yenilen": 10,
-            "ust25": 3
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 3,
-            "yenilen": 6,
-            "ust25": 2
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Espanyol",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-16",
-              "lig": "soccer_spain_copa_del_rey",
-              "rakip": "UE Sant Andreu",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Atlético Madrid",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "Getafe",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_spain_la_liga",
-              "rakip": "CA Osasuna",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 2,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 2,
-            "maglubiyet": 3,
-            "atilan": 2,
-            "yenilen": 8,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 9,
-            "yenilen": 3,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2027-01-01T05:37:23Z",
-        "son_utc": "2027-01-02T05:37:25Z",
-        "ilk": {
-          "1": 0.3607,
-          "X": 0.2935,
-          "2": 0.3458
-        },
-        "son": {
-          "1": 0.35,
-          "X": 0.2988,
-          "2": 0.3512
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 18,
-          "puan": 14,
-          "kalan_mac": 20,
-          "durum": "kume_baskisi"
-        },
-        "deplasman": {
-          "sira": 15,
-          "puan": 18,
-          "kalan_mac": 20,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "c44277ff0597923c6275930c59af3302",
-      "lig": "soccer_france_ligue_one",
-      "ev_sahibi": "Brest",
-      "deplasman": "Marseille",
-      "baslama_utc": "2027-01-02T16:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3469,
-        "X": 0.2723,
-        "2": 0.3809
-      },
-      "tahmin": "2",
-      "guven": 0.034,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5634,
-          "alt": 0.4366
-        },
-        "tahmin": "ust",
-        "guven": 0.1268,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Marseille, deplasmanda üst üste beş galibiyetle gelen formu ve liderden 8 puan geride olmasıyla maça hafif önde başlıyor; ancak Brest'in iç sahadaki son dört maçtaki dengesiz tablosu ve 21 puanla 9. sıradaki konumu, sonucun kesin olmadığını gösteriyor. Maçın güçlü tahmin listesine alınmamasının nedeni, Marseille'in %38 olasılığının Brest'in %35'inden belirgin biçimde ayrışmaması; ayrıca Marseille'in gol üretme gücü, 3 ve üzeri gol ihtimalini de öne çıkarıyor.",
-      "ai_metinler": {
-        "en": "Marseille starts as slight favorites, coming off five consecutive away wins and trailing the leader by 8 points. However, Brest's inconsistent form in their last four home matches and their 9th place position with 21 points indicate that the outcome is not certain. The match is not on the strong prediction list because Marseille's 38% probability is not significantly different from Brest's 35%. Additionally, Marseille's scoring ability highlights the probability of 3 or more goals.",
-        "es": "Marseille comienza el partido con una ligera ventaja, respaldado por su racha de cinco victorias consecutivas fuera de casa y estando a 8 puntos del líder; sin embargo, el rendimiento irregular de Brest en sus últimos cuatro partidos en casa y su novena posición con 21 puntos sugieren que el resultado no está decidido. La razón por la que el partido no se incluye en la lista de predicciones sólidas es que la probabilidad del 38% para Marseille no se diferencia significativamente del 35% para Brest; además, la capacidad goleadora de Marseille resalta la probabilidad de 3 o más goles.",
-        "de": "Marseille geht als leichter Favorit in die Partie, mit einer Serie von fünf Auswärtssiegen in Folge und 8 Punkten Rückstand auf den Tabellenführer. Die unbeständige Heimbilanz von Brest in den letzten vier Spielen und ihr 9. Tabellenplatz mit 21 Punkten deuten jedoch darauf hin, dass das Ergebnis nicht eindeutig ist. Der Grund, warum das Spiel nicht auf der Liste der Top-Vorhersagen steht, ist, dass die Wahrscheinlichkeit für Marseille von 38 % nicht signifikant von den 35 % für Brest abweicht. Darüber hinaus lässt die Torgefährlichkeit von Marseille die Wahrscheinlichkeit von 3 oder mehr Toren in Betracht ziehen.",
-        "fr": "Marseille aborde ce match avec un léger avantage, fort de cinq victoires consécutives à l'extérieur et seulement 8 points de retard sur le leader. Cependant, le bilan irrégulier de Brest lors de ses quatre derniers matchs à domicile et sa 9ème place avec 21 points indiquent que le résultat n'est pas certain. La raison pour laquelle ce match n'est pas en tête des prévisions est que la probabilité de 38 % pour Marseille n'est pas significativement différente de celle de 35 % pour Brest. De plus, la capacité de Marseille à marquer des buts met en avant la probabilité de 3 buts ou plus.",
-        "it": "Il Marsiglia parte leggermente favorito grazie alla sua forma attuale, con cinque vittorie consecutive in trasferta, e al distacco di 8 punti dalla capolista; tuttavia, il rendimento altalenante del Brest nelle ultime quattro partite casalinghe e la sua nona posizione in classifica con 21 punti suggeriscono che il risultato non è scontato. La ragione per cui questa partita non è tra quelle con previsioni più solide è che la probabilità del Marsiglia, pari al 38%, non si discosta in modo significativo dal 35% del Brest; inoltre, la capacità realizzativa del Marsiglia suggerisce anche la probabilità di 3 o più gol.",
-        "pt": "O Marseille entra em campo com uma leve vantagem, impulsionado por uma sequência de cinco vitórias consecutivas fora de casa e estando 8 pontos atrás do líder. No entanto, o retrospecto inconsistente do Brest em seus últimos quatro jogos em casa e sua nona posição com 21 pontos indicam que o resultado não é garantido. O motivo pelo qual a partida não está na lista de previsões fortes é que a probabilidade de vitória do Marseille, 38%, não se destaca significativamente da probabilidade do Brest, 35%. Além disso, a capacidade de ataque do Marseille também sugere a probabilidade de 3 ou mais gols.",
-        "ar": "يبدأ مارسيليا المباراة بفضل نتائجه الأخيرة، حيث حقق خمسة انتصارات متتالية خارج أرضه، ويتقدم بفارق 8 نقاط عن المتصدر. ومع ذلك، فإن سجل بريست غير المتوازن في آخر أربع مباريات على أرضه، ومركزه التاسع برصيد 21 نقطة، يشير إلى أن النتيجة ليست محسومة. السبب وراء عدم إدراج المباراة في قائمة التوقعات القوية هو أن احتمالية فوز مارسيليا البالغة 38% لا تختلف بشكل كبير عن احتمالية فوز بريست البالغة 35%. بالإضافة إلى ذلك، فإن قدرة مارسيليا على تسجيل الأهداف تزيد من احتمالية تسجيل 3 أهداف أو أكثر."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_france_coupe_de_france",
-              "rakip": "Châteaubriant",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Troyes",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Rennes",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-27",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Paris FC",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Strasbourg",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 6,
-            "yenilen": 5,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 4,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 2,
-            "atilan": 4,
-            "yenilen": 3,
-            "ust25": 1
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 8,
-            "yenilen": 5,
-            "ust25": 1
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "soccer_france_coupe_de_france",
-              "rakip": "US Castanet",
-              "ic_saha": false,
-              "atilan": 5,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Lyon",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 1,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-10",
-              "lig": "soccer_uefa_europa_league",
-              "rakip": "Celta Vigo",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 1,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Nice",
-              "ic_saha": true,
-              "atilan": 1,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_france_ligue_one",
-              "rakip": "Auxerre",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 4,
-            "beraberlik": 1,
-            "maglubiyet": 0,
-            "atilan": 11,
-            "yenilen": 2,
-            "ust25": 2
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 10,
-            "yenilen": 7,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 5,
-            "beraberlik": 0,
-            "maglubiyet": 0,
-            "atilan": 16,
-            "yenilen": 4,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2027-01-01T05:37:23Z",
-        "son_utc": "2027-01-02T05:37:25Z",
-        "ilk": {
-          "1": 0.3469,
-          "X": 0.2723,
-          "2": 0.3809
-        },
-        "son": {
-          "1": 0.3363,
-          "X": 0.2697,
-          "2": 0.394
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 9,
-          "puan": 21,
-          "kalan_mac": 20,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 2,
-          "puan": 27,
-          "kalan_mac": 20,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "4cddfa3b3839f300f517c709458743d5",
       "lig": "soccer_saudi_arabia_pro_league",
@@ -717,223 +124,6 @@
         }
       },
       "baglam": null,
-      "secim": {
-        "guclu": true,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "548e3a827dcbe0ca258fc8b87c6cf651",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "AS Roma",
-      "deplasman": "Frosinone",
-      "baslama_utc": "2027-01-02T17:00:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.6752,
-        "X": 0.169,
-        "2": 0.1558
-      },
-      "tahmin": "1",
-      "guven": 0.5062,
-      "alt_ust": null,
-      "ai_metin": "AS Roma, ev sahibi avantajıyla %68 olasılıkla favori; ligde 4. sırada olan Roma ile 7. sıradaki Frosinone arasında 6 puanlık fark var, ancak son 5 maçta Roma yalnızca 1 galibiyet alırken Frosinone'nin deplasmandaki performansı (8 atıp 15 yediği) zayıf. Maçın güçlü tahmin listesinde yer alma nedeni, favorinin olasılığının rakibinden belirgin biçimde yüksek olması. Son 5 maçın 3'ünde 3 veya daha fazla gol olan Roma ile 5'inde bu sınıra ulaşan Frosinone'nin gol eğilimi, maçın gollü geçebileceğini de düşündürüyor; Serie A'da 3 veya daha fazla gol olasılığı %55.",
-      "ai_metinler": {
-        "en": "AS Roma is the favorite with a 68% probability, benefiting from home advantage. There is a 6-point difference between Roma, who are 4th in the league, and Frosinone, who are 7th. However, Roma has only secured 1 win in their last 5 matches, while Frosinone's away performance (8 scored, 15 conceded) is weak. The reason this match is on the strong prediction list is that the favorite's probability is significantly higher than their opponent's. The goal tendencies of Roma, who have had 3 or more goals in 3 of their last 5 matches, and Frosinone, who have reached this mark in 5 of their matches, suggest the game could be high-scoring. The probability of 3 or more goals in Serie A is 55%.",
-        "es": "AS Roma es el favorito con una probabilidad del 68% jugando en casa; hay una diferencia de 6 puntos entre la Roma, que ocupa el cuarto lugar en la liga, y el Frosinone, que está en séptimo lugar. Sin embargo, la Roma solo ha conseguido 1 victoria en sus últimos 5 partidos, mientras que el rendimiento del Frosinone fuera de casa (8 goles a favor, 15 en contra) es débil. La razón por la que este partido aparece en la lista de predicciones sólidas es que la probabilidad del favorito es significativamente mayor que la de su oponente. La tendencia goleadora de la Roma, con 3 o más goles en 3 de sus últimos 5 partidos, y la del Frosinone, que ha alcanzado este umbral en 5 de sus partidos, sugieren que el partido podría ser de muchos goles; la probabilidad de 3 o más goles en la Serie A es del 55%.",
-        "de": "AS Roma ist mit einer Wahrscheinlichkeit von 68 % der Favorit, da sie Heimvorteil haben. Es gibt einen Unterschied von 6 Punkten zwischen Roma, das auf Platz 4 der Liga liegt, und Frosinone, das auf Platz 7 liegt. Allerdings hat Roma in den letzten 5 Spielen nur 1 Sieg errungen, während Frosinones Auswärtsbilanz (8 erzielte, 15 kassierte Tore) schwach ist. Der Grund, warum das Spiel auf der Favoritenliste steht, ist die deutlich höhere Wahrscheinlichkeit des Favoriten im Vergleich zum Gegner. Die Torneigung von Roma, bei denen 3 oder mehr Tore in 3 der letzten 5 Spiele fielen, und von Frosinone, bei denen diese Marke in 5 Spielen erreicht wurde, lässt auch auf ein torreiches Spiel schließen; die Wahrscheinlichkeit für 3 oder mehr Tore in der Serie A liegt bei 55 %.",
-        "fr": "AS Roma est favorite avec une probabilité de 68 % grâce à son avantage à domicile ; il y a 6 points d'écart entre Roma, 4ème au classement, et Frosinone, 7ème, mais Roma n'a remporté qu'un seul de ses 5 derniers matchs tandis que les performances de Frosinone à l'extérieur (8 buts marqués, 15 encaissés) sont faibles. La raison pour laquelle ce match figure dans la liste des prévisions solides est que la probabilité du favori est nettement plus élevée que celle de son adversaire. La tendance aux buts de Roma, qui a vu 3 buts ou plus lors de 3 de ses 5 derniers matchs, et de Frosinone, qui a atteint ce seuil lors de 5 de ses matchs, suggère également que le match pourrait être riche en buts ; la probabilité de 3 buts ou plus en Serie A est de 55 %.",
-        "it": "AS Roma è favorita con una probabilità del 68% grazie al vantaggio casalingo; c'è una differenza di 6 punti tra la Roma, quarta in campionato, e il Frosinone, settimo, ma la Roma ha ottenuto solo 1 vittoria nelle ultime 5 partite mentre le prestazioni esterne del Frosinone (8 gol fatti, 15 subiti) sono deboli. La ragione per cui la partita è nella lista delle previsioni più forti è che la probabilità del favorito è significativamente più alta rispetto all'avversario. La tendenza ai gol della Roma, con 3 o più gol in 3 delle ultime 5 partite, e del Frosinone, che ha raggiunto questo limite in 5 partite, suggerisce anche che la partita potrebbe essere ricca di gol; la probabilità di 3 o più gol in Serie A è del 55%.",
-        "pt": "AS Roma é a favorita com 68% de probabilidade, jogando em casa; há uma diferença de 6 pontos entre a Roma, que está em 4º lugar na liga, e o Frosinone, em 7º, mas a Roma conquistou apenas 1 vitória nos últimos 5 jogos, enquanto o desempenho do Frosinone fora de casa (8 gols marcados e 15 sofridos) é fraco. O motivo para a partida estar na lista de previsões fortes é que a probabilidade do favorito é significativamente maior que a do adversário. A tendência de gols da Roma, com 3 ou mais gols em 3 dos últimos 5 jogos, e do Frosinone, que atingiu esse limite em 5 de suas partidas, sugere que a partida pode ter muitos gols; a probabilidade de 3 ou mais gols na Serie A é de 55%.",
-        "ar": "AS Roma هو المرشح بنسبة احتمال 68% مع أفضلية اللعب على أرضه؛ هناك فارق 6 نقاط بين روما، الذي يحتل المركز الرابع في الدوري، وفروزينوني، الذي يحتل المركز السابع، لكن روما حقق فوزًا واحدًا فقط في آخر 5 مباريات، وأداء فروزينوني خارج أرضه ضعيف (سجل 8 واستقبل 15). سبب وجود المباراة في قائمة التوقعات القوية هو أن احتمال فوز المرشح أعلى بكثير من منافسه. ميل روما للتسجيل، حيث شهدت 3 من آخر 5 مباريات 3 أهداف أو أكثر، وميل فروزينوني، حيث شهدت 5 مباريات الوصول إلى هذا الحد، يشير أيضًا إلى أن المباراة قد تشهد أهدافًا؛ احتمال 3 أهداف أو أكثر في الدوري الإيطالي هو 55%."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-19",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Juventus",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-13",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Lazio",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-08",
-              "lig": "soccer_uefa_champs_league",
-              "rakip": "Sporting Lisbon",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-04",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Bologna",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-29",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Monza",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 5,
-            "yenilen": 6,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 11,
-            "yenilen": 5,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 10,
-            "yenilen": 9,
-            "ust25": 4
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-18",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Lazio",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 6,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-11",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Udinese",
-              "ic_saha": false,
-              "atilan": 3,
-              "yenilen": 2,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-12-05",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Inter Milan",
-              "ic_saha": true,
-              "atilan": 4,
-              "yenilen": 4,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Parma",
-              "ic_saha": true,
-              "atilan": 3,
-              "yenilen": 0,
-              "sonuc": "G"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "AC Milan",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 5,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 13,
-            "yenilen": 17,
-            "ust25": 5
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 3,
-            "beraberlik": 1,
-            "maglubiyet": 1,
-            "atilan": 16,
-            "yenilen": 11,
-            "ust25": 4
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 8,
-            "yenilen": 15,
-            "ust25": 4
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2027-01-01T05:37:23Z",
-        "son_utc": "2027-01-02T05:37:25Z",
-        "ilk": {
-          "1": 0.6752,
-          "X": 0.169,
-          "2": 0.1558
-        },
-        "son": {
-          "1": 0.6891,
-          "X": 0.1627,
-          "2": 0.1481
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 4,
-          "puan": 33,
-          "kalan_mac": 22,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 7,
-          "puan": 27,
-          "kalan_mac": 22,
-          "durum": null
-        }
-      },
       "secim": {
         "guclu": true,
         "net_favori": false,
@@ -1148,15 +338,15 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 11,
-          "puan": 26,
-          "kalan_mac": 20,
+          "sira": 10,
+          "puan": 27,
+          "kalan_mac": 19,
           "durum": null
         },
         "deplasman": {
           "sira": 8,
-          "puan": 28,
-          "kalan_mac": 20,
+          "puan": 29,
+          "kalan_mac": 19,
           "durum": null
         }
       },
@@ -1375,14 +565,14 @@
       "baglam": {
         "ev_sahibi": {
           "sira": 8,
-          "puan": 25,
-          "kalan_mac": 20,
+          "puan": 26,
+          "kalan_mac": 19,
           "durum": null
         },
         "deplasman": {
-          "sira": 14,
-          "puan": 19,
-          "kalan_mac": 21,
+          "sira": 13,
+          "puan": 20,
+          "kalan_mac": 20,
           "durum": null
         }
       },
@@ -1606,7 +796,7 @@
           "durum": null
         },
         "deplasman": {
-          "sira": 3,
+          "sira": 4,
           "puan": 35,
           "kalan_mac": 22,
           "durum": null
@@ -2043,7 +1233,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 5,
+          "sira": 6,
           "puan": 23,
           "kalan_mac": 20,
           "durum": null
@@ -2495,7 +1685,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 8,
+          "sira": 9,
           "puan": 22,
           "kalan_mac": 20,
           "durum": null
@@ -3124,7 +2314,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 3,
+          "sira": 4,
           "puan": 35,
           "kalan_mac": 22,
           "durum": null
@@ -3582,7 +2772,7 @@
           "durum": null
         },
         "deplasman": {
-          "sira": 10,
+          "sira": 11,
           "puan": 26,
           "kalan_mac": 20,
           "durum": null
@@ -4250,7 +3440,7 @@
           "durum": "kume_baskisi"
         },
         "deplasman": {
-          "sira": 4,
+          "sira": 5,
           "puan": 23,
           "kalan_mac": 20,
           "durum": null
@@ -5045,7 +4235,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 7,
+          "sira": 8,
           "puan": 22,
           "kalan_mac": 20,
           "durum": null
@@ -6615,7 +5805,7 @@
           "durum": "kume_baskisi"
         },
         "deplasman": {
-          "sira": 13,
+          "sira": 14,
           "puan": 19,
           "kalan_mac": 21,
           "durum": null
@@ -6893,8 +6083,8 @@
               "pt": "A alta média de gols esperados da AS Roma e os placares com muitos gols dos últimos jogos do Frosinone indicam que esta partida terá 3 ou mais gols.",
               "ar": "يشير متوسط الأهداف المتوقعة المرتفع لفريق AS Roma ونتائج المباريات الأخيرة لفريق Frosinone التي شهدت أهدافًا كثيرة، إلى أن هذه المباراة ستشهد منافسة غنية بالأهداف، أي 3 أهداف أو أكثر."
             },
-            "skor": null,
-            "tuttu": null
+            "skor": "2-1",
+            "tuttu": true
           },
           {
             "mac_id": "4702c08839779282168d2aa43c5574e3",
@@ -6992,8 +6182,8 @@
             }
           }
         ],
-        "tutan": 0,
-        "sonuclanan": 1
+        "tutan": 1,
+        "sonuclanan": 2
       },
       {
         "tarih": "2027-01-03",
@@ -7314,8 +6504,8 @@
                 "kod": "kg_var",
                 "etiket": "İki takım da en az 1 gol atar",
                 "olasilik": 0.5871,
-                "skor": null,
-                "tuttu": null
+                "skor": "0-0",
+                "tuttu": false
               },
               {
                 "mac_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
@@ -7330,7 +6520,7 @@
                 "tuttu": false
               }
             ],
-            "tuttu": null,
+            "tuttu": false,
             "tutan": 3
           }
         }
