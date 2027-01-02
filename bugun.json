@@ -1,233 +1,7 @@
 {
-  "guncelleme_utc": "2027-01-02T05:37:21Z",
-  "mac_sayisi": 43,
+  "guncelleme_utc": "2027-01-02T14:30:43Z",
+  "mac_sayisi": 42,
   "maclar": [
-    {
-      "mac_id": "af77ba575e7ab544baf7f063b89d1d3c",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Cagliari",
-      "deplasman": "Genoa",
-      "baslama_utc": "2027-01-02T11:30:00Z",
-      "durum": "ok",
-      "olasiliklar": {
-        "1": 0.3446,
-        "X": 0.3264,
-        "2": 0.3289
-      },
-      "tahmin": "1",
-      "guven": 0.0157,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.3828,
-          "alt": 0.6172
-        },
-        "tahmin": "alt",
-        "guven": 0.2344,
-        "kaynak_sayisi": 13
-      },
-      "ai_metin": "Cagliari ile Genoa arasındaki maç dengeli görünüyor; ev sahibi Cagliari %34 ile çok hafif önde, Genoa ise %33 ile neredeyse eşit. Her iki takım da 17 puanla 13. ve 14. sırada, liderden 25 puan geride ve iki takımın da son beş maçta istikrarsız bir form izlediği görülüyor. Genoa'nın son beş maçta 11 gol yemesi ve deplasmanda 10 gol kabul etmesi, bu maçta gol sayısının yüksek çıkabileceğine işaret ediyor; yine de bu maçın güçlü tahmin listesine alınmamasının nedeni, favoriler arasındaki olasılık farkının yeterince büyük olmamasıdır.",
-      "ai_metinler": {
-        "en": "The match between Cagliari and Genoa appears balanced, with home team Cagliari having a slight edge at 34%, while Genoa is nearly equal at 33%. Both teams are in 13th and 14th place with 17 points each, 25 points behind the leader, and both have shown inconsistent form in their last five matches. Genoa's concession of 11 goals in their last five games and 10 goals away from home suggests the possibility of 3 or more goals in this match. However, the reason this match is not on the strong prediction list is that the probability difference between the favorites is not significant enough.",
-        "es": "El partido entre Cagliari y Genoa parece equilibrado; el equipo local, Cagliari, tiene una ligera ventaja con un 34%, mientras que Genoa está casi igualado con un 33%. Ambos equipos se encuentran en el puesto 13 y 14 con 17 puntos, a 25 puntos del líder, y ambos equipos han mostrado una forma inconsistente en sus últimos cinco partidos. El hecho de que Genoa haya encajado 11 goles en sus últimos cinco partidos y haya recibido 10 goles fuera de casa sugiere que podría haber 3 o más goles en este partido; sin embargo, la razón por la que este partido no está en la lista de predicciones fuertes es que la diferencia de probabilidad entre los favoritos no es lo suficientemente grande.",
-        "de": "Das Spiel zwischen Cagliari und Genoa scheint ausgeglichen zu sein; der Heimverein Cagliari ist mit 34% leicht favorisiert, während Genoa mit 33% fast gleichauf liegt. Beide Teams stehen mit 17 Punkten auf den Plätzen 13 und 14, 25 Punkte hinter der Tabellenspitze, und beide Teams zeigten in den letzten fünf Spielen eine unbeständige Form. Dass Genoa in den letzten fünf Spielen 11 Gegentore kassierte und auswärts 10 Gegentore hinnehmen musste, deutet darauf hin, dass die Partie torreich werden könnte; dennoch ist der Grund, warum dieses Spiel nicht auf der Liste der Top-Vorhersagen steht, dass der Wahrscheinlichkeitsunterschied zwischen den Favoriten nicht groß genug ist.",
-        "fr": "Le match entre Cagliari et Genoa semble équilibré ; Cagliari, à domicile, est très légèrement favori avec 34 %, tandis que Genoa est presque à égalité avec 33 %. Les deux équipes sont 13ème et 14ème avec 17 points, à 25 points du leader, et les deux équipes ont montré une forme irrégulière lors de leurs cinq derniers matchs. Le fait que Genoa ait encaissé 11 buts lors de ses cinq derniers matchs et 10 buts à l'extérieur suggère que le nombre total de buts dans ce match pourrait être de 3 ou plus ; cependant, la raison pour laquelle ce match n'est pas inclus dans la liste des prévisions solides est que la différence de probabilité entre les favoris n'est pas suffisamment importante.",
-        "it": "La partita tra Cagliari e Genoa appare equilibrata; il Cagliari, in casa, è leggermente favorito con una probabilità del 34%, mentre il Genoa è quasi alla pari con il 33%. Entrambe le squadre si trovano al 13° e 14° posto con 17 punti, a 25 punti dalla vetta, e entrambe hanno mostrato una forma incostante nelle ultime cinque partite. Gli 11 gol subiti dal Genoa nelle ultime cinque partite e i 10 gol subiti in trasferta suggeriscono che la partita potrebbe vedere 3 o più gol; tuttavia, il motivo per cui questa partita non è inclusa nella lista delle previsioni più probabili è che la differenza di probabilità tra i favoriti non è sufficientemente ampia.",
-        "pt": "A partida entre Cagliari e Genoa parece equilibrada; o Cagliari, jogando em casa, tem uma ligeira vantagem com 34%, enquanto o Genoa está quase igual com 33%. Ambas as equipes estão empatadas em 13º e 14º lugar com 17 pontos, 25 pontos atrás do líder, e ambas as equipes mostraram uma forma inconsistente nos últimos cinco jogos. O fato de o Genoa ter sofrido 11 gols nos últimos cinco jogos e ter levado 10 gols fora de casa sugere que pode haver 3 ou mais gols nesta partida; no entanto, o motivo pelo qual esta partida não está em uma lista de previsões fortes é que a diferença de probabilidade entre os favoritos não é grande o suficiente.",
-        "ar": "تبدو المباراة بين كالياري وجنوة متوازنة؛ كالياري، صاحب الأرض، متقدم بشكل طفيف بنسبة 34%، وجنوة قريب جدًا بنسبة 33%. كلا الفريقين في المركزين 13 و 14 برصيد 17 نقطة لكل منهما، ويتأخران بفارق 25 نقطة عن المتصدر، ويظهر أن كلا الفريقين قد اتخذ مسارًا غير مستقر في آخر خمس مباريات. يشير استقبال جنوة لـ 11 هدفًا في آخر خمس مباريات واستقبال 10 أهداف خارج أرضه إلى احتمالية تسجيل عدد كبير من الأهداف في هذه المباراة؛ ومع ذلك، فإن سبب عدم إدراج هذه المباراة في قائمة التوقعات القوية هو أن فارق الاحتمالات بين الفرق المفضلة ليس كبيرًا بما يكفي."
-      },
-      "form": {
-        "ev_sahibi": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Torino",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-12",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Venezia",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 0,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-12-07",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Fiorentina",
-              "ic_saha": false,
-              "atilan": 1,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-30",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "AC Milan",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 1,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-21",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Como",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 1,
-            "maglubiyet": 4,
-            "atilan": 1,
-            "yenilen": 7,
-            "ust25": 1
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 2,
-            "maglubiyet": 2,
-            "atilan": 2,
-            "yenilen": 4,
-            "ust25": 0
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 0,
-            "beraberlik": 0,
-            "maglubiyet": 5,
-            "atilan": 4,
-            "yenilen": 12,
-            "ust25": 3
-          }
-        },
-        "deplasman": {
-          "son_maclar": [
-            {
-              "tarih": "2026-12-20",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Udinese",
-              "ic_saha": true,
-              "atilan": 0,
-              "yenilen": 2,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-14",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Atalanta BC",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 3,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-12-06",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Torino",
-              "ic_saha": true,
-              "atilan": 2,
-              "yenilen": 2,
-              "sonuc": "B"
-            },
-            {
-              "tarih": "2026-11-28",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Inter Milan",
-              "ic_saha": false,
-              "atilan": 0,
-              "yenilen": 4,
-              "sonuc": "M"
-            },
-            {
-              "tarih": "2026-11-22",
-              "lig": "soccer_italy_serie_a",
-              "rakip": "Sassuolo",
-              "ic_saha": false,
-              "atilan": 2,
-              "yenilen": 0,
-              "sonuc": "G"
-            }
-          ],
-          "son": {
-            "mac": 5,
-            "galibiyet": 1,
-            "beraberlik": 1,
-            "maglubiyet": 3,
-            "atilan": 4,
-            "yenilen": 11,
-            "ust25": 3
-          },
-          "ic_saha": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 1,
-            "maglubiyet": 2,
-            "atilan": 6,
-            "yenilen": 6,
-            "ust25": 2
-          },
-          "deplasman": {
-            "mac": 5,
-            "galibiyet": 2,
-            "beraberlik": 0,
-            "maglubiyet": 3,
-            "atilan": 4,
-            "yenilen": 10,
-            "ust25": 3
-          }
-        }
-      },
-      "hareket": {
-        "ilk_utc": "2027-01-01T05:37:23Z",
-        "son_utc": "2027-01-02T05:37:25Z",
-        "ilk": {
-          "1": 0.3446,
-          "X": 0.3264,
-          "2": 0.3289
-        },
-        "son": {
-          "1": 0.3451,
-          "X": 0.3262,
-          "2": 0.3287
-        }
-      },
-      "baglam": {
-        "ev_sahibi": {
-          "sira": 13,
-          "puan": 17,
-          "kalan_mac": 22,
-          "durum": null
-        },
-        "deplasman": {
-          "sira": 14,
-          "puan": 17,
-          "kalan_mac": 22,
-          "durum": null
-        }
-      },
-      "secim": {
-        "guclu": false,
-        "net_favori": false,
-        "secildi": false,
-        "elenme": null,
-        "elenme_nedeni": null,
-        "surpriz_ihtimali": null
-      },
-      "ucretsiz": false
-    },
     {
       "mac_id": "463e4b62d1ce56e5db8c960ad4543782",
       "lig": "soccer_epl",
@@ -432,15 +206,15 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 3,
-          "puan": 34,
-          "kalan_mac": 20,
+          "sira": 2,
+          "puan": 37,
+          "kalan_mac": 19,
           "durum": null
         },
         "deplasman": {
-          "sira": 15,
+          "sira": 16,
           "puan": 17,
-          "kalan_mac": 20,
+          "kalan_mac": 19,
           "durum": null
         }
       },
@@ -1260,7 +1034,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 11,
+          "sira": 12,
           "puan": 19,
           "kalan_mac": 22,
           "durum": null
@@ -2513,7 +2287,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 16,
+          "sira": 15,
           "puan": 17,
           "kalan_mac": 20,
           "durum": null
@@ -3992,7 +3766,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 12,
+          "sira": 13,
           "puan": 19,
           "kalan_mac": 22,
           "durum": null
@@ -6020,7 +5794,8 @@
         "fr": "Atalanta semble être le favori, ayant terminé ses cinq derniers matchs à l'extérieur sans défaite, avec une probabilité de 46 % pour cette issue ; Udinese, bien que jouant à domicile, ne parvient pas à exploiter cet avantage, ayant subi 4 défaites lors de ses cinq derniers matchs à domicile. Concernant le nombre total de buts, la probabilité de 3 buts ou plus est de 58 %, soutenue par la production offensive élevée d'Atalanta lors de ses matchs récents et la situation défensive d'Udinese. Ce match ne figure pas dans la liste des prédictions fortes, car la différence de probabilité entre le favori et son adversaire n'est pas suffisamment importante.",
         "it": "Atalanta appare favorita, avendo concluso imbattuta le ultime cinque partite in trasferta, con una probabilità del 46%. Udinese, nonostante giochi in casa, non riesce a sfruttare questo vantaggio, avendo subito 4 sconfitte nelle ultime cinque partite casalinghe. Per quanto riguarda il numero totale di gol, la probabilità di 3 o più gol è del 58%, dato che le ultime partite dell'Atalanta hanno visto un'alta produzione di gol e il quadro difensivo dell'Udinese supporta questa tendenza. Questa partita non rientra tra le previsioni più forti, poiché la differenza di probabilità del favorito contro l'avversario non è sufficientemente ampia.",
         "pt": "A Atalanta aparece como favorita, com um histórico invicto nos últimos cinco jogos fora de casa, e 46% de probabilidade. A Udinese, apesar de jogar em casa, não consegue aproveitar essa vantagem, tendo sofrido 4 derrotas nos últimos cinco jogos em casa. Em relação ao total de gols, a probabilidade de 3 ou mais gols se destaca com 58%, impulsionada pela alta produção ofensiva recente da Atalanta e pela situação defensiva da Udinese. Este jogo não está na lista de prognósticos fortes, pois a diferença de probabilidade entre o favorito e o adversário não é suficientemente grande.",
-        "ar": "أتالانتا تبدو المرشح الأوفر حظًا في هذه المباراة، حيث أكملت آخر خمس مباريات لها خارج أرضها دون هزيمة، وتمتلك 46 نقطة. في المقابل، لا تستفيد أودينيزي من كونها صاحبة الأرض، حيث تعرضت لـ 4 هزائم في آخر خمس مباريات على أرضها. فيما يتعلق بإجمالي الأهداف، فإن احتمالية تسجيل 3 أهداف أو أكثر تبلغ 58%، حيث أن أداء أتالانتا الهجومي في مبارياتها الأخيرة قوي، كما أن سجل أودينيزي الدفاعي يدعم ذلك. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن فارق الاحتمالات بين المرشح الأوفر حظًا ومنافسه ليس كبيرًا بما يكفي."
+        "ar": "أتالانتا تبدو المرشح الأوفر حظًا في هذه المباراة، حيث أكملت آخر خمس مباريات لها خارج أرضها دون هزيمة، وتمتلك 46 نقطة. في المقابل، لا تستفيد أودينيزي من كونها صاحبة الأرض، حيث تعرضت لـ 4 هزائم في آخر خمس مباريات على أرضها. فيما يتعلق بإجمالي الأهداف، فإن احتمالية تسجيل 3 أهداف أو أكثر تبلغ 58%، حيث أن أداء أتالانتا الهجومي في مبارياتها الأخيرة قوي، كما أن سجل أودينيزي الدفاعي يدعم ذلك. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن فارق الاحتمالات بين المرشح الأوفر حظًا ومنافسه ليس كبيرًا بما يكفي.",
+        "en": "Atalanta appears to be the favorite, having completed their last five away matches undefeated, with a probability of 46%. Udinese, despite being the home team, cannot leverage this advantage as they have suffered 4 losses in their last five home games. Regarding total goals, the probability of 3 or more goals stands out at 58%; Atalanta has been scoring highly in their recent matches, and Udinese's defensive record supports this. This match is not on the strong prediction list, as the probability difference between the favorite and their opponent is not sufficiently large."
       },
       "form": {
         "ev_sahibi": {
@@ -7662,7 +7437,7 @@
       },
       "baglam": {
         "ev_sahibi": {
-          "sira": 2,
+          "sira": 3,
           "puan": 35,
           "kalan_mac": 20,
           "durum": null

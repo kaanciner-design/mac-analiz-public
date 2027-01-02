@@ -1,7 +1,247 @@
 {
-  "guncelleme_utc": "2027-01-02T05:37:21Z",
-  "mac_sayisi": 897,
+  "guncelleme_utc": "2027-01-02T14:30:43Z",
+  "mac_sayisi": 903,
   "maclar": [
+    {
+      "mac_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Fiorentina",
+      "deplasman": "Lazio",
+      "baslama_utc": "2027-01-02T14:00:00Z",
+      "olasiliklar": {
+        "1": 0.2589,
+        "X": 0.2492,
+        "2": 0.4919
+      },
+      "tahmin": "2",
+      "guven": 0.233,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5958,
+          "alt": 0.4042
+        },
+        "tahmin": "ust",
+        "guven": 0.1916,
+        "kaynak_sayisi": 10
+      },
+      "ai_metin": "Lazio, ligin lideri olarak deplasmanda %49 ile belirgin biçimde önde; form tablosu da bunu destekliyor: Lazio son 5 maçta 4 galibiyet alırken deplasmanda 18 gol attı. Fiorentina ise 17. sırada küme düşme hattına yakın ve son 5 maçında yalnızca 1 galibiyet aldı, iç sahada da zayıf. Maç, Lazio'nun hücum gücü ile Fiorentina'nın savunma kırılganlığı arasında geçebilir; bu nedenle 3 veya daha fazla gol olasılığı %60 olarak öne çıkıyor. Bu maç güçlü tahmin listesinde yer almıyor, çünkü favorinin olasılık avantajı bu listeye girmek için yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Lazio, as league leaders, are significantly favored away from home with a 49% probability, a trend supported by their recent form: Lazio has secured 4 wins in their last 5 matches, scoring 18 goals away. Fiorentina, on the other hand, are close to the relegation zone in 17th place and have only managed 1 win in their last 5 matches, showing weakness at home as well. The match could be characterized by Lazio's attacking prowess against Fiorentina's defensive fragility, leading to a 60% probability of 3 or more goals. This match is not on the strong prediction list, as the favorite's probability advantage is not substantial enough to be included.",
+        "es": "Lazio, como líder de la liga, es claramente favorito fuera de casa con un 49%; la tabla de forma también lo respalda: Lazio ha ganado 4 de sus últimos 5 partidos y ha marcado 18 goles fuera de casa. Fiorentina, por su parte, se encuentra cerca de la zona de descenso en el puesto 17 y solo ha conseguido 1 victoria en sus últimos 5 partidos, además de ser débil en casa. El partido podría ser una batalla entre la potencia ofensiva de Lazio y la fragilidad defensiva de Fiorentina; por lo tanto, la probabilidad de 3 o más goles es del 60%. Este partido no se encuentra en la lista de predicciones fuertes, ya que la ventaja de probabilidad del favorito no es lo suficientemente grande para entrar en esta lista.",
+        "de": "Lazio ist als Tabellenführer auswärts mit 49% klar favorisiert, was auch die Formkurve bestätigt: Lazio hat die letzten 5 Spiele gewonnen und auswärts 18 Tore erzielt. Fiorentina hingegen liegt auf dem 17. Tabellenplatz nahe der Abstiegszone und hat nur 1 Sieg in den letzten 5 Spielen errungen, zudem ist die Heimbilanz schwach. Das Spiel könnte von Lazios Offensivkraft gegen Fiorentinas defensive Anfälligkeit geprägt sein, weshalb eine Wahrscheinlichkeit von 60% für 3 oder mehr Tore besteht. Dieses Spiel steht nicht auf der Liste der Top-Vorhersagen, da der Wahrscheinlichkeitsvorteil des Favoriten nicht ausreicht, um auf diese Liste zu kommen.",
+        "fr": "Lazio, en tête du championnat, est clairement favori à l'extérieur avec une probabilité de 49 % ; la forme actuelle le confirme : Lazio a remporté 4 de ses 5 derniers matchs et a marqué 18 buts à l'extérieur. Fiorentina, quant à elle, est 17ème, proche de la zone de relégation, et n'a remporté qu'une seule de ses 5 dernières rencontres, montrant également une faiblesse à domicile. Le match pourrait opposer la puissance offensive de Lazio à la fragilité défensive de Fiorentina ; par conséquent, la probabilité de 3 buts ou plus est de 60 %. Ce match ne figure pas dans la liste des pronostics solides, car l'avantage de probabilité du favori n'est pas assez important pour y figurer.",
+        "it": "Lazio, leader del campionato, è nettamente favorita in trasferta con una probabilità del 49%; il trend delle ultime partite lo conferma: Lazio ha ottenuto 4 vittorie nelle ultime 5 partite, segnando 18 gol in trasferta. La Fiorentina, invece, si trova al 17° posto, vicina alla zona retrocessione, e ha ottenuto solo 1 vittoria nelle ultime 5 partite, mostrando debolezza anche in casa. La partita potrebbe essere caratterizzata dalla forza d'attacco della Lazio contro la fragilità difensiva della Fiorentina; pertanto, la probabilità di 3 o più gol si attesta al 60%. Questa partita non rientra nella lista delle previsioni più forti, poiché il vantaggio di probabilità del favorito non è sufficientemente ampio per entrare in tale lista.",
+        "pt": "A Lazio, como líder da liga, tem uma vantagem clara de 49% fora de casa, e a forma recente também apoia isso: a Lazio venceu 4 dos últimos 5 jogos e marcou 18 gols fora. A Fiorentina, por outro lado, está em 17º lugar, perto da zona de rebaixamento, e conquistou apenas 1 vitória nos últimos 5 jogos, mostrando-se fraca em casa. O jogo pode ser marcado pela força ofensiva da Lazio contra a fragilidade defensiva da Fiorentina; portanto, a probabilidade de 3 ou mais gols se destaca em 60%. Este jogo não está na lista de previsões fortes, pois a vantagem de probabilidade do favorito não é grande o suficiente para entrar nesta lista.",
+        "ar": "لاتسيو، متصدر الدوري، يتفوق بشكل واضح بنسبة 49% خارج أرضه؛ سجل الأداء يدعم ذلك: حقق لاتسيو 4 انتصارات في آخر 5 مباريات وسجل 18 هدفًا خارج أرضه. في المقابل، فيورنتينا يحتل المركز 17 وقريب من منطقة الهبوط، وحقق فوزًا واحدًا فقط في آخر 5 مباريات، وهو ضعيف أيضًا على أرضه. قد تشهد المباراة مواجهة بين القوة الهجومية للاعبي لاتسيو وضعف دفاع فيورنتينا؛ لذلك، فإن احتمالية تسجيل 3 أهداف أو أكثر تبرز بنسبة 60%. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن الأفضلية الاحتمالية للفريق المرشح ليست كبيرة بما يكفي للدخول في هذه القائمة."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "cfbcaad691a9bb0dd489b71b3e36af54",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Torino",
+      "deplasman": "Venezia",
+      "baslama_utc": "2027-01-02T14:00:00Z",
+      "olasiliklar": {
+        "1": 0.416,
+        "X": 0.2982,
+        "2": 0.2858
+      },
+      "tahmin": "1",
+      "guven": 0.1178,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.4753,
+          "alt": 0.5247
+        },
+        "tahmin": "alt",
+        "guven": 0.0494,
+        "kaynak_sayisi": 17
+      },
+      "ai_metin": "Torino ev sahibi olarak hafif önde, ama %42'ye %29 gibi bir fark maçı belirgin biçimde yönlendirmiyor; iki takımın da son dönem performansı ve küme düşme hattına yakınlığı Venezia'nın deplasmandaki 4 mağlubiyetini ve 9 gol yemesini öne çıkarıyor. Torino'nun son beş maçta 8 gol yemesi de savunma dengesinin kırılgan olduğunu gösteriyor. Bu maç güçlü tahmin listesinde yer almıyor, çünkü favoriyle rakibi arasındaki olasılık farkı bu listeye girmek için yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Torino has a slight advantage as the home team, but a difference of 42% to 29% does not significantly steer the match. Both teams' recent performance and proximity to the relegation zone highlight Venezia's 4 away losses and 9 goals conceded. Torino's 8 goals conceded in their last five matches also indicate a fragile defensive balance. This match is not on the strong prediction list because the probability difference between the favorite and their opponent is not large enough to be included.",
+        "es": "Torino tiene una ligera ventaja como local, pero una diferencia del 42% frente al 29% no inclina el partido de forma decisiva; el rendimiento reciente de ambos equipos y su proximidad a la zona de descenso resaltan las 4 derrotas de Venezia como visitante y los 9 goles encajados. Los 8 goles que ha encajado Torino en sus últimos cinco partidos también demuestran la fragilidad de su equilibrio defensivo. Este partido no se encuentra en la lista de predicciones sólidas, ya que la diferencia de probabilidad entre el favorito y su rival no es lo suficientemente grande como para incluirlo en esta lista.",
+        "de": "Torino ist zu Hause leicht favorisiert, aber ein Unterschied von 42% zu 29% lenkt das Spiel nicht entscheidend. Die jüngsten Leistungen beider Teams und die Nähe zur Abstiegszone heben die vier Auswärtsniederlagen und die neun Gegentore von Venezia hervor. Dass Torino in den letzten fünf Spielen acht Tore kassiert hat, zeigt zudem die Anfälligkeit in der Defensive. Dieses Spiel steht nicht auf der Liste der starken Prognosen, da der Wahrscheinlichkeitsunterschied zwischen dem Favoriten und dem Gegner nicht groß genug ist, um auf dieser Liste zu erscheinen.",
+        "fr": "Torino est légèrement favori à domicile, mais une différence de 42 % contre 29 % ne penche pas clairement le match. Les performances récentes des deux équipes et leur proximité avec la zone de relégation mettent en évidence les 4 défaites de Venezia à l'extérieur et les 9 buts encaissés. Les 8 buts encaissés par Torino lors de leurs cinq derniers matchs indiquent également une fragilité défensive. Ce match ne figure pas dans la liste des prédictions fortes, car la différence de probabilité entre le favori et son adversaire n'est pas assez importante pour y figurer.",
+        "it": "Il Torino è leggermente favorito in casa, ma una differenza del 42% contro il 29% non indirizza la partita in modo netto; le recenti prestazioni di entrambe le squadre e la vicinanza alla zona retrocessione evidenziano le 4 sconfitte esterne del Venezia e i 9 gol subiti. Gli 8 gol subiti dal Torino nelle ultime cinque partite dimostrano anche la fragilità del loro equilibrio difensivo. Questa partita non rientra nella lista delle previsioni più forti, poiché la differenza di probabilità tra la favorita e l'avversaria non è sufficientemente ampia per entrare in tale lista.",
+        "pt": "O Torino tem uma leve vantagem como mandante, mas uma diferença de 42% para 29% não direciona a partida de forma clara; o desempenho recente de ambas as equipes e a proximidade da zona de rebaixamento destacam as 4 derrotas do Venezia fora de casa e os 9 gols sofridos. Os 8 gols sofridos pelo Torino nos últimos cinco jogos também indicam uma fragilidade no equilíbrio defensivo. Esta partida não está na lista de prognósticos fortes, pois a diferença de probabilidade entre o favorito e o adversário não é grande o suficiente para entrar nesta lista.",
+        "ar": "تورينو لديه أفضلية طفيفة كفريق مستضيف، لكن فارق بنسبة 42% مقابل 29% لا يوجه المباراة بشكل كبير؛ الأداء الأخير للفريقين وقربهما من منطقة الهبوط يبرز خسارة فينيسيا في 4 مباريات خارج أرضه واستقبال 9 أهداف. كما أن استقبال تورينو لـ 8 أهداف في آخر خمس مباريات يشير إلى هشاشة التوازن الدفاعي. هذه المباراة ليست ضمن قائمة التوقعات القوية، لأن فارق الاحتمالات بين الفريق المفضل ومنافسه ليس كبيرًا بما يكفي للدخول في هذه القائمة."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "4f103472bf6a6e40f8b2b29d236b6a78",
+      "lig": "soccer_saudi_arabia_pro_league",
+      "ev_sahibi": "Al-Faisaly KSA FC",
+      "deplasman": "Al-Riyadh",
+      "baslama_utc": "2027-01-02T13:30:00Z",
+      "olasiliklar": {
+        "1": 0.4742,
+        "X": 0.2609,
+        "2": 0.2649
+      },
+      "tahmin": "1",
+      "guven": 0.2093,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5469,
+          "alt": 0.4531
+        },
+        "tahmin": "ust",
+        "guven": 0.0938,
+        "kaynak_sayisi": 6
+      },
+      "ai_metin": "Al-Faisaly, Al-Riyadh karşısında %47 olasılıkla önde, ancak bu fark maçı net biçimde belirlemeye yetmiyor. Maç güçlü tahmin listesinde yer almıyor, çünkü favorinin olasılık farkı bu listeye girmek için yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Al-Faisaly has a 47% probability of being ahead against Al-Riyadh, but this difference is not enough to clearly determine the match. The match is not on the strong prediction list because the favorite's probability difference is not large enough to enter this list.",
+        "es": "Al-Faisaly tiene una probabilidad del 47% de ganar contra Al-Riyadh, pero esta diferencia no es suficiente para determinar claramente el partido. El partido no se encuentra en la lista de predicciones fuertes, ya que la diferencia de probabilidad del favorito no es lo suficientemente grande para entrar en esta lista.",
+        "de": "Al-Faisaly hat eine 47%ige Wahrscheinlichkeit gegen Al-Riyadh, aber dieser Unterschied reicht nicht aus, um das Spiel eindeutig zu bestimmen. Das Spiel steht nicht auf der Liste der starken Vorhersagen, da der Wahrscheinlichkeitsunterschied des Favoriten nicht groß genug ist, um in diese Liste aufgenommen zu werden.",
+        "fr": "Al-Faisaly a 47 % de probabilité de l'emporter face à Al-Riyadh, mais cette différence n'est pas suffisante pour déterminer clairement le vainqueur du match. Le match ne figure pas dans la liste des prévisions solides, car la différence de probabilité du favori n'est pas assez importante pour y figurer.",
+        "it": "Al-Faisaly ha una probabilità del 47% di vincere contro Al-Riyadh, ma questo divario non è sufficiente a determinare chiaramente l'esito della partita. La partita non è inclusa nella lista delle previsioni più forti, poiché la differenza di probabilità del favorito non è abbastanza ampia per rientrare in questa lista.",
+        "pt": "Al-Faisaly tem 47% de probabilidade de vencer contra Al-Riyadh, mas essa diferença não é suficiente para definir claramente a partida. O jogo não está na lista de previsões fortes, pois a diferença de probabilidade do favorito não é grande o suficiente para entrar nesta lista.",
+        "ar": "احتمالية فوز الفيصلي على الرياض هي 47%، لكن هذا الفارق لا يكفي لتحديد المباراة بشكل قاطع. المباراة ليست ضمن قائمة التوقعات القوية، لأن فارق الاحتمالات بين الفريقين ليس كبيراً بما يكفي لدخول هذه القائمة."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "ff08e916069f446df13d7d0f27d89022",
+      "lig": "soccer_spain_la_liga",
+      "ev_sahibi": "Rayo Vallecano",
+      "deplasman": "Atlético Madrid",
+      "baslama_utc": "2027-01-02T13:00:00Z",
+      "olasiliklar": {
+        "1": 0.1874,
+        "X": 0.2389,
+        "2": 0.5737
+      },
+      "tahmin": "2",
+      "guven": 0.3348,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.5568,
+          "alt": 0.4432
+        },
+        "tahmin": "ust",
+        "guven": 0.1136,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Atlético Madrid, Rayo Vallecano'ya karşı belirgin biçimde önde: deplasman takımının kazanma olasılığı %57, ev sahibinin %19. Atlético ligde 3. sırada ve liderin 13 puan gerisinde, Rayo ise 11. sırada ve lidere 30 puan uzakta; bu fark maçın asıl hikâyesini oluşturuyor. Deplasmandaki 5 maçta 12 gol atan Atlético'nun hücum formu bu tabloyu destekliyor. Maç, güçlü tahmin listesinde yer alıyor çünkü favorinin olasılığı rakibinden belirgin biçimde yüksek.",
+      "ai_metinler": {
+        "en": "Atlético Madrid is clearly favored against Rayo Vallecano, with the away team having a 57% probability of winning, compared to the home team's 19%. Atlético is 3rd in the league, 13 points behind the leader, while Rayo is 11th, 30 points behind the leader; this gap tells the main story of the match. Atlético's attacking form, having scored 12 goals in 5 away matches, supports this outlook. The match is featured in the strong prediction list because the favorite's probability is significantly higher than their opponent's.",
+        "es": "Atlético Madrid tiene una clara ventaja contra Rayo Vallecano: la probabilidad de que el equipo visitante gane es del 57%, mientras que la del equipo local es del 19%. El Atlético ocupa el 3er puesto en la liga, a 13 puntos del líder, mientras que el Rayo está en el 11º puesto, a 30 puntos del líder; esta diferencia cuenta la historia principal del partido. La forma ofensiva del Atlético, que ha marcado 12 goles en 5 partidos fuera de casa, respalda este escenario. El partido se encuentra en la lista de predicciones fuertes porque la probabilidad del favorito es significativamente mayor que la de su rival.",
+        "de": "Atlético Madrid ist klarer Favorit gegen Rayo Vallecano: Die Gewinnwahrscheinlichkeit für das Auswärtsteam liegt bei 57%, für das Heimteam bei 19%. Atlético belegt den 3. Tabellenplatz und liegt 13 Punkte hinter dem Tabellenführer, während Rayo auf dem 11. Platz liegt und 30 Punkte hinter dem Tabellenführer. Dieser Abstand ist die eigentliche Geschichte des Spiels. Die Offensivstärke von Atlético, die in 5 Auswärtsspielen 12 Tore erzielten, untermauert diese Einschätzung. Das Spiel steht auf der Liste der starken Prognosen, da die Wahrscheinlichkeit für den Favoriten deutlich höher ist als für den Gegner.",
+        "fr": "Atlético Madrid est clairement favori contre Rayo Vallecano : la probabilité de victoire de l'équipe visiteuse est de 57 %, celle de l'équipe à domicile est de 19 %. L'Atlético est 3ème du championnat, à 13 points du leader, tandis que Rayo est 11ème, à 30 points du leader ; cette différence raconte l'histoire principale du match. La forme offensive de l'Atlético, qui a marqué 12 buts en 5 matchs à l'extérieur, soutient ce tableau. Le match figure dans la liste des prévisions fortes car la probabilité du favori est nettement plus élevée que celle de son adversaire.",
+        "it": "Atlético Madrid nettamente favorito contro il Rayo Vallecano: la probabilità di vittoria della squadra in trasferta è del 57%, mentre quella della squadra di casa è del 19%. L'Atlético è al 3° posto in campionato, a 13 punti dalla capolista, mentre il Rayo è all'11° posto, a 30 punti dalla capolista; questa differenza è la vera storia della partita. La forma offensiva dell'Atlético, che ha segnato 12 gol nelle ultime 5 partite in trasferta, supporta questo quadro. La partita è inclusa nella lista delle previsioni più probabili perché la probabilità del favorito è nettamente superiore a quella dell'avversario.",
+        "pt": "Atlético Madrid está claramente à frente contra o Rayo Vallecano: a probabilidade de vitória do time visitante é de 57%, enquanto a do time da casa é de 19%. O Atlético está em 3º lugar na liga, 13 pontos atrás do líder, enquanto o Rayo está em 11º lugar, 30 pontos atrás do líder; essa diferença conta a verdadeira história da partida. A forma ofensiva do Atlético, que marcou 12 gols em 5 jogos fora de casa, apoia essa perspectiva. A partida está na lista de previsões fortes porque a probabilidade do favorito é significativamente maior que a do seu oponente.",
+        "ar": "أتلتيكو مدريد يتفوق بوضوح على رايو فاليكانو: احتمالية فوز الفريق الضيف 57%، واحتمالية فوز الفريق المضيف 19%. يحتل أتلتيكو المركز الثالث في الدوري بفارق 13 نقطة عن المتصدر، بينما يحتل رايو المركز الحادي عشر بفارق 30 نقطة عن المتصدر؛ هذا الفارق يشكل القصة الحقيقية للمباراة. يدعم هذا الوضع الأداء الهجومي لأتلتيكو الذي سجل 12 هدفًا في 5 مباريات خارج أرضه. المباراة مدرجة في قائمة التوقعات القوية لأن احتمالية الفريق المفضل أعلى بكثير من احتمالية منافسه."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "463e4b62d1ce56e5db8c960ad4543782",
+      "lig": "soccer_epl",
+      "ev_sahibi": "Brighton and Hove Albion",
+      "deplasman": "Manchester United",
+      "baslama_utc": "2027-01-02T12:30:00Z",
+      "olasiliklar": {
+        "1": 0.5329,
+        "X": 0.2349,
+        "2": 0.2322
+      },
+      "tahmin": "1",
+      "guven": 0.298,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.6167,
+          "alt": 0.3833
+        },
+        "tahmin": "ust",
+        "guven": 0.2334,
+        "kaynak_sayisi": 5
+      },
+      "ai_metin": "Brighton, 34 puanla 3. sırada ve son 5 maçta yenilmeden ev sahibi olarak belirgin biçimde önde; olasılık %53'e %23. Manchester United ise deplasmanda son 5 maçta tek galibiyet alamadı (0 galibiyet, 4 mağlubiyet) ve lige 24 puan geride. Bu maç güçlü tahmin listesinde yer almıyor; çünkü favorinin rakibine üstünlüğü, listeye girmek için yeterince büyük değil.",
+      "ai_metinler": {
+        "en": "Brighton is clearly ahead at home, sitting in 3rd place with 34 points and unbeaten in their last 5 matches; the probability is 53% versus 23%. Manchester United, on the other hand, has not secured a single win in their last 5 away matches (0 wins, 4 losses) and is 24 points behind in the league. This match is not on the strong prediction list because the favorite's advantage over their opponent is not large enough to be included.",
+        "es": "Brighton, con 34 puntos, está en 3ª posición y es claramente favorito en casa, sin perder en sus últimos 5 partidos; la probabilidad es del 53% frente al 23%. Manchester United, por su parte, no ha conseguido ni una sola victoria en sus últimos 5 partidos fuera de casa (0 victorias, 4 derrotas) y está 24 puntos por detrás en la liga. Este partido no se encuentra en la lista de predicciones fuertes; porque la superioridad del favorito sobre su rival no es lo suficientemente grande como para entrar en la lista.",
+        "de": "Brighton liegt mit 34 Punkten auf dem 3. Platz und ist zu Hause mit 5 ungeschlagenen Spielen in Folge klar im Vorteil; die Wahrscheinlichkeit liegt bei 53 % gegenüber 23 %. Manchester United hingegen konnte auswärts in den letzten 5 Spielen keinen einzigen Sieg verbuchen (0 Siege, 4 Niederlagen) und liegt 24 Punkte hinter der Liga zurück. Dieses Spiel steht nicht auf der Liste der starken Vorhersagen, da der Vorsprung des Favoriten auf den Gegner nicht groß genug ist, um auf die Liste zu kommen.",
+        "fr": "Brighton, avec 34 points, est 3ème et mène clairement à domicile, invaincu lors de ses 5 derniers matchs ; la probabilité est de 53 % contre 23 %. Manchester United, quant à lui, n'a pas remporté la moindre victoire lors de ses 5 derniers matchs à l'extérieur (0 victoire, 4 défaites) et accuse un retard de 24 points en championnat. Ce match ne figure pas dans la liste des prévisions solides ; car la supériorité du favori sur son adversaire n'est pas assez importante pour figurer dans la liste.",
+        "it": "Brighton, con 34 punti, è al 3° posto e nettamente favorito in casa, imbattuto nelle ultime 5 partite; probabilità del 53% contro il 23%. Manchester United, invece, non ha ottenuto vittorie esterne nelle ultime 5 partite (0 vittorie, 4 sconfitte) e si trova 24 punti indietro in classifica. Questa partita non rientra nella lista delle previsioni forti; perché il vantaggio del favorito sull'avversario non è abbastanza ampio da entrare nella lista.",
+        "pt": "Brighton está em 3º lugar com 34 pontos e tem uma vantagem clara em casa, sem perder nos últimos 5 jogos; a probabilidade é de 53% contra 23%. O Manchester United, por outro lado, não conseguiu uma única vitória fora de casa nos últimos 5 jogos (0 vitórias, 4 derrotas) e está 24 pontos atrás na liga. Esta partida não está na lista de previsões fortes; pois a superioridade do favorito sobre o adversário não é grande o suficiente para entrar na lista.",
+        "ar": "برايتون، برصيد 34 نقطة، يحتل المركز الثالث ويتصدر بوضوح على أرضه دون هزيمة في آخر 5 مباريات؛ الاحتمالية 53% مقابل 23%. مانشستر يونايتد، من ناحية أخرى، لم يحقق سوى فوز واحد في آخر 5 مباريات خارج أرضه (0 فوز، 4 هزائم) ويتخلف عن الدوري بـ 24 نقطة. هذه المباراة ليست ضمن قائمة التوقعات القوية؛ لأن تفوق الفريق المفضل على خصمه ليس كبيراً بما يكفي للدخول في القائمة."
+      },
+      "gercek_sonuc": null,
+      "skor": null,
+      "toplam_gol": null,
+      "tuttu": null,
+      "alt_ust_tuttu": null,
+      "ucretsiz": false
+    },
+    {
+      "mac_id": "af77ba575e7ab544baf7f063b89d1d3c",
+      "lig": "soccer_italy_serie_a",
+      "ev_sahibi": "Cagliari",
+      "deplasman": "Genoa",
+      "baslama_utc": "2027-01-02T11:30:00Z",
+      "olasiliklar": {
+        "1": 0.3446,
+        "X": 0.3264,
+        "2": 0.3289
+      },
+      "tahmin": "1",
+      "guven": 0.0157,
+      "alt_ust": {
+        "cizgi": 2.5,
+        "olasiliklar": {
+          "ust": 0.3828,
+          "alt": 0.6172
+        },
+        "tahmin": "alt",
+        "guven": 0.2344,
+        "kaynak_sayisi": 13
+      },
+      "ai_metin": "Cagliari ile Genoa arasındaki maç dengeli görünüyor; ev sahibi Cagliari %34 ile çok hafif önde, Genoa ise %33 ile neredeyse eşit. Her iki takım da 17 puanla 13. ve 14. sırada, liderden 25 puan geride ve iki takımın da son beş maçta istikrarsız bir form izlediği görülüyor. Genoa'nın son beş maçta 11 gol yemesi ve deplasmanda 10 gol kabul etmesi, bu maçta gol sayısının yüksek çıkabileceğine işaret ediyor; yine de bu maçın güçlü tahmin listesine alınmamasının nedeni, favoriler arasındaki olasılık farkının yeterince büyük olmamasıdır.",
+      "ai_metinler": {
+        "en": "The match between Cagliari and Genoa appears balanced, with home team Cagliari having a slight edge at 34%, while Genoa is nearly equal at 33%. Both teams are in 13th and 14th place with 17 points each, 25 points behind the leader, and both have shown inconsistent form in their last five matches. Genoa's concession of 11 goals in their last five games and 10 goals away from home suggests the possibility of 3 or more goals in this match. However, the reason this match is not on the strong prediction list is that the probability difference between the favorites is not significant enough.",
+        "es": "El partido entre Cagliari y Genoa parece equilibrado; el equipo local, Cagliari, tiene una ligera ventaja con un 34%, mientras que Genoa está casi igualado con un 33%. Ambos equipos se encuentran en el puesto 13 y 14 con 17 puntos, a 25 puntos del líder, y ambos equipos han mostrado una forma inconsistente en sus últimos cinco partidos. El hecho de que Genoa haya encajado 11 goles en sus últimos cinco partidos y haya recibido 10 goles fuera de casa sugiere que podría haber 3 o más goles en este partido; sin embargo, la razón por la que este partido no está en la lista de predicciones fuertes es que la diferencia de probabilidad entre los favoritos no es lo suficientemente grande.",
+        "de": "Das Spiel zwischen Cagliari und Genoa scheint ausgeglichen zu sein; der Heimverein Cagliari ist mit 34% leicht favorisiert, während Genoa mit 33% fast gleichauf liegt. Beide Teams stehen mit 17 Punkten auf den Plätzen 13 und 14, 25 Punkte hinter der Tabellenspitze, und beide Teams zeigten in den letzten fünf Spielen eine unbeständige Form. Dass Genoa in den letzten fünf Spielen 11 Gegentore kassierte und auswärts 10 Gegentore hinnehmen musste, deutet darauf hin, dass die Partie torreich werden könnte; dennoch ist der Grund, warum dieses Spiel nicht auf der Liste der Top-Vorhersagen steht, dass der Wahrscheinlichkeitsunterschied zwischen den Favoriten nicht groß genug ist.",
+        "fr": "Le match entre Cagliari et Genoa semble équilibré ; Cagliari, à domicile, est très légèrement favori avec 34 %, tandis que Genoa est presque à égalité avec 33 %. Les deux équipes sont 13ème et 14ème avec 17 points, à 25 points du leader, et les deux équipes ont montré une forme irrégulière lors de leurs cinq derniers matchs. Le fait que Genoa ait encaissé 11 buts lors de ses cinq derniers matchs et 10 buts à l'extérieur suggère que le nombre total de buts dans ce match pourrait être de 3 ou plus ; cependant, la raison pour laquelle ce match n'est pas inclus dans la liste des prévisions solides est que la différence de probabilité entre les favoris n'est pas suffisamment importante.",
+        "it": "La partita tra Cagliari e Genoa appare equilibrata; il Cagliari, in casa, è leggermente favorito con una probabilità del 34%, mentre il Genoa è quasi alla pari con il 33%. Entrambe le squadre si trovano al 13° e 14° posto con 17 punti, a 25 punti dalla vetta, e entrambe hanno mostrato una forma incostante nelle ultime cinque partite. Gli 11 gol subiti dal Genoa nelle ultime cinque partite e i 10 gol subiti in trasferta suggeriscono che la partita potrebbe vedere 3 o più gol; tuttavia, il motivo per cui questa partita non è inclusa nella lista delle previsioni più probabili è che la differenza di probabilità tra i favoriti non è sufficientemente ampia.",
+        "pt": "A partida entre Cagliari e Genoa parece equilibrada; o Cagliari, jogando em casa, tem uma ligeira vantagem com 34%, enquanto o Genoa está quase igual com 33%. Ambas as equipes estão empatadas em 13º e 14º lugar com 17 pontos, 25 pontos atrás do líder, e ambas as equipes mostraram uma forma inconsistente nos últimos cinco jogos. O fato de o Genoa ter sofrido 11 gols nos últimos cinco jogos e ter levado 10 gols fora de casa sugere que pode haver 3 ou mais gols nesta partida; no entanto, o motivo pelo qual esta partida não está em uma lista de previsões fortes é que a diferença de probabilidade entre os favoritos não é grande o suficiente.",
+        "ar": "تبدو المباراة بين كالياري وجنوة متوازنة؛ كالياري، صاحب الأرض، متقدم بشكل طفيف بنسبة 34%، وجنوة قريب جدًا بنسبة 33%. كلا الفريقين في المركزين 13 و 14 برصيد 17 نقطة لكل منهما، ويتأخران بفارق 25 نقطة عن المتصدر، ويظهر أن كلا الفريقين قد اتخذ مسارًا غير مستقر في آخر خمس مباريات. يشير استقبال جنوة لـ 11 هدفًا في آخر خمس مباريات واستقبال 10 أهداف خارج أرضه إلى احتمالية تسجيل عدد كبير من الأهداف في هذه المباراة؛ ومع ذلك، فإن سبب عدم إدراج هذه المباراة في قائمة التوقعات القوية هو أن فارق الاحتمالات بين الفرق المفضلة ليس كبيرًا بما يكفي."
+      },
+      "gercek_sonuc": "1",
+      "skor": "2-1",
+      "toplam_gol": 3,
+      "tuttu": true,
+      "alt_ust_tuttu": false,
+      "ucretsiz": false
+    },
     {
       "mac_id": "13207f9928ae7f8b9c7649a7cd22d9db",
       "lig": "soccer_epl",
@@ -10444,213 +10684,6 @@
       "toplam_gol": 1,
       "tuttu": true,
       "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "93deed2cc6f80d75270abbb13437c51c",
-      "lig": "soccer_spain_la_liga",
-      "ev_sahibi": "Getafe",
-      "deplasman": "Valencia",
-      "baslama_utc": "2026-12-06T17:30:00Z",
-      "olasiliklar": {
-        "1": 0.3791,
-        "X": 0.3313,
-        "2": 0.2896
-      },
-      "tahmin": "1",
-      "guven": 0.0478,
-      "alt_ust": null,
-      "ai_metin": "Getafe ile Valencia arasındaki bu maç dengeli görünüyor; olasılıklar ev sahibi Getafe'de %38, beraberlikte %33 ve Valencia'da %29 seviyesinde, yani fark çok küçük. İki takım da 13 puanla 16. ve 17. sırada, küme düşme hattına yakın ve kalan 24 maçta yaşamsal bir mücadele veriyor. Getafe'nin son beş maçta yalnızca üç gol atması ve iç sahada zayıf bir form çizmesi, Valencia'nın ise deplasmanda üç maçta yenilmeden dört gol bulması bu dengeyi hafifçe deplasman takımına doğru çekiyor. Bu nedenle maç güçlü tahmin listesinde yer almıyor, çünkü hiçbir sonuç olasılığı belirgin biçimde öne çıkmıyor.",
-      "ai_metinler": {
-        "en": "This match between Getafe and Valencia looks evenly balanced; the probabilities sit at 38% for a Getafe home win, 33% for a draw and 29% for a Valencia win, so the gap is very small. Both teams are on 13 points, in 16th and 17th place, close to the relegation zone, and are fighting for survival with 24 matches remaining. Getafe's three goals in their last five matches and their weak home form, together with Valencia's four goals in three unbeaten away matches, tilt the balance slightly toward the visitors. For that reason, this match does not appear on the strong probability list, since no single outcome clearly stands out.",
-        "es": "Este partido entre Getafe y Valencia parece equilibrado; las probabilidades son del 38% para el equipo local, Getafe, del 33% para el empate y del 29% para Valencia, es decir, la diferencia es muy pequeña. Ambos equipos ocupan el 16.º y el 17.º puesto con 13 puntos, cerca de la zona de descenso, y se enfrentan a una lucha vital en los 24 partidos que les quedan. El hecho de que Getafe haya marcado solo tres goles en sus últimos cinco partidos y muestre una forma débil en casa, mientras que Valencia ha encajado cuatro goles en tres partidos fuera de casa sin perder, inclina ligeramente este equilibrio hacia el equipo visitante. Por ello, el partido no aparece en la lista de probabilidades destacadas, ya que ningún resultado sobresale de forma clara.",
-        "de": "Dieses Spiel zwischen Getafe und Valencia wirkt ausgeglichen. Die Wahrscheinlichkeiten liegen bei 38% für einen Heimsieg von Getafe, 33% für ein Unentschieden und 29% für einen Sieg von Valencia, der Unterschied ist also sehr gering. Beide Teams stehen mit jeweils 13 Punkten auf den Plätzen 16 und 17, nahe der Abstiegszone, und kämpfen in den verbleibenden 24 Spielen um ihre Zukunft. Dass Getafe in den letzten fünf Spielen nur drei Tore erzielte und zuhause schwach auftritt, während Valencia auswärts in drei ungeschlagenen Spielen vier Tore erzielte, verschiebt das Gleichgewicht leicht in Richtung des Gästeteams. Deshalb gehört die Partie nicht zu den Spielen mit einer klaren Favoritenlage, da sich keines der Ergebnisse deutlich von den anderen abhebt.",
-        "fr": "Ce match entre Getafe et Valence semble équilibré ; les probabilités sont de 38 % pour une victoire de l'équipe à domicile Getafe, 33 % pour un match nul et 29 % pour une victoire de Valence, soit un écart très faible. Les deux équipes sont classées 16e et 17e avec 13 points, proches de la zone de relégation, et livrent une lutte cruciale pour les 24 matchs restants. Le fait que Getafe n'ait marqué que trois buts lors de ses cinq derniers matchs et affiche une forme médiocre à domicile, alors que Valence a inscrit quatre buts en trois matchs sans défaite à l'extérieur, penche légèrement la balance vers l'équipe visiteuse. Ce match ne figure donc pas dans la liste des pronostics forts, car aucun résultat ne ressort nettement.",
-        "it": "La partita tra Getafe e Valencia appare equilibrata: le probabilità vedono il Getafe in casa al 38%, il pareggio al 33% e il Valencia al 29%, quindi la differenza è davvero minima. Le due squadre sono a quota 13 punti, rispettivamente al 16° e al 17° posto, vicine alla zona retrocessione, e affrontano una sfida decisiva in vista delle restanti 24 partite. Il fatto che il Getafe abbia segnato solo tre gol nelle ultime cinque gare e mostri una forma debole in casa, mentre il Valencia in trasferta ha trovato quattro reti nelle ultime tre partite senza subire sconfitte, sposta leggermente l'equilibrio verso la squadra ospite. Per questo motivo la partita non compare nell'elenco dei pronostici più forti, dato che nessun esito emerge nettamente sugli altri.",
-        "pt": "Este jogo entre Getafe e Valencia parece equilibrado; as probabilidades estão em 38% para a vitória do mandante Getafe, 33% para o empate e 29% para a vitória do Valencia, ou seja, a diferença é muito pequena. As duas equipes estão com 13 pontos, na 16ª e 17ª posições, próximas da zona de rebaixamento, e travam uma disputa vital nas 24 partidas restantes. O fato de o Getafe ter marcado apenas três gols nos últimos cinco jogos e apresentar um desempenho fraco em casa, enquanto o Valencia marcou quatro gols em três partidas fora de casa sem sofrer derrota, inclina levemente esse equilíbrio para o time visitante. Por isso, a partida não está na lista de probabilidades mais fortes, já que nenhum resultado se destaca de forma clara."
-      },
-      "gercek_sonuc": "2",
-      "skor": "0-3",
-      "toplam_gol": 3,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "33d9b7130a77cff449f37c5b9251d37c",
-      "lig": "soccer_fa_cup",
-      "ev_sahibi": "Plymouth Parkway FC",
-      "deplasman": "Barnet FC",
-      "baslama_utc": "2026-12-06T17:30:00Z",
-      "olasiliklar": {
-        "1": 0.1206,
-        "X": 0.1865,
-        "2": 0.6929
-      },
-      "tahmin": "2",
-      "guven": 0.5064,
-      "alt_ust": null,
-      "ai_metin": "Barnet FC, Plymouth Parkway FC karşısında belirgin biçimde önde; deplasman takımının kazanma olasılığı %69, ev sahibinin %12, beraberliğin %19. Bağlamda başka bir bilgi bulunmadığından değerlendirme yalnızca bu olasılıklara dayanıyor. Maç, olasılığın seçim aralığında olması ve eleme koşullarından hiçbirinin bulunmaması nedeniyle güçlü tahmin listesine alındı.",
-      "ai_metinler": {
-        "en": "Barnet FC is clearly ahead of Plymouth Parkway FC; the probability that the away side wins is 69%, the home side's is 12%, and a draw's is 19%. Since no other information is available in the context, this assessment is based solely on these probabilities. The match has been placed on the strong selection list because the probability falls within the selection range and none of the elimination conditions apply.",
-        "es": "Barnet FC tiene una ventaja clara frente a Plymouth Parkway FC; la probabilidad de victoria del equipo visitante es del 69%, la del local del 12% y la del empate del 19%. Como el contexto no incluye ninguna otra información, la valoración se basa únicamente en estas probabilidades. El partido fue incluido en la lista de pronósticos destacados porque la probabilidad está dentro del rango seleccionado y no se cumple ninguna de las condiciones de exclusión.",
-        "de": "Barnet FC liegt gegenüber Plymouth Parkway FC deutlich vorn; die Wahrscheinlichkeit für einen Sieg der Auswärtsmannschaft beträgt 69%, für den Heimsieg 12% und für ein Unentschieden 19%. Da im Kontext keine weiteren Informationen vorliegen, stützt sich die Einschätzung ausschließlich auf diese Wahrscheinlichkeiten. Das Spiel wurde in die Liste der starken Einschätzungen aufgenommen, weil die Wahrscheinlichkeit im ausgewählten Bereich liegt und keine der Ausschlussbedingungen zutrifft.",
-        "fr": "Barnet FC est nettement favori face à Plymouth Parkway FC ; la probabilité de victoire de l'équipe visiteuse est de 69 %, celle de l'équipe à domicile de 12 %, et celle du match nul de 19 %. Faute d'autre information dans le contexte, cette évaluation repose uniquement sur ces probabilités. La rencontre a été retenue dans la liste des pronostics solides, car la probabilité se situe dans la plage de sélection et aucune des conditions d'exclusion n'est remplie.",
-        "it": "Barnet FC è nettamente favorita contro il Plymouth Parkway FC; la probabilità di vittoria della squadra ospite è del 69%, quella del padrone di casa del 12% e quella del pareggio del 19%. Poiché il contesto non contiene altre informazioni, la valutazione si basa esclusivamente su queste probabilità. La partita è stata inserita nell'elenco delle previsioni forti perché la probabilità rientra nell'intervallo selezionato e non ricorre alcuna delle condizioni di esclusione.",
-        "pt": "Barnet FC está claramente em vantagem sobre o Plymouth Parkway FC; a probabilidade de vitória do time visitante é de 69%, a do mandante é de 12% e a de empate é de 19%. Como não há outras informações no contexto, a avaliação se baseia somente nessas probabilidades. A partida foi incluída na lista de destaques porque a probabilidade está dentro da faixa selecionada e nenhuma das condições de exclusão se aplica."
-      },
-      "gercek_sonuc": "X",
-      "skor": "0-0",
-      "toplam_gol": 0,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
-      "lig": "soccer_italy_serie_a",
-      "ev_sahibi": "Juventus",
-      "deplasman": "Udinese",
-      "baslama_utc": "2026-12-06T17:00:00Z",
-      "olasiliklar": {
-        "1": 0.6791,
-        "X": 0.2028,
-        "2": 0.118
-      },
-      "tahmin": "1",
-      "guven": 0.4763,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5337,
-          "alt": 0.4663
-        },
-        "tahmin": "ust",
-        "guven": 0.0674,
-        "kaynak_sayisi": 16
-      },
-      "ai_metin": "Juventus, Udinese karşısında belirgin favori: ev sahibi galibiyet olasılığı %68, beraberlik %20 ve deplasman galibiyeti %12. Juventus'un puan tablosunda lidere 14 puan geride olması, Udinese'nin ise küme düşme hattına yakın 17. sırada bulunması, iki takımın hedefleri arasındaki farkı ortaya koyuyor. Juventus'un son maçlarında gol üretimi yüksek olsa da savunmada istikrarsızlık göze çarpıyor; Udinese deplasmanda ise son dört maçında gol yiyerek üç gol atabildi. Maç, Juventus'un üstünlüğünün skora yansıma ihtimalinin yüksek olduğu bir görünüm çiziyor. Bu tabloda maç güçlü tahmin listesine alınabilecek nitelikte görülüyor.",
-      "ai_metinler": {
-        "en": "Juventus is the clear favorite against Udinese: the home win probability is 68%, the draw probability is 20%, and the away win probability is 12%. Juventus sits 14 points behind the league leader, while Udinese is in 17th place, close to the relegation zone, which highlights the gap between the two teams' goals. Juventus has been scoring plenty of goals in recent matches, but instability at the back stands out; Udinese, on the road, have conceded in each of their last four matches while managing to score three. The match looks likely to see Juventus's superiority reflected on the scoreboard. Based on this picture, the match can be considered a strong pick for the probability list.",
-        "es": "Juventus, Udinese karşısında belirgin favori: ev sahibi galibiyet olasılığı 68%, beraberlik 20% ve deplasman galibiyeti 12%. Juventus'un puan tablosunda lidere 14 puan geride olması, Udinese'nin ise küme düşme hattına yakın 17. sırada bulunması, iki takımın hedefleri arasındaki farkı ortaya koyuyor. Juventus'un son maçlarında gol üretimi yüksek olsa da savunmada istikrarsızlık göze çarpıyor; Udinese deplasmanda ise son dört maçında gol yiyerek üç gol atabildi. Maç, Juventus'un üstünlüğünün skora yansıma ihtimalinin yüksek olduğu bir görünüm çiziyor. Bu tabloda maç güçlü tahmin listesine alınabilecek nitelikte görülüyor.",
-        "de": "Juventus ist gegen Udinese der klare Favorit: Die Wahrscheinlichkeit für einen Heimsieg liegt bei 68%, für ein Unentschieden bei 20% und für einen Auswärtssieg bei 12%. Dass Juventus in der Tabelle 14 Punkte hinter dem Spitzenreiter liegt, während Udinese auf dem 17. Platz nahe der Abstiegszone steht, zeigt den Unterschied zwischen den Zielen beider Mannschaften. Juventus erzielt in den letzten Spielen viele Tore, doch in der Defensive fallen Unsicherheiten auf; Udinese hat auswärts in den letzten vier Spielen zwar drei Tore erzielt, dabei aber auch Gegentore kassiert. Das Spiel deutet darauf hin, dass sich die Überlegenheit von Juventus wahrscheinlich im Ergebnis niederschlagen wird. In dieser Einschätzung wirkt die Partie wie eine Begegnung, die für die Liste der Spiele mit hoher Wahrscheinlichkeit infrage kommt.",
-        "fr": "Juventus est nettement favori face à l'Udinese : probabilité de victoire à domicile de 68 %, de match nul de 20 % et de victoire à l'extérieur de 12 %. Le fait que la Juventus accuse un retard de 14 points sur le leader du classement, tandis que l'Udinese occupe la 17e place, proche de la zone de relégation, met en lumière la différence entre les objectifs des deux équipes. Si la Juventus a produit beaucoup de buts lors de ses derniers matchs, son organisation défensive apparaît instable ; l'Udinese, de son côté, a encaissé un but lors de chacun de ses quatre derniers déplacements, tout en parvenant à marquer trois buts. Ce match dessine un scénario où la supériorité de la Juventus a de fortes chances de se traduire au tableau d'affichage. Au vu de ces éléments, cette rencontre peut être considérée comme une sélection solide pour une liste de pronostics forts.",
-        "it": "Juventus, Udinese karşısında belirgin favori: ev sahibi galibiyet olasılığı %68, beraberlik %20 ve deplasman galibiyeti %12. Juventus'un puan tablosunda lidere 14 puan geride olması, Udinese'nin ise küme düşme hattına yakın 17. sırada bulunması, iki takımın hedefleri arasındaki farkı ortaya koyuyor. Juventus'un son maçlarında gol üretimi yüksek olsa da savunmada istikrarsızlık göze çarpıyor; Udinese deplasmanda ise son dört maçında gol yiyerek üç gol atabildi. Maç, Juventus'un üstünlüğünün skora yansıma ihtimalinin yüksek olduğu bir görünüm çiziyor. Bu tabloda maç güçlü tahmin listesine alınabilecek nitelikte görülüyor.",
-        "pt": "Juventus, Udinese karşısında belirgin favori: ev sahibi galibiyet olasılığı 68%, beraberlik 20% ve deplasman galibiyeti 12%. Juventus'un puan tablosunda lidere 14 puan geride olması, Udinese'nin ise küme düşme hattına yakın 17. sırada bulunması, iki takımın hedefleri arasındaki farkı ortaya koyuyor. Juventus'un son maçlarında gol üretimi yüksek olsa da savunmada istikrarsızlık göze çarpıyor; Udinese deplasmanda ise son dört maçında gol yiyerek üç gol atabildi. Maç, Juventus'un üstünlüğünün skora yansıma ihtimalinin yüksek olduğu bir görünüm çiziyor. Bu tabloda maç, güçlü olasılık listesine alınabilecek nitelikte görülüyor."
-      },
-      "gercek_sonuc": "1",
-      "skor": "4-0",
-      "toplam_gol": 4,
-      "tuttu": true,
-      "alt_ust_tuttu": true,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "cd691e8b28d5b604d02299341205b52c",
-      "lig": "soccer_epl",
-      "ev_sahibi": "Tottenham Hotspur",
-      "deplasman": "Arsenal",
-      "baslama_utc": "2026-12-06T16:30:00Z",
-      "olasiliklar": {
-        "1": 0.2355,
-        "X": 0.2756,
-        "2": 0.489
-      },
-      "tahmin": "2",
-      "guven": 0.2134,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5041,
-          "alt": 0.4959
-        },
-        "tahmin": "ust",
-        "guven": 0.0082,
-        "kaynak_sayisi": 17
-      },
-      "ai_metin": "Arsenal, 30 puanla ligin lideri olarak bu derbiye deplasmanda favori giriyor; Tottenham ise 19 puanla 8. sırada ve lidere 11 puan geride. Ev sahibinin son dört iç saha maçındaki 3 galibiyet ve 2 gol yemesi dikkat çekici olsa da, Arsenal'in deplasmanda son beş maçta 6 gol yemesi ve bu maçta iki takımın da son dönemde beraberliklere sık rastlaması, ortada oldukça dengeli bir tablo olduğunu gösteriyor. Ağırlık Arsenal'in lider konumunda olsa da, bu tür derbilerde Tottenham'ın yükselen formu ve bu maçın güçlü tahmin listesine alınmamasının nedeni olan yüksek belirsizlik birlikte değerlendirilmeli.",
-      "ai_metinler": {
-        "en": "Arsenal goes into this derby as the favorite on the road, sitting top of the league on 30 points, while Tottenham are 8th with 19 points, 11 points behind the leader. The home side's 3 wins and 2 goals conceded in their last four home matches stand out, but Arsenal's 6 goals conceded in their last five away matches, along with the fact that both teams have frequently settled for draws recently, point to a fairly balanced picture. Arsenal's leadership position carries the most weight, but in derbies like this one, Tottenham's rising form and the high level of uncertainty, which is why this match was not included in the strong picks list, should be considered together.",
-        "es": "Arsenal, liderlik konumunda 30 puanla, bu derbiye deplasmanda favori olarak giriyor; Tottenham ise 19 puanla 8. sırada ve lidere 11 puan geride. Ev sahibinin son dört iç saha maçındaki 3 galibiyet ve 2 gol yemesi dikkat çekici olsa da, Arsenal'in deplasmanda son beş maçta 6 gol yemesi ve bu maçta iki takımın da son dönemde beraberliklere sık rastlaması, ortada oldukça dengeli bir tablo olduğunu gösteriyor. Ağırlık Arsenal'in lider konumunda olsa da, bu tür derbilerde Tottenham'ın yükselen formu ve bu maçın güçlü pronóstico listesine alınmamasının nedeni olan yüksek belirsizlik birlikte değerlendirilmeli.",
-        "de": "Arsenal geht als Tabellenführer mit 30 Punkten als Favorit in dieses Derby auswärts; Tottenham liegt mit 19 Punkten auf Rang 8 und hat 11 Punkte Rückstand auf die Spitze. Dass der Gastgeber in seinen letzten vier Heimspielen 3 Siege feiern konnte und dabei 2 Gegentore kassierte, ist bemerkenswert. Doch Arsenals 6 Gegentore in den letzten fünf Auswärtsspielen sowie die häufigen Unentschieden beider Teams in jüngster Zeit zeigen, dass das Bild insgesamt ausgeglichen ist. Zwar liegt das Gewicht auf Arsenals Rolle als Tabellenführer, doch bei solchen Derbys sollten Tottenhams steigende Form und die hohe Unberechenbarkeit gemeinsam berücksichtigt werden, weshalb diese Partie nicht auf der Liste der stark eingeschätzten Begegnungen steht.",
-        "fr": "Arsenal, leader of the league with 30 points, enters this derby as the favourite away from home; Tottenham, with 19 points, sit 8th and are 11 points behind the leader. Although the hosts' 3 wins and 2 goals conceded in their last four home matches are noteworthy, Arsenal's 6 goals conceded in their last five away matches, along with both teams' frequent draws recently, show a fairly balanced picture. The weight lies with Arsenal's leading position, but Tottenham's rising form and the high uncertainty, which is why this match was not placed on the strong probability list, should be considered together.",
-        "it": "Arsenal, in testa alla classifica con 30 punti, parte favorita in trasferta in questo derby; il Tottenham è invece all'8° posto con 19 punti, 11 punti dietro la capolista. Il fatto che la squadra di casa abbia vinto 3 delle ultime quattro partite interne subendo 2 gol è degno di nota, ma il fatto che l'Arsenal, in trasferta, abbia subito 6 gol nelle ultime cinque partite, e che entrambe le squadre abbiano pareggiato spesso di recente, indica un quadro piuttosto equilibrato. Il peso maggiore resta dalla parte dell'Arsenal per la sua posizione in classifica, ma in derby come questo vanno valutati insieme la forma in crescita del Tottenham e l'elevata incertezza che fa sì che questa partita non rientri tra le probabilità più forti.",
-        "pt": "Arsenal, liderliği 30 puanla sürdürdüğü için bu derbiye deplasmanda favori olarak giriyor; Tottenham ise 19 puanla 8. sırada ve liderin 11 puan gerisinde. Ev sahibinin son dört iç saha maçındaki 3 galibiyet ve 2 gol yemesi dikkat çekici olsa da, Arsenal'in deplasmanda son beş maçta 6 gol yemesi ve bu maçta iki takımın da son dönemde beraberliklere sık rastlaması, ortada oldukça dengeli bir tablo olduğunu gösteriyor. Ağırlık Arsenal'in lider konumunda olsa da, bu tür derbilerde Tottenham'ın yükselen formu ve bu maçın güçlü probabilidade listesine alınmamasının nedeni olan yüksek belirsizlik birlikte değerlendirilmeli."
-      },
-      "gercek_sonuc": "X",
-      "skor": "1-1",
-      "toplam_gol": 2,
-      "tuttu": false,
-      "alt_ust_tuttu": false,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "a1b1684ab8d51cc6692d6337106459ce",
-      "lig": "soccer_germany_bundesliga",
-      "ev_sahibi": "Elversberg",
-      "deplasman": "VfB Stuttgart",
-      "baslama_utc": "2026-12-06T16:30:00Z",
-      "olasiliklar": {
-        "1": 0.2566,
-        "X": 0.2215,
-        "2": 0.5219
-      },
-      "tahmin": "2",
-      "guven": 0.2653,
-      "alt_ust": null,
-      "ai_metin": "VfB Stuttgart, %52 olasılıkla deplasmanda net bir favori görünüyor; Elversberg'in son beş maçta yalnızca bir galibiyeti var ve yedi gol yedi, ama ev sahibi olarak son üç maçta iyi bir performans sergiledi. Stuttgart'ın deplasmandaki zayıf formu bu tabloyu dengeliyor, bu yüzden maç tahminde güçlü aday listesine girmiyor.",
-      "ai_metinler": {
-        "en": "VfB Stuttgart appears to be a clear favorite on the road with a 52% probability, though Elversberg has won only one of its last five matches and has conceded seven goals in that span, and it has performed well at home in its last three games. Stuttgart's weak away form balances this picture, so the match does not make the list of strong candidates in the predictions.",
-        "es": "VfB Stuttgart aparece como un claro favorito como visitante, con una probabilidad del 52%, pero Elversberg tiene solo una victoria en sus últimos cinco partidos y ha encajado siete goles, aunque como local ha mostrado un buen rendimiento en sus últimos tres encuentros. La mala forma de Stuttgart como visitante equilibra este panorama, por lo que el partido no entra en la lista de candidatos fuertes para la predicción.",
-        "de": "VfB Stuttgart erscheint mit einer Wahrscheinlichkeit von 52 % als klarer Favorit auswärts. Elversberg hat in den letzten fünf Spielen nur einen Sieg geholt und dabei sieben Gegentore kassiert, zeigte als Gastgeber jedoch in den letzten drei Partien eine gute Leistung. Die schwache Auswärtsform von Stuttgart gleicht dieses Bild aus, weshalb die Partie nicht auf der Liste der starken Kandidaten für eine Prognose steht.",
-        "fr": "VfB Stuttgart apparaît clairement comme le favori à l'extérieur, avec une probabilité de 52 %. Elversberg n'a remporté qu'une seule victoire lors de ses cinq derniers matchs et a encaissé sept buts, mais à domicile, il a livré de bonnes prestations lors de ses trois dernières rencontres. La mauvaise forme de Stuttgart en déplacement vient toutefois contrebalancer ce tableau, c'est pourquoi cette rencontre ne figure pas parmi les candidats forts dans les pronostics.",
-        "it": "Il VfB Stoccarda, con una probabilità del 52%, appare un netto favorito in trasferta; l'Elversberg ha vinto una sola partita nelle ultime cinque e ha subito sette gol segnandone sette, ma come squadra di casa ha offerto una buona prestazione nelle ultime tre gare. La scarsa forma del Stoccarda in trasferta bilancia questo quadro, quindi la partita non rientra tra le candidate più forti nelle previsioni.",
-        "pt": "O VfB Stuttgart, com 52% de probabilidade, aparece como um favorito claro na partida fora de casa; o Elversberg, porém, venceu apenas uma das últimas cinco partidas e sofreu sete gols nelas, mas apresentou um bom desempenho nas últimas três partidas em casa. A fraca forma do Stuttgart longe de casa equilibra esse quadro, por isso a partida não está entre as principais opções para a previsão."
-      },
-      "gercek_sonuc": "1",
-      "skor": "5-2",
-      "toplam_gol": 7,
-      "tuttu": false,
-      "alt_ust_tuttu": null,
-      "ucretsiz": false
-    },
-    {
-      "mac_id": "3160c4ebce077755037d4ff63025fca5",
-      "lig": "soccer_france_ligue_one",
-      "ev_sahibi": "Rennes",
-      "deplasman": "Brest",
-      "baslama_utc": "2026-12-06T16:15:00Z",
-      "olasiliklar": {
-        "1": 0.4745,
-        "X": 0.2566,
-        "2": 0.2689
-      },
-      "tahmin": "1",
-      "guven": 0.2056,
-      "alt_ust": {
-        "cizgi": 2.5,
-        "olasiliklar": {
-          "ust": 0.5725,
-          "alt": 0.4275
-        },
-        "tahmin": "ust",
-        "guven": 0.145,
-        "kaynak_sayisi": 11
-      },
-      "ai_metin": "Rennes ev sahibi olarak favori görünse de fark belirgin değil: %47'ye karşı %27 ile Brest'in deplasmandaki sağlam formu ve son 5 maçta 4 galibiyeti dikkat çekiyor. Rennes'in son dönemdeki 3 mağlubiyeti ve 11 gol yemesi ise ev sahibi avantajını zayıflatıyor. Maçın güçlü tahmin listesinde yer alma nedeni, Ligue 1'deki geçmiş tahminlerdeki yüksek isabet oranı (%62) ve 3 veya daha fazla gol olasılığının %57 olmasıdır; ancak bu sonuç ev sahibi tarafı için de aynı güveni taşımamaktadır.",
-      "ai_metinler": {
-        "en": "Although Rennes appear to be the favorite as the home side, the gap is not clear-cut: 47% against 27%, with Brest's solid away form and 4 wins in their last 5 matches standing out. Rennes' 3 recent defeats and 11 goals conceded, however, weaken the home advantage. The reason this match appears on the strong-probability list is the high accuracy rate of past predictions in Ligue 1 (62%) and a probability of 57% for 3 or more goals; yet this result does not carry the same confidence for the home side.",
-        "es": "Aunque Rennes parece favorito como anfitrión, la diferencia no es clara: el 47% frente al 27% de Brest, cuya sólida forma a domicilio y sus 4 victorias en los últimos 5 partidos llaman la atención. Las 3 derrotas recientes de Rennes y los 11 goles encajados debilitan la ventaja de jugar en casa. La razón por la que el partido aparece en la lista de pronósticos destacados es el alto índice de acierto en pronósticos anteriores de la Ligue 1 (62%) y la probabilidad del 57% de 3 goles o más; sin embargo, este resultado no transmite la misma confianza en cuanto al equipo local.",
-        "de": "Obwohl Rennes als Heimmannschaft favorisiert erscheint, ist der Unterschied nicht deutlich: 47 % gegenüber 27 % für Brest, dessen solide Auswärtsform und 4 Siege aus den letzten 5 Spielen auffallen. Die 3 Niederlagen von Rennes in jüngster Zeit und die 11 gegnerischen Tore schwächen allerdings den Heimvorteil. Dass die Partie auf der Liste der starken Einschätzungen steht, liegt an der hohen Trefferquote früherer Einschätzungen in der Ligue 1 (62 %) und an der Wahrscheinlichkeit von 3 oder mehr Toren, die bei 57 % liegt; dieses Ergebnis verleiht jedoch auch der Heimmannschaft nicht dasselbe Vertrauen.",
-        "fr": "Bien que Rennes apparaisse comme favori à domicile, l'écart n'est pas marqué : 47 % contre 27 %, avec la solide forme de Brest à l'extérieur et ses 4 victoires en 5 matchs qui retiennent l'attention. Les 3 défaites récentes de Rennes et les 11 buts encaissés affaiblissent toutefois son avantage à domicile. La présence de ce match dans la liste des pronostics forts s'explique par le taux de réussite élevé des pronostics passés en Ligue 1 (62 %) et par une probabilité de 3 buts ou plus de 57 %, mais ce résultat n'inspire pas la même confiance pour l'équipe à domicile.",
-        "it": "Sebbene il Rennes appaia favorito in casa, il vantaggio non è netto: il 47% contro il 27% per il Brest, che in trasferta mostra una forma solida, con 4 vittorie nelle ultime 5 partite, attira l'attenzione. Le 3 sconfitte recenti del Rennes e le 11 reti subite indeboliscono però il vantaggio di giocare in casa. Il motivo per cui la partita figura nell'elenco delle previsioni più solide è l'elevato tasso di successo delle precedenti previsioni in Ligue 1 (62%) e la probabilità del 57% di 3 o più gol; tuttavia, questo risultato non trasmette la stessa sicurezza riguardo alla squadra di casa.",
-        "pt": "Embora o Rennes pareça favorito como mandante, a diferença não é marcante: 47% contra 27%, com o Brest chamando atenção pela forma sólida fora de casa e por ter vencido 4 das últimas 5 partidas. As 3 derrotas recentes do Rennes e os 11 gols sofridos enfraquecem a vantagem de jogar em casa. O motivo de a partida aparecer na lista de destaques é a alta taxa de acerto (62%) das previsões anteriores na Ligue 1 e a probabilidade de 3 ou mais gols, que é de 57%; porém, esse resultado também não transmite a mesma confiança em relação ao lado da equipe da casa."
-      },
-      "gercek_sonuc": "1",
-      "skor": "4-3",
-      "toplam_gol": 7,
-      "tuttu": true,
-      "alt_ust_tuttu": true,
       "ucretsiz": false
     }
   ]
