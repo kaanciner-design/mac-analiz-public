@@ -1,5 +1,5 @@
 {
-  "guncelleme_utc": "2027-01-02T20:30:42Z",
+  "guncelleme_utc": "2027-01-02T21:30:44Z",
   "mac_sayisi": 27,
   "maclar": [
     {
@@ -5698,49 +5698,6 @@
   "en_guclu_3": {
     "gunler": [
       {
-        "tarih": "2027-01-02",
-        "maclar": [
-          {
-            "mac_id": "4702c08839779282168d2aa43c5574e3",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Espanyol",
-            "deplasman": "Barcelona",
-            "baslama_utc": "2027-01-02T20:00:00Z",
-            "tahmin": "2",
-            "olasilik": 0.8358,
-            "guven": 0.7286,
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Arsenal",
-            "deplasman": "Ipswich Town",
-            "baslama_utc": "2027-01-02T15:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.8369,
-            "guven": 0.7255,
-            "skor": "2-0",
-            "tuttu": true
-          },
-          {
-            "mac_id": "0adfaae378e6b3c226a470a9b771409e",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Liverpool",
-            "deplasman": "Coventry City",
-            "baslama_utc": "2027-01-02T15:00:00Z",
-            "tahmin": "1",
-            "olasilik": 0.7841,
-            "guven": 0.6484,
-            "skor": "2-1",
-            "tuttu": true
-          }
-        ],
-        "tutan": 2,
-        "sonuclanan": 2
-      },
-      {
         "tarih": "2027-01-03",
         "maclar": [
           {
@@ -5784,7 +5741,49 @@
         "sonuclanan": 0
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2027-01-02",
+      "maclar": [
+        {
+          "mac_id": "4702c08839779282168d2aa43c5574e3",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Espanyol",
+          "deplasman": "Barcelona",
+          "baslama_utc": "2027-01-02T20:00:00Z",
+          "tahmin": "2",
+          "olasilik": 0.8358,
+          "guven": 0.7286,
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Arsenal",
+          "deplasman": "Ipswich Town",
+          "baslama_utc": "2027-01-02T15:00:00Z",
+          "tahmin": "1",
+          "olasilik": 0.8369,
+          "guven": 0.7255,
+          "skor": "2-0",
+          "tuttu": true
+        },
+        {
+          "mac_id": "0adfaae378e6b3c226a470a9b771409e",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Liverpool",
+          "deplasman": "Coventry City",
+          "baslama_utc": "2027-01-02T15:00:00Z",
+          "tahmin": "1",
+          "olasilik": 0.7841,
+          "guven": 0.6484,
+          "skor": "2-1",
+          "tuttu": true
+        }
+      ],
+      "tutan": 2,
+      "sonuclanan": 2
+    },
     "genel": {
       "gun": 36,
       "tam_isabet_gun": 21,
@@ -5794,129 +5793,6 @@
   },
   "analiz_uclu": {
     "gunler": [
-      {
-        "tarih": "2027-01-02",
-        "secimler": [
-          {
-            "mac_id": "548e3a827dcbe0ca258fc8b87c6cf651",
-            "lig": "soccer_italy_serie_a",
-            "ev_sahibi": "AS Roma",
-            "deplasman": "Frosinone",
-            "baslama_utc": "2027-01-02T17:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.7311,
-            "gerekce": "AS Roma'nın yüksek beklenen gol ortalaması ve Frosinone'nin son maçlarındaki gollü skorları, bu maçta bol gollü bir mücadele olacağını gösteriyor.",
-            "gerekce_ceviri": {
-              "en": "AS Roma's high expected goals average and Frosinone's recent high-scoring matches suggest a match with 3 or more goals.",
-              "es": "La alta media de goles esperados de AS Roma y los marcadores abultados de Frosinone en sus últimos partidos sugieren que habrá 3 o más goles en este encuentro.",
-              "de": "Die hohe erwartete Toranzahl von AS Roma und die torreichen Ergebnisse von Frosinone in den letzten Spielen deuten auf ein Spiel mit 3 oder mehr Toren hin.",
-              "fr": "La moyenne élevée de buts attendus de l'AS Roma et les scores riches en buts des derniers matchs de Frosinone suggèrent une rencontre avec 3 buts ou plus.",
-              "it": "L'elevata media gol attesi dell'AS Roma e i punteggi ricchi di gol del Frosinone nelle ultime partite suggeriscono una partita con 3 o più gol.",
-              "pt": "A alta média de gols esperados da AS Roma e os placares com muitos gols dos últimos jogos do Frosinone indicam que esta partida terá 3 ou mais gols.",
-              "ar": "يشير متوسط الأهداف المتوقعة المرتفع لفريق AS Roma ونتائج المباريات الأخيرة لفريق Frosinone التي شهدت أهدافًا كثيرة، إلى أن هذه المباراة ستشهد منافسة غنية بالأهداف، أي 3 أهداف أو أكثر."
-            },
-            "skor": "2-1",
-            "tuttu": true
-          },
-          {
-            "mac_id": "4702c08839779282168d2aa43c5574e3",
-            "lig": "soccer_spain_la_liga",
-            "ev_sahibi": "Espanyol",
-            "deplasman": "Barcelona",
-            "baslama_utc": "2027-01-02T20:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.7525,
-            "gerekce": "Barcelona'nın yüksek gol ortalaması ve Espanyol'un son maçlarındaki gollü sonuçları, derbide en az 3 gol olmasını olası kılıyor.",
-            "gerekce_ceviri": {
-              "en": "Barcelona's high average goals and Espanyol's recent high-scoring matches make 3 or more goals probable in the derby.",
-              "es": "La alta media de goles del Barcelona y los resultados con muchos goles del Espanyol en sus últimos partidos hacen que sea probable que haya 3 o más goles en el derbi.",
-              "de": "Barcelonas hohe Torquote und die torreichen Ergebnisse von Espanyol in den letzten Spielen machen 3 oder mehr Tore in diesem Derby wahrscheinlich.",
-              "fr": "La moyenne de buts élevée de Barcelona et les résultats prolifiques d'Espanyol lors de leurs derniers matchs rendent probable qu'il y ait 3 ou plus de buts dans le derby.",
-              "it": "L'alta media gol del Barcellona e i risultati con molti gol nelle ultime partite dell'Espanyol rendono probabile che ci siano 3 o più gol nel derby.",
-              "pt": "A alta média de gols do Barcelona e os resultados com muitos gols do Espanyol em suas últimas partidas tornam provável que haja 3 ou mais gols no dérbi.",
-              "ar": "متوسط أهداف برشلونة المرتفع ونتائج إسبانيول المسجلة الأهداف في مبارياتها الأخيرة، تجعل احتمالية تسجيل 3 أهداف أو أكثر في الديربي عالية."
-            },
-            "skor": null,
-            "tuttu": null
-          },
-          {
-            "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Arsenal",
-            "deplasman": "Ipswich Town",
-            "baslama_utc": "2027-01-02T15:00:00Z",
-            "kod": "ust",
-            "olasilik": 0.7124,
-            "gerekce": "Arsenal'in ligdeki liderliği ve Ipswich'in küme düşme hattındaki mücadelesi, maçın gollü geçme ihtimalini artırıyor.",
-            "gerekce_ceviri": {
-              "en": "Arsenal's league leadership and Ipswich's fight at the relegation zone increase the probability of a high-scoring match.",
-              "es": "El liderazgo del Arsenal en la liga y la lucha del Ipswich por evitar el descenso aumentan la probabilidad de que el partido tenga 3 o más goles.",
-              "de": "Die Tabellenführung von Arsenal in der Liga und der Kampf von Ipswich gegen den Abstieg erhöhen die Wahrscheinlichkeit für ein Spiel mit 3 oder mehr Toren.",
-              "fr": "Le leadership d'Arsenal en championnat et la lutte d'Ipswich pour éviter la relégation augmentent la probabilité d'un match avec 3 buts ou plus.",
-              "it": "La leadership dell'Arsenal in campionato e la lotta dell'Ipswich per evitare la retrocessione aumentano la probabilità di una partita con 3 o più gol.",
-              "pt": "A liderança do Arsenal na liga e a luta do Ipswich contra o rebaixamento aumentam a probabilidade de a partida ter 3 ou mais gols.",
-              "ar": "يزيد تصدر أرسنال للدوري وصراع إبسويتش للبقاء في منطقة الهبوط من احتمالية تسجيل 3 أهداف أو أكثر في المباراة."
-            },
-            "skor": "2-0",
-            "tuttu": false
-          }
-        ],
-        "elenenler": [
-          {
-            "mac_id": "463e4b62d1ce56e5db8c960ad4543782",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Brighton and Hove Albion",
-            "deplasman": "Manchester United",
-            "baslama_utc": "2027-01-02T12:30:00Z",
-            "neden": "Brighton ve Manchester United'daki çok sayıda kilit oyuncu sakatlığı ve şüphelisi, maçın gidişatını belirsizleştiriyor.",
-            "neden_ceviri": {
-              "en": "Numerous key player injuries and doubts for Brighton and Manchester United are making the match's outcome uncertain.",
-              "es": "Las numerosas bajas y dudas de jugadores clave en Brighton y Manchester United hacen incierto el desarrollo del partido.",
-              "de": "Die zahlreichen Verletzungen und fraglichen Spieler bei Brighton und Manchester United machen den Spielverlauf ungewiss.",
-              "fr": "Les nombreuses blessures et incertitudes concernant des joueurs clés à Brighton et Manchester United rendent l'issue du match incertaine.",
-              "it": "I numerosi infortuni e i giocatori in dubbio in squadre chiave di Brighton e Manchester United rendono incerto l'andamento della partita.",
-              "pt": "As muitas lesões e jogadores em dúvida no Brighton e no Manchester United tornam o rumo da partida incerto.",
-              "ar": "غياب العديد من اللاعبين الأساسيين أو المشكوك في مشاركتهم في فريقي برايتون ومانشستر يونايتد يجعل مسار المباراة غير مؤكد."
-            }
-          },
-          {
-            "mac_id": "abc1f8407d11fdad443f46c5e26ae3ed",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Bournemouth",
-            "deplasman": "Aston Villa",
-            "baslama_utc": "2027-01-02T17:30:00Z",
-            "neden": "Aston Villa'nın son maçlardaki form düşüklüğü ve Bournemouth'un istikrarsız sonuçları, iki takımın da gol atması seçeneğini riskli hale getiriyor.",
-            "neden_ceviri": {
-              "en": "Aston Villa's recent dip in form and Bournemouth's inconsistent results make the option of both teams scoring a risky one.",
-              "es": "La baja forma reciente de Aston Villa y los resultados inconsistentes de Bournemouth hacen que la opción de que ambos equipos marquen sea arriesgada.",
-              "de": "Die Formschwäche von Aston Villa in den letzten Spielen und die unbeständigen Ergebnisse von Bournemouth machen die Option, dass beide Teams treffen, riskant.",
-              "fr": "La baisse de forme récente d'Aston Villa et les résultats irréguliers de Bournemouth rendent l'option que les deux équipes marquent risquée.",
-              "it": "La forma calante dell'Aston Villa nelle ultime partite e i risultati altalenanti del Bournemouth rendono l'opzione \"entrambe le squadre segnano\" rischiosa.",
-              "pt": "A queda de forma recente do Aston Villa e os resultados inconsistentes do Bournemouth tornam a opção de ambas as equipes marcarem um gol arriscada.",
-              "ar": "إن تراجع مستوى أستون فيلا في مبارياته الأخيرة ونتائج بورنموث المتقلبة، يجعل خيار تسجيل كلا الفريقين لأهداف أمراً محفوفاً بالمخاطر."
-            }
-          },
-          {
-            "mac_id": "65fb374c9824e5fc73c075002d5bf2d9",
-            "lig": "soccer_epl",
-            "ev_sahibi": "Brentford",
-            "deplasman": "Crystal Palace",
-            "baslama_utc": "2027-01-02T15:00:00Z",
-            "neden": "Crystal Palace'ın küme düşme hattında olması ve Brentford'un ev sahibi avantajı, maçın gollü geçme olasılığını düşürüyor.",
-            "neden_ceviri": {
-              "en": "Crystal Palace's position in the relegation zone and Brentford's home advantage decrease the probability of the match having 3 or more goals.",
-              "es": "La posición del Crystal Palace en la zona de descenso y la ventaja de jugar en casa del Brentford reducen la probabilidad de que el partido tenga 3 o más goles.",
-              "de": "Die Abstiegsbedrohung von Crystal Palace und der Heimvorteil von Brentford verringern die Wahrscheinlichkeit für 3 oder mehr Tore im Spiel.",
-              "fr": "La position de Crystal Palace dans la zone de relégation et l'avantage du terrain de Brentford réduisent la probabilité de 3 ou plus de buts dans le match.",
-              "it": "La posizione del Crystal Palace nella zona retrocessione e il vantaggio casalingo del Brentford riducono la probabilità di una partita con 3 o più gol.",
-              "pt": "O fato de o Crystal Palace estar na zona de rebaixamento e o Brentford ter a vantagem de jogar em casa diminui a probabilidade de a partida ter 3 ou mais gols.",
-              "ar": "احتمالية انخفاض عدد الأهداف في المباراة أقل بسبب وجود كريستال بالاس في منطقة الهبوط وميزة أصحاب الأرض لبرينتفورد."
-            }
-          }
-        ],
-        "tutan": 1,
-        "sonuclanan": 2
-      },
       {
         "tarih": "2027-01-03",
         "secimler": [
@@ -6041,7 +5917,129 @@
         "sonuclanan": 0
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2027-01-02",
+      "secimler": [
+        {
+          "mac_id": "548e3a827dcbe0ca258fc8b87c6cf651",
+          "lig": "soccer_italy_serie_a",
+          "ev_sahibi": "AS Roma",
+          "deplasman": "Frosinone",
+          "baslama_utc": "2027-01-02T17:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.7311,
+          "gerekce": "AS Roma'nın yüksek beklenen gol ortalaması ve Frosinone'nin son maçlarındaki gollü skorları, bu maçta bol gollü bir mücadele olacağını gösteriyor.",
+          "gerekce_ceviri": {
+            "en": "AS Roma's high expected goals average and Frosinone's recent high-scoring matches suggest a match with 3 or more goals.",
+            "es": "La alta media de goles esperados de AS Roma y los marcadores abultados de Frosinone en sus últimos partidos sugieren que habrá 3 o más goles en este encuentro.",
+            "de": "Die hohe erwartete Toranzahl von AS Roma und die torreichen Ergebnisse von Frosinone in den letzten Spielen deuten auf ein Spiel mit 3 oder mehr Toren hin.",
+            "fr": "La moyenne élevée de buts attendus de l'AS Roma et les scores riches en buts des derniers matchs de Frosinone suggèrent une rencontre avec 3 buts ou plus.",
+            "it": "L'elevata media gol attesi dell'AS Roma e i punteggi ricchi di gol del Frosinone nelle ultime partite suggeriscono una partita con 3 o più gol.",
+            "pt": "A alta média de gols esperados da AS Roma e os placares com muitos gols dos últimos jogos do Frosinone indicam que esta partida terá 3 ou mais gols.",
+            "ar": "يشير متوسط الأهداف المتوقعة المرتفع لفريق AS Roma ونتائج المباريات الأخيرة لفريق Frosinone التي شهدت أهدافًا كثيرة، إلى أن هذه المباراة ستشهد منافسة غنية بالأهداف، أي 3 أهداف أو أكثر."
+          },
+          "skor": "2-1",
+          "tuttu": true
+        },
+        {
+          "mac_id": "4702c08839779282168d2aa43c5574e3",
+          "lig": "soccer_spain_la_liga",
+          "ev_sahibi": "Espanyol",
+          "deplasman": "Barcelona",
+          "baslama_utc": "2027-01-02T20:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.7525,
+          "gerekce": "Barcelona'nın yüksek gol ortalaması ve Espanyol'un son maçlarındaki gollü sonuçları, derbide en az 3 gol olmasını olası kılıyor.",
+          "gerekce_ceviri": {
+            "en": "Barcelona's high average goals and Espanyol's recent high-scoring matches make 3 or more goals probable in the derby.",
+            "es": "La alta media de goles del Barcelona y los resultados con muchos goles del Espanyol en sus últimos partidos hacen que sea probable que haya 3 o más goles en el derbi.",
+            "de": "Barcelonas hohe Torquote und die torreichen Ergebnisse von Espanyol in den letzten Spielen machen 3 oder mehr Tore in diesem Derby wahrscheinlich.",
+            "fr": "La moyenne de buts élevée de Barcelona et les résultats prolifiques d'Espanyol lors de leurs derniers matchs rendent probable qu'il y ait 3 ou plus de buts dans le derby.",
+            "it": "L'alta media gol del Barcellona e i risultati con molti gol nelle ultime partite dell'Espanyol rendono probabile che ci siano 3 o più gol nel derby.",
+            "pt": "A alta média de gols do Barcelona e os resultados com muitos gols do Espanyol em suas últimas partidas tornam provável que haja 3 ou mais gols no dérbi.",
+            "ar": "متوسط أهداف برشلونة المرتفع ونتائج إسبانيول المسجلة الأهداف في مبارياتها الأخيرة، تجعل احتمالية تسجيل 3 أهداف أو أكثر في الديربي عالية."
+          },
+          "skor": null,
+          "tuttu": null
+        },
+        {
+          "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Arsenal",
+          "deplasman": "Ipswich Town",
+          "baslama_utc": "2027-01-02T15:00:00Z",
+          "kod": "ust",
+          "olasilik": 0.7124,
+          "gerekce": "Arsenal'in ligdeki liderliği ve Ipswich'in küme düşme hattındaki mücadelesi, maçın gollü geçme ihtimalini artırıyor.",
+          "gerekce_ceviri": {
+            "en": "Arsenal's league leadership and Ipswich's fight at the relegation zone increase the probability of a high-scoring match.",
+            "es": "El liderazgo del Arsenal en la liga y la lucha del Ipswich por evitar el descenso aumentan la probabilidad de que el partido tenga 3 o más goles.",
+            "de": "Die Tabellenführung von Arsenal in der Liga und der Kampf von Ipswich gegen den Abstieg erhöhen die Wahrscheinlichkeit für ein Spiel mit 3 oder mehr Toren.",
+            "fr": "Le leadership d'Arsenal en championnat et la lutte d'Ipswich pour éviter la relégation augmentent la probabilité d'un match avec 3 buts ou plus.",
+            "it": "La leadership dell'Arsenal in campionato e la lotta dell'Ipswich per evitare la retrocessione aumentano la probabilità di una partita con 3 o più gol.",
+            "pt": "A liderança do Arsenal na liga e a luta do Ipswich contra o rebaixamento aumentam a probabilidade de a partida ter 3 ou mais gols.",
+            "ar": "يزيد تصدر أرسنال للدوري وصراع إبسويتش للبقاء في منطقة الهبوط من احتمالية تسجيل 3 أهداف أو أكثر في المباراة."
+          },
+          "skor": "2-0",
+          "tuttu": false
+        }
+      ],
+      "elenenler": [
+        {
+          "mac_id": "463e4b62d1ce56e5db8c960ad4543782",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Brighton and Hove Albion",
+          "deplasman": "Manchester United",
+          "baslama_utc": "2027-01-02T12:30:00Z",
+          "neden": "Brighton ve Manchester United'daki çok sayıda kilit oyuncu sakatlığı ve şüphelisi, maçın gidişatını belirsizleştiriyor.",
+          "neden_ceviri": {
+            "en": "Numerous key player injuries and doubts for Brighton and Manchester United are making the match's outcome uncertain.",
+            "es": "Las numerosas bajas y dudas de jugadores clave en Brighton y Manchester United hacen incierto el desarrollo del partido.",
+            "de": "Die zahlreichen Verletzungen und fraglichen Spieler bei Brighton und Manchester United machen den Spielverlauf ungewiss.",
+            "fr": "Les nombreuses blessures et incertitudes concernant des joueurs clés à Brighton et Manchester United rendent l'issue du match incertaine.",
+            "it": "I numerosi infortuni e i giocatori in dubbio in squadre chiave di Brighton e Manchester United rendono incerto l'andamento della partita.",
+            "pt": "As muitas lesões e jogadores em dúvida no Brighton e no Manchester United tornam o rumo da partida incerto.",
+            "ar": "غياب العديد من اللاعبين الأساسيين أو المشكوك في مشاركتهم في فريقي برايتون ومانشستر يونايتد يجعل مسار المباراة غير مؤكد."
+          }
+        },
+        {
+          "mac_id": "abc1f8407d11fdad443f46c5e26ae3ed",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Bournemouth",
+          "deplasman": "Aston Villa",
+          "baslama_utc": "2027-01-02T17:30:00Z",
+          "neden": "Aston Villa'nın son maçlardaki form düşüklüğü ve Bournemouth'un istikrarsız sonuçları, iki takımın da gol atması seçeneğini riskli hale getiriyor.",
+          "neden_ceviri": {
+            "en": "Aston Villa's recent dip in form and Bournemouth's inconsistent results make the option of both teams scoring a risky one.",
+            "es": "La baja forma reciente de Aston Villa y los resultados inconsistentes de Bournemouth hacen que la opción de que ambos equipos marquen sea arriesgada.",
+            "de": "Die Formschwäche von Aston Villa in den letzten Spielen und die unbeständigen Ergebnisse von Bournemouth machen die Option, dass beide Teams treffen, riskant.",
+            "fr": "La baisse de forme récente d'Aston Villa et les résultats irréguliers de Bournemouth rendent l'option que les deux équipes marquent risquée.",
+            "it": "La forma calante dell'Aston Villa nelle ultime partite e i risultati altalenanti del Bournemouth rendono l'opzione \"entrambe le squadre segnano\" rischiosa.",
+            "pt": "A queda de forma recente do Aston Villa e os resultados inconsistentes do Bournemouth tornam a opção de ambas as equipes marcarem um gol arriscada.",
+            "ar": "إن تراجع مستوى أستون فيلا في مبارياته الأخيرة ونتائج بورنموث المتقلبة، يجعل خيار تسجيل كلا الفريقين لأهداف أمراً محفوفاً بالمخاطر."
+          }
+        },
+        {
+          "mac_id": "65fb374c9824e5fc73c075002d5bf2d9",
+          "lig": "soccer_epl",
+          "ev_sahibi": "Brentford",
+          "deplasman": "Crystal Palace",
+          "baslama_utc": "2027-01-02T15:00:00Z",
+          "neden": "Crystal Palace'ın küme düşme hattında olması ve Brentford'un ev sahibi avantajı, maçın gollü geçme olasılığını düşürüyor.",
+          "neden_ceviri": {
+            "en": "Crystal Palace's position in the relegation zone and Brentford's home advantage decrease the probability of the match having 3 or more goals.",
+            "es": "La posición del Crystal Palace en la zona de descenso y la ventaja de jugar en casa del Brentford reducen la probabilidad de que el partido tenga 3 o más goles.",
+            "de": "Die Abstiegsbedrohung von Crystal Palace und der Heimvorteil von Brentford verringern die Wahrscheinlichkeit für 3 oder mehr Tore im Spiel.",
+            "fr": "La position de Crystal Palace dans la zone de relégation et l'avantage du terrain de Brentford réduisent la probabilité de 3 ou plus de buts dans le match.",
+            "it": "La posizione del Crystal Palace nella zona retrocessione e il vantaggio casalingo del Brentford riducono la probabilità di una partita con 3 o più gol.",
+            "pt": "O fato de o Crystal Palace estar na zona de rebaixamento e o Brentford ter a vantagem de jogar em casa diminui a probabilidade de a partida ter 3 ou mais gols.",
+            "ar": "احتمالية انخفاض عدد الأهداف في المباراة أقل بسبب وجود كريستال بالاس في منطقة الهبوط وميزة أصحاب الأرض لبرينتفورد."
+          }
+        }
+      ],
+      "tutan": 1,
+      "sonuclanan": 2
+    },
     "genel": {
       "gun": 21,
       "tam_isabet_gun": 10,
@@ -6051,212 +6049,6 @@
   },
   "kombinasyonlar": {
     "gunler": [
-      {
-        "tarih": "2027-01-02",
-        "paketler": {
-          "saglam": {
-            "ad": "Sağlam",
-            "olasilik": 0.7109,
-            "mantik": "Lider Arsenal lig sonuncusu Ipswich karşısında iç sahada hata yapmaz; Liverpool evinde yenilmezliğini sürdürürken, formda Barcelona'nın derbisinde tempolu hücumlarla en az iki gol izleriz.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "League leaders Arsenal will not falter at home against bottom-placed Ipswich; Liverpool will continue their unbeaten home run, and we expect at least two goals in the derby against a in-form Barcelona with fast-paced attacks.",
-              "es": "El líder Arsenal no falla en casa contra el colista Ipswich; mientras el Liverpool mantiene su racha invicta en casa, veremos al menos dos goles en el derbi del Barcelona en forma con ataques de ritmo.",
-              "de": "Der Tabellenführer Arsenal macht zu Hause gegen den Tabellenletzten Ipswich keinen Fehler; Liverpool setzt seine ungeschlagene Serie zu Hause fort, und wir erwarten mindestens zwei Tore im temporeichen Angriffspiel des Derby-Duells mit dem formstarken Barcelona.",
-              "fr": "Arsenal, ligin sonuncusu Ipswich karşısında evinde hata yapmayacaktır. Liverpool, evindeki yenilmezlik serisini sürdürürken, formda Barcelona ile oynayacağı derbide tempolu hücumlarla en az iki gol izleyeceğiz.",
-              "it": "L'Arsenal capolista non commette errori in casa contro l'Ipswich, ultimo in classifica; mentre il Liverpool continua la sua imbattibilità casalinga, assisteremo ad almeno due gol con attacchi frenetici nel derby contro un Barcellona in forma.",
-              "pt": "O Arsenal, líder, não cometerá erros em casa contra o Ipswich, lanterna da liga; enquanto o Liverpool mantém sua invencibilidade em casa, veremos pelo menos dois gols em um derby com o Barcelona em boa forma, com ataques intensos.",
-              "ar": "لن يرتكب أرسنال المتصدر خطأ على أرضه ضد إيبسويتش متذيل الترتيب؛ بينما يواصل ليفربول سلسلة عدم هزيمته على أرضه، سنشاهد على الأقل هدفين في مباراة إيقاعية هجومية ضد برشلونة صاحب الأداء الجيد."
-            },
-            "secimler": [
-              {
-                "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Arsenal",
-                "deplasman": "Ipswich Town",
-                "baslama_utc": "2027-01-02T15:00:00Z",
-                "kod": "1",
-                "etiket": "Arsenal kazanır",
-                "olasilik": 0.8553,
-                "skor": "2-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "0adfaae378e6b3c226a470a9b771409e",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Liverpool",
-                "deplasman": "Coventry City",
-                "baslama_utc": "2027-01-02T15:00:00Z",
-                "kod": "1X",
-                "etiket": "Liverpool kazanır ya da maç berabere biter",
-                "olasilik": 0.9198,
-                "skor": "2-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "4702c08839779282168d2aa43c5574e3",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Espanyol",
-                "deplasman": "Barcelona",
-                "baslama_utc": "2027-01-02T20:00:00Z",
-                "kod": "ust15",
-                "etiket": "Maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.9037,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 2
-          },
-          "dengeli": {
-            "ad": "Dengeli",
-            "olasilik": 0.2575,
-            "mantik": "Atlético Madrid ve Barcelona deplasmanlarda kaliteleriyle skor üretip yenilmezken, Arsenal sahasında rahat kazanır; Bournemouth ile Aston Villa mücadelesinde ise karşılıklı goller beklenir.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Atlético Madrid and Barcelona are expected to score and remain unbeaten away from home due to their quality, while Arsenal should comfortably win at home. In the match between Bournemouth and Aston Villa, goals are anticipated from both sides.",
-              "es": "Atlético Madrid y Barcelona marcan goles y no pierden fuera de casa gracias a su calidad, mientras que el Arsenal gana cómodamente en casa; en el partido entre Bournemouth y Aston Villa, se esperan goles de ambos equipos.",
-              "de": "Atlético Madrid und Barcelona erzielen auswärts aufgrund ihrer Qualität Tore und bleiben ungeschlagen, während Arsenal zu Hause souverän gewinnt. Im Spiel zwischen Bournemouth und Aston Villa werden gegenseitige Treffer erwartet.",
-              "fr": "Atlético Madrid et Barcelona marqueront à l'extérieur grâce à leur qualité et resteront invaincus, tandis qu'Arsenal gagnera facilement à domicile ; dans le match entre Bournemouth et Aston Villa, des buts des deux côtés sont attendus.",
-              "it": "Atlético Madrid e Barcellona segnano e non perdono in trasferta grazie alla loro qualità, mentre l'Arsenal vince comodamente in casa; nella sfida tra Bournemouth e Aston Villa, ci si aspettano gol da entrambe le squadre.",
-              "pt": "Atlético Madrid e Barcelona marcam e permanecem invictos fora de casa com sua qualidade, enquanto o Arsenal vence confortavelmente em casa; espera-se que haja gols de ambos os lados no confronto entre Bournemouth e Aston Villa.",
-              "ar": "أتلتيكو مدريد وبرشلونة يسجلان ويحافظان على سجلهما الخالي من الهزائم خارج أرضهما بفضل جودتهما، بينما يفوز أرسنال بسهولة على أرضه؛ وفي المباراة بين بورنموث وأستون فيلا، يُتوقع تسجيل أهداف متبادلة."
-            },
-            "secimler": [
-              {
-                "mac_id": "ff08e916069f446df13d7d0f27d89022",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Rayo Vallecano",
-                "deplasman": "Atlético Madrid",
-                "baslama_utc": "2027-01-02T13:00:00Z",
-                "kod": "X2_ust15",
-                "etiket": "Atlético Madrid kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.6419,
-                "skor": "1-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Arsenal",
-                "deplasman": "Ipswich Town",
-                "baslama_utc": "2027-01-02T15:00:00Z",
-                "kod": "1_ust15",
-                "etiket": "Arsenal kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.7619,
-                "skor": "2-0",
-                "tuttu": true
-              },
-              {
-                "mac_id": "abc1f8407d11fdad443f46c5e26ae3ed",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Bournemouth",
-                "deplasman": "Aston Villa",
-                "baslama_utc": "2027-01-02T17:30:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.6804,
-                "skor": "1-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "4702c08839779282168d2aa43c5574e3",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Espanyol",
-                "deplasman": "Barcelona",
-                "baslama_utc": "2027-01-02T20:00:00Z",
-                "kod": "2_ust15",
-                "etiket": "Barcelona kazanır ve maçta toplam 2 veya daha fazla gol olur",
-                "olasilik": 0.7738,
-                "skor": null,
-                "tuttu": null
-              }
-            ],
-            "tuttu": null,
-            "tutan": 3
-          },
-          "cesur": {
-            "ad": "Cesur",
-            "olasilik": 0.0518,
-            "mantik": "Eksikleri bulunan Manchester United karşısında Brighton, deplasmanda formda Lazio ve Atlético Madrid kazanmaya yakın; Sunderland maçı düşük skorlu geçerken Levante-Valencia derbisinde iki ekip de gol bulur.",
-            "kaynak": "yapay_zeka",
-            "mantik_ceviri": {
-              "en": "Brighton, with Manchester United having absences, is close to winning away, as are Lazio and Atlético Madrid; the Sunderland match will be low-scoring, while in the Levante-Valencia derby, both teams will score.",
-              "es": "Brighton, con bajas en el Manchester United, está cerca de la victoria a domicilio, al igual que Lazio y Atlético Madrid. El partido del Sunderland tendrá pocas anotaciones, mientras que en el derbi Levante-Valencia ambos equipos marcarán.",
-              "de": "Gegen Manchester United, das mit Ausfällen zu kämpfen hat, ist Brighton favorisiert. Lazio und Atlético Madrid sind ebenfalls favorisiert, ihre Spiele zu gewinnen. Das Spiel von Sunderland wird voraussichtlich wenige Tore sehen, während im Derby zwischen Levante und Valencia beide Teams treffen werden.",
-              "fr": "Face à un Manchester United affaibli, Brighton est proche de la victoire à l'extérieur, tout comme Lazio et Atlético Madrid. Le match de Sunderland devrait être à faible score, tandis que dans le derby Levante-Valencia, les deux équipes marqueront.",
-              "it": "Contro un Manchester United con delle assenze, il Brighton è favorito in trasferta; Lazio e Atlético Madrid sono vicini alla vittoria. La partita del Sunderland dovrebbe avere pochi gol, mentre nel derby Levante-Valencia entrambe le squadre troveranno la rete.",
-              "pt": "Contra um Manchester United com desfalques, o Brighton tem probabilidade de vencer fora de casa; Lazio e Atlético Madrid estão próximos da vitória. A partida do Sunderland deve ter poucos gols, enquanto no dérbi Levante-Valencia, ambas as equipes marcam.",
-              "ar": "برايتون، الذي يواجه مانشستر يونايتد بنقص في صفوفه، يقترب من الفوز خارج أرضه ضد لاتسيو وأتلتيكو مدريد اللذين في حالة جيدة؛ مباراة سندرلاند ستشهد تسجيل عدد قليل من الأهداف، بينما في ديربي ليفانتي وفالنسيا، سيسجل كلا الفريقين أهدافًا."
-            },
-            "secimler": [
-              {
-                "mac_id": "463e4b62d1ce56e5db8c960ad4543782",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Brighton and Hove Albion",
-                "deplasman": "Manchester United",
-                "baslama_utc": "2027-01-02T12:30:00Z",
-                "kod": "1",
-                "etiket": "Brighton and Hove Albion kazanır",
-                "olasilik": 0.5446,
-                "skor": "4-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "ff08e916069f446df13d7d0f27d89022",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Rayo Vallecano",
-                "deplasman": "Atlético Madrid",
-                "baslama_utc": "2027-01-02T13:00:00Z",
-                "kod": "2",
-                "etiket": "Atlético Madrid kazanır",
-                "olasilik": 0.5737,
-                "skor": "1-2",
-                "tuttu": true
-              },
-              {
-                "mac_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
-                "lig": "soccer_epl",
-                "ev_sahibi": "Sunderland",
-                "deplasman": "Hull City",
-                "baslama_utc": "2027-01-02T15:00:00Z",
-                "kod": "alt",
-                "etiket": "Maçta toplam en fazla 2 gol olur (0, 1 ya da 2)",
-                "olasilik": 0.5738,
-                "skor": "0-1",
-                "tuttu": true
-              },
-              {
-                "mac_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
-                "lig": "soccer_spain_la_liga",
-                "ev_sahibi": "Levante",
-                "deplasman": "Valencia",
-                "baslama_utc": "2027-01-02T15:15:00Z",
-                "kod": "kg_var",
-                "etiket": "İki takım da en az 1 gol atar",
-                "olasilik": 0.5871,
-                "skor": "0-0",
-                "tuttu": false
-              },
-              {
-                "mac_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
-                "lig": "soccer_italy_serie_a",
-                "ev_sahibi": "Fiorentina",
-                "deplasman": "Lazio",
-                "baslama_utc": "2027-01-02T14:00:00Z",
-                "kod": "2",
-                "etiket": "Lazio kazanır",
-                "olasilik": 0.4919,
-                "skor": "5-2",
-                "tuttu": false
-              }
-            ],
-            "tuttu": false,
-            "tutan": 3
-          }
-        }
-      },
       {
         "tarih": "2027-01-03",
         "paketler": {
@@ -6464,7 +6256,212 @@
         }
       }
     ],
-    "dun": null,
+    "dun": {
+      "tarih": "2027-01-02",
+      "paketler": {
+        "saglam": {
+          "ad": "Sağlam",
+          "olasilik": 0.7109,
+          "mantik": "Lider Arsenal lig sonuncusu Ipswich karşısında iç sahada hata yapmaz; Liverpool evinde yenilmezliğini sürdürürken, formda Barcelona'nın derbisinde tempolu hücumlarla en az iki gol izleriz.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "League leaders Arsenal will not falter at home against bottom-placed Ipswich; Liverpool will continue their unbeaten home run, and we expect at least two goals in the derby against a in-form Barcelona with fast-paced attacks.",
+            "es": "El líder Arsenal no falla en casa contra el colista Ipswich; mientras el Liverpool mantiene su racha invicta en casa, veremos al menos dos goles en el derbi del Barcelona en forma con ataques de ritmo.",
+            "de": "Der Tabellenführer Arsenal macht zu Hause gegen den Tabellenletzten Ipswich keinen Fehler; Liverpool setzt seine ungeschlagene Serie zu Hause fort, und wir erwarten mindestens zwei Tore im temporeichen Angriffspiel des Derby-Duells mit dem formstarken Barcelona.",
+            "fr": "Arsenal, ligin sonuncusu Ipswich karşısında evinde hata yapmayacaktır. Liverpool, evindeki yenilmezlik serisini sürdürürken, formda Barcelona ile oynayacağı derbide tempolu hücumlarla en az iki gol izleyeceğiz.",
+            "it": "L'Arsenal capolista non commette errori in casa contro l'Ipswich, ultimo in classifica; mentre il Liverpool continua la sua imbattibilità casalinga, assisteremo ad almeno due gol con attacchi frenetici nel derby contro un Barcellona in forma.",
+            "pt": "O Arsenal, líder, não cometerá erros em casa contra o Ipswich, lanterna da liga; enquanto o Liverpool mantém sua invencibilidade em casa, veremos pelo menos dois gols em um derby com o Barcelona em boa forma, com ataques intensos.",
+            "ar": "لن يرتكب أرسنال المتصدر خطأ على أرضه ضد إيبسويتش متذيل الترتيب؛ بينما يواصل ليفربول سلسلة عدم هزيمته على أرضه، سنشاهد على الأقل هدفين في مباراة إيقاعية هجومية ضد برشلونة صاحب الأداء الجيد."
+          },
+          "secimler": [
+            {
+              "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Arsenal",
+              "deplasman": "Ipswich Town",
+              "baslama_utc": "2027-01-02T15:00:00Z",
+              "kod": "1",
+              "etiket": "Arsenal kazanır",
+              "olasilik": 0.8553,
+              "skor": "2-0",
+              "tuttu": true
+            },
+            {
+              "mac_id": "0adfaae378e6b3c226a470a9b771409e",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Liverpool",
+              "deplasman": "Coventry City",
+              "baslama_utc": "2027-01-02T15:00:00Z",
+              "kod": "1X",
+              "etiket": "Liverpool kazanır ya da maç berabere biter",
+              "olasilik": 0.9198,
+              "skor": "2-1",
+              "tuttu": true
+            },
+            {
+              "mac_id": "4702c08839779282168d2aa43c5574e3",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Espanyol",
+              "deplasman": "Barcelona",
+              "baslama_utc": "2027-01-02T20:00:00Z",
+              "kod": "ust15",
+              "etiket": "Maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.9037,
+              "skor": null,
+              "tuttu": null
+            }
+          ],
+          "tuttu": null,
+          "tutan": 2
+        },
+        "dengeli": {
+          "ad": "Dengeli",
+          "olasilik": 0.2575,
+          "mantik": "Atlético Madrid ve Barcelona deplasmanlarda kaliteleriyle skor üretip yenilmezken, Arsenal sahasında rahat kazanır; Bournemouth ile Aston Villa mücadelesinde ise karşılıklı goller beklenir.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "Atlético Madrid and Barcelona are expected to score and remain unbeaten away from home due to their quality, while Arsenal should comfortably win at home. In the match between Bournemouth and Aston Villa, goals are anticipated from both sides.",
+            "es": "Atlético Madrid y Barcelona marcan goles y no pierden fuera de casa gracias a su calidad, mientras que el Arsenal gana cómodamente en casa; en el partido entre Bournemouth y Aston Villa, se esperan goles de ambos equipos.",
+            "de": "Atlético Madrid und Barcelona erzielen auswärts aufgrund ihrer Qualität Tore und bleiben ungeschlagen, während Arsenal zu Hause souverän gewinnt. Im Spiel zwischen Bournemouth und Aston Villa werden gegenseitige Treffer erwartet.",
+            "fr": "Atlético Madrid et Barcelona marqueront à l'extérieur grâce à leur qualité et resteront invaincus, tandis qu'Arsenal gagnera facilement à domicile ; dans le match entre Bournemouth et Aston Villa, des buts des deux côtés sont attendus.",
+            "it": "Atlético Madrid e Barcellona segnano e non perdono in trasferta grazie alla loro qualità, mentre l'Arsenal vince comodamente in casa; nella sfida tra Bournemouth e Aston Villa, ci si aspettano gol da entrambe le squadre.",
+            "pt": "Atlético Madrid e Barcelona marcam e permanecem invictos fora de casa com sua qualidade, enquanto o Arsenal vence confortavelmente em casa; espera-se que haja gols de ambos os lados no confronto entre Bournemouth e Aston Villa.",
+            "ar": "أتلتيكو مدريد وبرشلونة يسجلان ويحافظان على سجلهما الخالي من الهزائم خارج أرضهما بفضل جودتهما، بينما يفوز أرسنال بسهولة على أرضه؛ وفي المباراة بين بورنموث وأستون فيلا، يُتوقع تسجيل أهداف متبادلة."
+          },
+          "secimler": [
+            {
+              "mac_id": "ff08e916069f446df13d7d0f27d89022",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Rayo Vallecano",
+              "deplasman": "Atlético Madrid",
+              "baslama_utc": "2027-01-02T13:00:00Z",
+              "kod": "X2_ust15",
+              "etiket": "Atlético Madrid kazanır ya da berabere biter; maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.6419,
+              "skor": "1-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "b8a1f873d3951ef7d81eac51e422e5e3",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Arsenal",
+              "deplasman": "Ipswich Town",
+              "baslama_utc": "2027-01-02T15:00:00Z",
+              "kod": "1_ust15",
+              "etiket": "Arsenal kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.7619,
+              "skor": "2-0",
+              "tuttu": true
+            },
+            {
+              "mac_id": "abc1f8407d11fdad443f46c5e26ae3ed",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Bournemouth",
+              "deplasman": "Aston Villa",
+              "baslama_utc": "2027-01-02T17:30:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.6804,
+              "skor": "1-1",
+              "tuttu": true
+            },
+            {
+              "mac_id": "4702c08839779282168d2aa43c5574e3",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Espanyol",
+              "deplasman": "Barcelona",
+              "baslama_utc": "2027-01-02T20:00:00Z",
+              "kod": "2_ust15",
+              "etiket": "Barcelona kazanır ve maçta toplam 2 veya daha fazla gol olur",
+              "olasilik": 0.7738,
+              "skor": null,
+              "tuttu": null
+            }
+          ],
+          "tuttu": null,
+          "tutan": 3
+        },
+        "cesur": {
+          "ad": "Cesur",
+          "olasilik": 0.0518,
+          "mantik": "Eksikleri bulunan Manchester United karşısında Brighton, deplasmanda formda Lazio ve Atlético Madrid kazanmaya yakın; Sunderland maçı düşük skorlu geçerken Levante-Valencia derbisinde iki ekip de gol bulur.",
+          "kaynak": "yapay_zeka",
+          "mantik_ceviri": {
+            "en": "Brighton, with Manchester United having absences, is close to winning away, as are Lazio and Atlético Madrid; the Sunderland match will be low-scoring, while in the Levante-Valencia derby, both teams will score.",
+            "es": "Brighton, con bajas en el Manchester United, está cerca de la victoria a domicilio, al igual que Lazio y Atlético Madrid. El partido del Sunderland tendrá pocas anotaciones, mientras que en el derbi Levante-Valencia ambos equipos marcarán.",
+            "de": "Gegen Manchester United, das mit Ausfällen zu kämpfen hat, ist Brighton favorisiert. Lazio und Atlético Madrid sind ebenfalls favorisiert, ihre Spiele zu gewinnen. Das Spiel von Sunderland wird voraussichtlich wenige Tore sehen, während im Derby zwischen Levante und Valencia beide Teams treffen werden.",
+            "fr": "Face à un Manchester United affaibli, Brighton est proche de la victoire à l'extérieur, tout comme Lazio et Atlético Madrid. Le match de Sunderland devrait être à faible score, tandis que dans le derby Levante-Valencia, les deux équipes marqueront.",
+            "it": "Contro un Manchester United con delle assenze, il Brighton è favorito in trasferta; Lazio e Atlético Madrid sono vicini alla vittoria. La partita del Sunderland dovrebbe avere pochi gol, mentre nel derby Levante-Valencia entrambe le squadre troveranno la rete.",
+            "pt": "Contra um Manchester United com desfalques, o Brighton tem probabilidade de vencer fora de casa; Lazio e Atlético Madrid estão próximos da vitória. A partida do Sunderland deve ter poucos gols, enquanto no dérbi Levante-Valencia, ambas as equipes marcam.",
+            "ar": "برايتون، الذي يواجه مانشستر يونايتد بنقص في صفوفه، يقترب من الفوز خارج أرضه ضد لاتسيو وأتلتيكو مدريد اللذين في حالة جيدة؛ مباراة سندرلاند ستشهد تسجيل عدد قليل من الأهداف، بينما في ديربي ليفانتي وفالنسيا، سيسجل كلا الفريقين أهدافًا."
+          },
+          "secimler": [
+            {
+              "mac_id": "463e4b62d1ce56e5db8c960ad4543782",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Brighton and Hove Albion",
+              "deplasman": "Manchester United",
+              "baslama_utc": "2027-01-02T12:30:00Z",
+              "kod": "1",
+              "etiket": "Brighton and Hove Albion kazanır",
+              "olasilik": 0.5446,
+              "skor": "4-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "ff08e916069f446df13d7d0f27d89022",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Rayo Vallecano",
+              "deplasman": "Atlético Madrid",
+              "baslama_utc": "2027-01-02T13:00:00Z",
+              "kod": "2",
+              "etiket": "Atlético Madrid kazanır",
+              "olasilik": 0.5737,
+              "skor": "1-2",
+              "tuttu": true
+            },
+            {
+              "mac_id": "ffc65ae8ead9100f9beb4b2f1733b70f",
+              "lig": "soccer_epl",
+              "ev_sahibi": "Sunderland",
+              "deplasman": "Hull City",
+              "baslama_utc": "2027-01-02T15:00:00Z",
+              "kod": "alt",
+              "etiket": "Maçta toplam en fazla 2 gol olur (0, 1 ya da 2)",
+              "olasilik": 0.5738,
+              "skor": "0-1",
+              "tuttu": true
+            },
+            {
+              "mac_id": "c2478bdbc2c0590f4acf60d1cc4c0f04",
+              "lig": "soccer_spain_la_liga",
+              "ev_sahibi": "Levante",
+              "deplasman": "Valencia",
+              "baslama_utc": "2027-01-02T15:15:00Z",
+              "kod": "kg_var",
+              "etiket": "İki takım da en az 1 gol atar",
+              "olasilik": 0.5871,
+              "skor": "0-0",
+              "tuttu": false
+            },
+            {
+              "mac_id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
+              "lig": "soccer_italy_serie_a",
+              "ev_sahibi": "Fiorentina",
+              "deplasman": "Lazio",
+              "baslama_utc": "2027-01-02T14:00:00Z",
+              "kod": "2",
+              "etiket": "Lazio kazanır",
+              "olasilik": 0.4919,
+              "skor": "5-2",
+              "tuttu": false
+            }
+          ],
+          "tuttu": false,
+          "tutan": 3
+        }
+      }
+    },
     "genel": {
       "saglam": {
         "gun": 19,
@@ -6475,7 +6472,7 @@
         "tuttu": 7
       },
       "cesur": {
-        "gun": 19,
+        "gun": 20,
         "tuttu": 2
       }
     }
